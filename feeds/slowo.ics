@@ -24,412 +24,550 @@ TZNAME:CEST
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e10-20261122@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;TZID=Europe/Warsaw:20261122T120000
-DTEND;TZID=Europe/Warsaw:20261122T140000
-SUMMARY:RegeneracJA jesienna na wystawie „Tajemnice codzienności…” 
- — spotkanie dla kobiet 16+
-LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
-DESCRIPTION:Źródło: https://torun.pl/pl/aktualnosc/weekend-w-toruniu-58
- 6
-URL:https://torun.pl/pl/aktualnosc/weekend-w-toruniu-586
-END:VEVENT
-BEGIN:VEVENT
-UID:e94-20261123@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;TZID=Europe/Warsaw:20261123T180000
-DTEND;TZID=Europe/Warsaw:20261123T200000
-SUMMARY:Salonik Gamingowy w Kulturalnym hubie
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Źródło: https://www.tak.torun.pl/hub/harmonogram/
-URL:https://www.tak.torun.pl/hub/harmonogram/
-END:VEVENT
-BEGIN:VEVENT
-UID:e125-20261123@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Dlaczego w trawie piszczy — o życiu Simony Kossak
-LOCATION:Ośrodek Czytelnictwa Chorych i Niepełnosprawnych\, Toruń
-DESCRIPTION:Godzina wg organizatora. Źródło: https://ksiaznica.torun.pl
- /
-URL:https://ksiaznica.torun.pl/
-END:VEVENT
-BEGIN:VEVENT
-UID:e96-20261124@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;TZID=Europe/Warsaw:20261124T113000
-DTEND;TZID=Europe/Warsaw:20261124T133000
-SUMMARY:Wtorek dla seniora
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Źródło: https://www.tak.torun.pl/hub/harmonogram/
-URL:https://www.tak.torun.pl/hub/harmonogram/
-END:VEVENT
-BEGIN:VEVENT
-UID:e101-20261126@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;TZID=Europe/Warsaw:20261126T160000
-DTEND;TZID=Europe/Warsaw:20261126T190000
-SUMMARY:Kurs Brydża
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Wstęp wolny. Źródło: https://www.tak.torun.pl/hub/harmonog
- ram/
-URL:https://www.tak.torun.pl/hub/harmonogram/
-END:VEVENT
-BEGIN:VEVENT
-UID:e159-20261126@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;TZID=Europe/Warsaw:20261126T180000
-DTEND;TZID=Europe/Warsaw:20261126T193000
-SUMMARY:Samotność w Galaktyce — spotkanie z prof. Gracjanem Maciejewsk
- im
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://wydarzeniatorun.pl/
-URL:https://wydarzeniatorun.pl/
-END:VEVENT
-BEGIN:VEVENT
-UID:e128-20261126@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;TZID=Europe/Warsaw:20261126T183000
-DTEND;TZID=Europe/Warsaw:20261126T200000
-SUMMARY:Spotkanie z Maciejem Płazą
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/
-URL:https://ksiaznica.torun.pl/
-END:VEVENT
-BEGIN:VEVENT
-UID:e130-20261127@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1kg5i8a-20261127@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261127T170000
 DTEND;TZID=Europe/Warsaw:20261127T183000
-SUMMARY:Spotkanie z Tomaszem Jastrunem
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/
-URL:https://ksiaznica.torun.pl/
+SUMMARY:Książka z TREszczem — prelekcje i warsztaty: jak osiągnąć od
+ porność psychiczną
+LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/27-listopada-ksiazka-z-tr
+ eszczem-prelekcje-i-warsztaty-jak-osiagnac-odpornosc-psychiczna
+URL:https://ksiaznica.torun.pl/27-listopada-ksiazka-z-treszczem-prelekcje-i
+ -warsztaty-jak-osiagnac-odpornosc-psychiczna
 END:VEVENT
 BEGIN:VEVENT
-UID:e129-20261127@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e18kdp5f-20261127@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261127T173000
 DTEND;TZID=Europe/Warsaw:20261127T190000
 SUMMARY:Spotkanie z Bartkiem Kieżunem
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/
-URL:https://ksiaznica.torun.pl/
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/27-listopad
+ a-spotkanie-z-bartkiem-kiezunem-torunski-festiwal-ksiazki
+URL:https://ksiaznica.torun.pl/27-listopada-spotkanie-z-bartkiem-kiezunem-t
+ orunski-festiwal-ksiazki
 END:VEVENT
 BEGIN:VEVENT
-UID:e145-20261127@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e8wpfyx-20261127@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261127T180000
 DTEND;TZID=Europe/Warsaw:20261127T193000
-SUMMARY:Na drogach duszy. Dźwiękowa podróż ze Stanisławem Przybyszews
- kim — premiera słuchowiska
+SUMMARY:Na drogach duszy. Dźwiękowa podróż ze Stanisławem Przybyszewsk
+ im — premiera słuchowiska
 LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/na-dr
- ogach-duszy-dzwiekowa-podroz-ze-stanislawem-przybyszewskim/
-URL:https://csw.torun.pl/literatura/na-drogach-duszy-dzwiekowa-podroz-ze-s
- tanislawem-przybyszewskim/
+DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/na-dro
+ gach-duszy-dzwiekowa-podroz-ze-stanislawem-przybyszewskim/
+URL:https://csw.torun.pl/literatura/na-drogach-duszy-dzwiekowa-podroz-ze-st
+ anislawem-przybyszewskim/
 END:VEVENT
 BEGIN:VEVENT
-UID:e160-20261127@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:egc3oxc-20261127@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261127T190000
 DTEND;TZID=Europe/Warsaw:20261127T203000
-SUMMARY:Dom\, w którym mieszkasz — spotkanie z Justyną Król-Filipiak
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://wydarzeniatorun.pl/
-URL:https://wydarzeniatorun.pl/
+SUMMARY:Spotkanie z Tomaszem Jastrunem
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/27-listopad
+ a-spotkanie-z-tomaszem-jastrunem-torunski-festiwal-ksiazki
+URL:https://ksiaznica.torun.pl/27-listopada-spotkanie-z-tomaszem-jastrunem-
+ torunski-festiwal-ksiazki
 END:VEVENT
 BEGIN:VEVENT
-UID:e161-20261128@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e14ssgw3-20261127@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261127T190000
+DTEND;TZID=Europe/Warsaw:20261127T203000
+SUMMARY:Dom\, w którym mieszkasz najbardziej — spotkanie z Justyną Kró
+ l-Filipiuk
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/27-listopad
+ a-dom-w-ktorym-mieszkasz-najbardziej-spotkanie-z-justyna-krol-filipiuk
+URL:https://ksiaznica.torun.pl/27-listopada-dom-w-ktorym-mieszkasz-najbardz
+ iej-spotkanie-z-justyna-krol-filipiuk
+END:VEVENT
+BEGIN:VEVENT
+UID:emvm3cx-20261128@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261128T140000
 DTEND;TZID=Europe/Warsaw:20261128T153000
-SUMMARY:Luźne rozmowy (nie tylko) o sporcie
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:Źródło: https://wydarzeniatorun.pl/
-URL:https://wydarzeniatorun.pl/
+SUMMARY:Rola sportu i kultury fizycznej w codzienności mieszkańców — w
+ ykład
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/28-listopad
+ a-rola-sportu-i-kultury-fizycznej-w-codziennosci-mieszkancow
+URL:https://ksiaznica.torun.pl/28-listopada-rola-sportu-i-kultury-fizycznej
+ -w-codziennosci-mieszkancow
 END:VEVENT
 BEGIN:VEVENT
-UID:e147-20261128@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:euj6cq0-20261128@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261128T160000
 DTEND;TZID=Europe/Warsaw:20261128T173000
-SUMMARY:Toruński Festiwal Książki: spotkanie z Sylwią Zientek („Mela
-  Muter. Wierna sobie”)
+SUMMARY:Toruński Festiwal Książki: spotkanie z Sylwią Zientek („Mela 
+ Muter. Wierna sobie”)
 LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/torun
- ski-festiwal-ksiazki-spotkania-w-csw/
-URL:https://csw.torun.pl/literatura/torunski-festiwal-ksiazki-spotkania-w-
- csw/
+DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/toruns
+ ki-festiwal-ksiazki-spotkania-w-csw/
+URL:https://csw.torun.pl/literatura/torunski-festiwal-ksiazki-spotkania-w-c
+ sw/
 END:VEVENT
 BEGIN:VEVENT
-UID:e131-20261128@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1arjcgm-20261128@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261128T190000
 DTEND;TZID=Europe/Warsaw:20261128T203000
 SUMMARY:Spotkanie z Barbarą Wysoczańską
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/
-URL:https://ksiaznica.torun.pl/
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/28-listopad
+ a-spotkanie-z-barbara-wysoczanska-torunski-festiwal-ksiazki
+URL:https://ksiaznica.torun.pl/28-listopada-spotkanie-z-barbara-wysoczanska
+ -torunski-festiwal-ksiazki
 END:VEVENT
 BEGIN:VEVENT
-UID:e132-20261129@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1octrc1-20261129@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261129T150000
 DTEND;TZID=Europe/Warsaw:20261129T163000
 SUMMARY:Spotkanie z Mikołajem Grynbergiem
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/
-URL:https://ksiaznica.torun.pl/
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/29-listopad
+ a-spotkanie-z-mikolajem-grynbergiem-torunski-festiwal-ksiazki
+URL:https://ksiaznica.torun.pl/29-listopada-spotkanie-z-mikolajem-grynbergi
+ em-torunski-festiwal-ksiazki
 END:VEVENT
 BEGIN:VEVENT
-UID:e133-20261129@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e6gjkd2-20261129@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261129T170000
 DTEND;TZID=Europe/Warsaw:20261129T183000
 SUMMARY:Spotkanie z Antoniną Tosiek
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/
-URL:https://ksiaznica.torun.pl/
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/29-listopad
+ a-spotkanie-z-antonina-tosiek-torunski-festiwal-ksiazki
+URL:https://ksiaznica.torun.pl/29-listopada-spotkanie-z-antonina-tosiek-tor
+ unski-festiwal-ksiazki
 END:VEVENT
 BEGIN:VEVENT
-UID:e104-20261130@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1sre4vb-20261130@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261130T180000
 DTEND;TZID=Europe/Warsaw:20261130T200000
 SUMMARY:Salonik Gamingowy w Kulturalnym hubie
 LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
  ń
-DESCRIPTION:Źródło: https://www.tak.torun.pl/hub/harmonogram/
-URL:https://www.tak.torun.pl/hub/harmonogram/
+DESCRIPTION:Bilety: https://www.tak.torun.pl/hub/zakup/?bilet=98986 Źród
+ ło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/otwarty-
+ salonik-gamingowy/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/otwarty-sa
+ lonik-gamingowy/
 END:VEVENT
 BEGIN:VEVENT
-UID:e106-20261201@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1kigfzn-20261130@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Zanim napisałaś „Dzień dobry\, Asiu” — spotkanie z Joanną
+  Waszin
+LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/30-listopada-zanim-napisa
+ las-dzien-dobry-asiu-spotkanie-z-joanna-waszin
+URL:https://ksiaznica.torun.pl/30-listopada-zanim-napisalas-dzien-dobry-asi
+ u-spotkanie-z-joanna-waszin
+END:VEVENT
+BEGIN:VEVENT
+UID:e11a4lrh-20261201@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261201T113000
 DTEND;TZID=Europe/Warsaw:20261201T133000
 SUMMARY:Wtorek dla seniora
 LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
  ń
-DESCRIPTION:Źródło: https://www.tak.torun.pl/hub/harmonogram/
-URL:https://www.tak.torun.pl/hub/harmonogram/
+DESCRIPTION:Bilety: https://www.tak.torun.pl/hub/zakup/?bilet=95882 Źród
+ ło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztat
+ y-wtorek-dla-seniora/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
+ wtorek-dla-seniora/
 END:VEVENT
 BEGIN:VEVENT
-UID:e150-20261201@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e14uh3oz-20261201@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261201T180000
 DTEND;TZID=Europe/Warsaw:20261201T193000
-SUMMARY:Do Dzieła: Suzanne Treister — „Różówka”
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:Źródło: https://wydarzeniatorun.pl/
-URL:https://wydarzeniatorun.pl/
+SUMMARY:Felieton jako sztuka patrzenia na świat z dystansem — spotkanie 
+ z Agatą Passent
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/1-grudnia-f
+ elieton-jako-sztuka-patrzenia-na-swiat-z-dystansem-spotkanie-z-agata-passe
+ nt
+URL:https://ksiaznica.torun.pl/1-grudnia-felieton-jako-sztuka-patrzenia-na-
+ swiat-z-dystansem-spotkanie-z-agata-passent
 END:VEVENT
 BEGIN:VEVENT
-UID:e162-20261201@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;TZID=Europe/Warsaw:20261201T180000
-DTEND;TZID=Europe/Warsaw:20261201T193000
-SUMMARY:Felieton jako sztuka patrzenia na świat z dystansem — spotkanie
-  z Agatą Passent
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://wydarzeniatorun.pl/
-URL:https://wydarzeniatorun.pl/
-END:VEVENT
-BEGIN:VEVENT
-UID:e163-20261202@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:eilhz0w-20261202@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261202T180000
 DTEND;TZID=Europe/Warsaw:20261202T193000
-SUMMARY:Cierpliwe Genowefy\, bezwstydne Magdaleny — spotkanie z Anną Br
- zezińską
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://wydarzeniatorun.pl/
-URL:https://wydarzeniatorun.pl/
+SUMMARY:Cierpliwe Genowefy\, bezwstydne Magdaleny — spotkanie z Anną Brz
+ ezińską
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/2-grudnia-c
+ ierpliwe-genowefy-bezwstydne-magdaleny-spotkanie-z-anna-brzezinska
+URL:https://ksiaznica.torun.pl/2-grudnia-cierpliwe-genowefy-bezwstydne-magd
+ aleny-spotkanie-z-anna-brzezinska
 END:VEVENT
 BEGIN:VEVENT
-UID:e110-20261203@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1f943fy-20261203@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261203T160000
 DTEND;TZID=Europe/Warsaw:20261203T190000
 SUMMARY:Kurs Brydża
 LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
  ń
-DESCRIPTION:Wstęp wolny. Źródło: https://www.tak.torun.pl/hub/harmonog
- ram/
-URL:https://www.tak.torun.pl/hub/harmonogram/
+DESCRIPTION:wstęp wolny. Bilety: https://www.tak.torun.pl/hub/zakup/?bilet
+ =99640 Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny
+ -hub/kurs-brydza-hub/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/kurs-brydz
+ a-hub/
 END:VEVENT
 BEGIN:VEVENT
-UID:e154-20261203@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:emps4co-20261203@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261203T160000
+DTEND;TZID=Europe/Warsaw:20261203T173000
+SUMMARY:Poznajmy się i porozmawiajmy — polsko-ukraiński klub dyskusyjny
+LOCATION:Biblioteka Lelewela\, ul. Lelewela 3\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/3-grudnia-poznajmy-sie-i-
+ porozmawiajmy
+URL:https://ksiaznica.torun.pl/3-grudnia-poznajmy-sie-i-porozmawiajmy
+END:VEVENT
+BEGIN:VEVENT
+UID:e1l9fgb0-20261203@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261203T180000
+DTEND;TZID=Europe/Warsaw:20261203T193000
+SUMMARY:Otwarte spotkanie przedmikołajkowe — Toruński Klub Poetów
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/3-grudnia-o
+ twarte-spotkanie-przedmikolajkowe-torunski-klub-poetow
+URL:https://ksiaznica.torun.pl/3-grudnia-otwarte-spotkanie-przedmikolajkowe
+ -torunski-klub-poetow
+END:VEVENT
+BEGIN:VEVENT
+UID:e862eua-20261203@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261203T180000
+DTEND;TZID=Europe/Warsaw:20261203T193000
+SUMMARY:Wieczór Toruński: Meletemata Thorunensia i początek czasopism na
+ ukowych w XVIII-wiecznej Polsce
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/3-grudnia-wieczor-torunsk
+ i-meletemata-thorunensia-i-poczatek-czasopism-naukowych-w-xviii-wiecznej
+URL:https://ksiaznica.torun.pl/3-grudnia-wieczor-torunski-meletemata-thorun
+ ensia-i-poczatek-czasopism-naukowych-w-xviii-wiecznej
+END:VEVENT
+BEGIN:VEVENT
+UID:eydqc2r-20261203@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261203T180000
 DTEND;TZID=Europe/Warsaw:20261203T193000
 SUMMARY:Czym uwodzi dizajn — spotkanie z Małgorzatą Czyńską
 LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/czym-
- uwodzi-dizajn-spotkanie-z-malgorzata-czynska/
-URL:https://csw.torun.pl/literatura/czym-uwodzi-dizajn-spotkanie-z-malgorz
- ata-czynska/
+DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/czym-u
+ wodzi-dizajn-spotkanie-z-malgorzata-czynska/
+URL:https://csw.torun.pl/literatura/czym-uwodzi-dizajn-spotkanie-z-malgorza
+ ta-czynska/
 END:VEVENT
 BEGIN:VEVENT
-UID:e164-20261203@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Toruński Klub Poetów — spotkanie otwarte
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Godzina wg organizatora. Źródło: https://gra.
- fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-sprawdz-program-wy
- darzen.html
-URL:https://gra.fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-spr
- awdz-program-wydarzen.html
+UID:ehhddw8-20261204@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261204T170000
+DTEND;TZID=Europe/Warsaw:20261204T183000
+SUMMARY:Piękno ma wiele twarzy — spotkanie dla mam i córek
+LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/4-grudnia-piekno-ma-wiele
+ -twarzy
+URL:https://ksiaznica.torun.pl/4-grudnia-piekno-ma-wiele-twarzy
 END:VEVENT
 BEGIN:VEVENT
-UID:e165-20261203@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Wieczór Toruński: prof. Bartosz Awianowicz o najstarszym toruńs
- kim czasopiśmie naukowym
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Godzina wg organizatora. Źródło: https://gra.
- fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-sprawdz-program-wy
- darzen.html
-URL:https://gra.fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-spr
- awdz-program-wydarzen.html
+UID:etbafkw-20261204@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261204T170000
+DTEND;TZID=Europe/Warsaw:20261204T183000
+SUMMARY:Od Kopernika do TikToka — jak popularyzować naukę w XXI wieku? 
+ Debata Kopernikańska
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/4-grudnia-od-kopernika-do
+ -tiktoka-jak-popularyzowac-nauke-w-xxi-wieku-debata-kopernikanska
+URL:https://ksiaznica.torun.pl/4-grudnia-od-kopernika-do-tiktoka-jak-popula
+ ryzowac-nauke-w-xxi-wieku-debata-kopernikanska
 END:VEVENT
 BEGIN:VEVENT
-UID:e166-20261204@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Debata „Od Kopernika do TikToka — jak popularyzować naukę w 
- XXI wieku?”
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Godzina wg organizatora. Źródło: https://gra.
- fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-sprawdz-program-wy
- darzen.html
-URL:https://gra.fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-spr
- awdz-program-wydarzen.html
+UID:e1mp0tsa-20261205@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261205T110000
+DTEND;TZID=Europe/Warsaw:20261205T123000
+SUMMARY:Z domowej półki do muzealnej gabloty. Biografie rzeczy z PRL — 
+ prelekcja
+LOCATION:Dom Mikołaja Kopernika\, ul. Kopernika 15/17\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://muzeum.torun.pl/aktualnosci/mi
+ kolajki-dla-doroslych-w-domu-mikolaja-kopernika/
+URL:https://muzeum.torun.pl/aktualnosci/mikolajki-dla-doroslych-w-domu-miko
+ laja-kopernika/
 END:VEVENT
 BEGIN:VEVENT
-UID:e167-20261205@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Mikograjki — gry planszowe i spotkanie ze świętym Mikołajem
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Godzina wg organizatora. Źródło: https://gra.
- fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-sprawdz-program-wy
- darzen.html
-URL:https://gra.fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-spr
- awdz-program-wydarzen.html
+UID:e15rpd5h-20261205@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261205T160000
+DTEND;TZID=Europe/Warsaw:20261205T210000
+SUMMARY:Mikograjki w Książnicy
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/5-grudnia-mikograjki-w-ks
+ iaznicy
+URL:https://ksiaznica.torun.pl/5-grudnia-mikograjki-w-ksiaznicy
 END:VEVENT
 BEGIN:VEVENT
-UID:e168-20261206@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Spotkanie z Agnieszką Lis („Marcepanowa miłość”) i seans 
- „Piernikowe serce”
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Godzina wg organizatora. Źródło: https://gra.
- fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-sprawdz-program-wy
- darzen.html
-URL:https://gra.fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-spr
- awdz-program-wydarzen.html
+UID:e12c19yx-20261206@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261206T160000
+DTEND;TZID=Europe/Warsaw:20261206T173000
+SUMMARY:Marcepanowa miłość — spotkanie z Agnieszką Lis i projekcja fi
+ lmu „Piernikowe serce”
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/6-grudnia-m
+ arcepanowa-milosc-spotkanie-z-agnieszka-lis-i-projekcja-filmu-piernikowe-s
+ erce
+URL:https://ksiaznica.torun.pl/6-grudnia-marcepanowa-milosc-spotkanie-z-agn
+ ieszka-lis-i-projekcja-filmu-piernikowe-serce
 END:VEVENT
 BEGIN:VEVENT
-UID:e169-20261207@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e12ehwd1-20261207@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261207T173000
+DTEND;TZID=Europe/Warsaw:20261207T190000
+SUMMARY:Wielki Grecki Przekręt\, czyli dlaczego nie warto udawać Greka 
+ — Spotkania z kulturą
+LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/7-grudnia-w
+ ielki-grecki-przekret-czyli-dlaczego-nie-warto-udawac-greka-spotkania-z-ku
+ ltura-w
+URL:https://ksiaznica.torun.pl/7-grudnia-wielki-grecki-przekret-czyli-dlacz
+ ego-nie-warto-udawac-greka-spotkania-z-kultura-w
+END:VEVENT
+BEGIN:VEVENT
+UID:e1yix7ip-20261207@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261207T180000
+DTEND;TZID=Europe/Warsaw:20261207T193000
+SUMMARY:Wszystkie dzieci śpią w jeziorze — spotkanie z Agnieszką Dulę
+ bą-Kaszą
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/7-grudnia-w
+ szystkie-dzieci-spia-w-jeziorze-spotkanie-z-agnieszka-duleba-kasza
+URL:https://ksiaznica.torun.pl/7-grudnia-wszystkie-dzieci-spia-w-jeziorze-s
+ potkanie-z-agnieszka-duleba-kasza
+END:VEVENT
+BEGIN:VEVENT
+UID:e1dg3kn4-20261207@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261207T180000
+DTEND;TZID=Europe/Warsaw:20261207T193000
+SUMMARY:Travel Story Night #8 — Genggelang\, kulturowe dziedzictwo Lombok
+ u
+LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://odnowa.umk.pl/wydarzenie/trave
+ l-story-night-8/
+URL:https://odnowa.umk.pl/wydarzenie/travel-story-night-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:e10v51zj-20261207@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Spotkanie z Agnieszką Dulębą-Kaszą — debiut powieściowy
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Godzina wg organizatora. Źródło: https://gra.
- fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-sprawdz-program-wy
- darzen.html
-URL:https://gra.fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-spr
- awdz-program-wydarzen.html
+SUMMARY:Gdy światło zwycięża mrok\, czyli od Adwentu do Trzech Króli
+LOCATION:Ośrodek Czytelnictwa Chorych i Niepełnosprawnych\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/7-grudnia-gdy-swiatlo-zwy
+ cieza-mrok-czyli-od-adwentu-do-trzech-kroli
+URL:https://ksiaznica.torun.pl/7-grudnia-gdy-swiatlo-zwycieza-mrok-czyli-od
+ -adwentu-do-trzech-kroli
 END:VEVENT
 BEGIN:VEVENT
-UID:e170-20261208@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Wykład Grzegorza Szychlińskiego o gdańskim zegarze astronomiczn
- ym
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Godzina wg organizatora. Źródło: https://gra.
- fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-sprawdz-program-wy
- darzen.html
-URL:https://gra.fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-spr
- awdz-program-wydarzen.html
+UID:eoyv4vh-20261208@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261208T180000
+DTEND;TZID=Europe/Warsaw:20261208T193000
+SUMMARY:Zegarmistrz Hans Düringer i jego dzieło życia — zegar astronom
+ iczny w Gdańsku
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/8-grudnia-z
+ egarmistrz-hans-duringer-i-jego-dzielo-zycia-zegar-astronomiczny-w-gdansku
+URL:https://ksiaznica.torun.pl/8-grudnia-zegarmistrz-hans-duringer-i-jego-d
+ zielo-zycia-zegar-astronomiczny-w-gdansku
 END:VEVENT
 BEGIN:VEVENT
-UID:e117-20261210@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:ecen3ha-20261210@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T160000
 DTEND;TZID=Europe/Warsaw:20261210T190000
 SUMMARY:Kurs Brydża
 LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
  ń
-DESCRIPTION:Wstęp wolny. Źródło: https://www.tak.torun.pl/hub/harmonog
- ram/
-URL:https://www.tak.torun.pl/hub/harmonogram/
+DESCRIPTION:wstęp wolny. Bilety: https://www.tak.torun.pl/hub/zakup/?bilet
+ =99640 Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny
+ -hub/kurs-brydza-hub/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/kurs-brydz
+ a-hub/
 END:VEVENT
 BEGIN:VEVENT
-UID:e84-20261210@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1rtsb30-20261210@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261210T170000
+DTEND;TZID=Europe/Warsaw:20261210T183000
+SUMMARY:Kryzys w Jowiszu\, czyli gdzie na zakupy i czego jeszcze nie wiecie
+  o Rubinkowie?
+LOCATION:Biblioteka Rubinkowo\, ul. Łyskowskiego 29/35\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/10-grudnia-
+ kryzys-w-jowiszu-czyli-gdzie-na-zakupy-i-czego-jeszcze-nie-wiecie-o-rubink
+ owie
+URL:https://ksiaznica.torun.pl/10-grudnia-kryzys-w-jowiszu-czyli-gdzie-na-z
+ akupy-i-czego-jeszcze-nie-wiecie-o-rubinkowie
+END:VEVENT
+BEGIN:VEVENT
+UID:e1szkgwf-20261210@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261210T180000
+DTEND;TZID=Europe/Warsaw:20261210T193000
+SUMMARY:Co Się Tu Wystawia: Złe przeczucia. Sztuka i widmo historii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:Źródło: https://csw.torun.pl/literatura/co-sie-tu-wystawia-z
+ le-przeczucia-sztuka-i-widmo-historii/
+URL:https://csw.torun.pl/literatura/co-sie-tu-wystawia-zle-przeczucia-sztuk
+ a-i-widmo-historii/
+END:VEVENT
+BEGIN:VEVENT
+UID:efyb1tm-20261210@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T183000
 DTEND;TZID=Europe/Warsaw:20261210T200000
-SUMMARY:Czwartek z filozofią — Kierkegaard: mój geniusz jest moją mod
- litwą. Rzecz o intymności ducha
+SUMMARY:Czwartek z filozofią — Kierkegaard: mój geniusz jest moją modl
+ itwą. Rzecz o intymności ducha
 LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
-DESCRIPTION:Źródło: https://artus.torun.pl/wydarzenia/
-URL:https://artus.torun.pl/wydarzenia/
+DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/kierkega
+ ard-moj-geniusz-jest-moja-modlitwa-rzecz-o-intymnosci-ducha/
+URL:https://artus.torun.pl/events/kierkegaard-moj-geniusz-jest-moja-modlitw
+ a-rzecz-o-intymnosci-ducha/
 END:VEVENT
 BEGIN:VEVENT
-UID:e171-20261210@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1voxx62-20261210@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Spotkanie z Dariuszem Gizakiem — autorem serii kryminalnej
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Godzina wg organizatora. Źródło: https://gra.
- fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-sprawdz-program-wy
- darzen.html
-URL:https://gra.fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-spr
- awdz-program-wydarzen.html
+SUMMARY:Dyskusyjny Klub Komiksu
+LOCATION:Mediateka w Młynach\, ul. Kościuszki 77\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/10-grudnia-dyskusyjny-klu
+ b-komiksu
+URL:https://ksiaznica.torun.pl/10-grudnia-dyskusyjny-klub-komiksu
 END:VEVENT
 BEGIN:VEVENT
-UID:e173-20261215@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Premiera książki Katarzyny Kluczwajd „Toruński Łuk Cezara i 
- centralny plac nowoczesnego miasta”
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Godzina wg organizatora. Źródło: https://gra.
- fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-sprawdz-program-wy
- darzen.html
-URL:https://gra.fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-spr
- awdz-program-wydarzen.html
+UID:etbzlom-20261210@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Kryminał w Książnicy — spotkanie z Dariuszem Gizakiem
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/10-grudnia-kryminal-w-ksi
+ aznicy-spotkanie-z-dariuszem-gizakiem
+URL:https://ksiaznica.torun.pl/10-grudnia-kryminal-w-ksiaznicy-spotkanie-z-
+ dariuszem-gizakiem
 END:VEVENT
 BEGIN:VEVENT
-UID:e123-20261217@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1tzvgxn-20261211@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261211T173000
+DTEND;TZID=Europe/Warsaw:20261211T190000
+SUMMARY:Chodź na słówko — wieczór zawierania znajomości
+LOCATION:Dom Muz\, ul. Poznańska 52\, ul. Poznańska 52\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/chodz-na
+ -slowko-grudzien/
+URL:https://artus.torun.pl/events/chodz-na-slowko-grudzien/
+END:VEVENT
+BEGIN:VEVENT
+UID:ex28mos-20261211@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261211T180000
+DTEND;TZID=Europe/Warsaw:20261211T193000
+SUMMARY:8-18. Performance Zofii Konickiej
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/11-grudnia-
+ 8-18-performance-zofii-konickiej
+URL:https://ksiaznica.torun.pl/11-grudnia-8-18-performance-zofii-konickiej
+END:VEVENT
+BEGIN:VEVENT
+UID:eo7k0j-20261214@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261214T170000
+DTEND;TZID=Europe/Warsaw:20261214T183000
+SUMMARY:Dyskusyjny Klub Komiksu
+LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/14-grudnia-
+ dyskusyjny-klub-komiksu
+URL:https://ksiaznica.torun.pl/14-grudnia-dyskusyjny-klub-komiksu
+END:VEVENT
+BEGIN:VEVENT
+UID:ez1a8nz-20261215@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261215T170000
+DTEND;TZID=Europe/Warsaw:20261215T183000
+SUMMARY:Dyskusyjny Klub Książki dla Dorosłych
+LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/15-grudnia-
+ dyskusyjny-klub-ksiazki-dla-doroslych
+URL:https://ksiaznica.torun.pl/15-grudnia-dyskusyjny-klub-ksiazki-dla-doros
+ lych
+END:VEVENT
+BEGIN:VEVENT
+UID:e1jz26ej-20261217@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T160000
 DTEND;TZID=Europe/Warsaw:20261217T190000
 SUMMARY:Kurs Brydża
 LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
  ń
-DESCRIPTION:Wstęp wolny. Źródło: https://www.tak.torun.pl/hub/harmonog
- ram/
-URL:https://www.tak.torun.pl/hub/harmonogram/
+DESCRIPTION:wstęp wolny. Bilety: https://www.tak.torun.pl/hub/zakup/?bilet
+ =99640 Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny
+ -hub/kurs-brydza-hub/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/kurs-brydz
+ a-hub/
+END:VEVENT
+BEGIN:VEVENT
+UID:eg7xg8x-20261219@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261219T170000
+DTEND;TZID=Europe/Warsaw:20261219T183000
+SUMMARY:Dni Grzegorza Ciechowskiego w CSW: spotkanie z Sylwią Gawłowską-
+ Müller
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:Źródło: https://csw.torun.pl/literatura/dni-grzegorza-ciecho
+ wskiego-w-csw-spotkanie-z-sylwia-gawlowska-muller/
+URL:https://csw.torun.pl/literatura/dni-grzegorza-ciechowskiego-w-csw-spotk
+ anie-z-sylwia-gawlowska-muller/
 END:VEVENT
 END:VCALENDAR

@@ -24,310 +24,640 @@ TZNAME:CEST
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e8-20261122@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;TZID=Europe/Warsaw:20261122T150000
-DTEND;TZID=Europe/Warsaw:20261122T160000
-SUMMARY:Tup tup idzie noc — koncert dla dzieci i rodziców
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://torun.pl/pl/aktualnosc/weekend-w-toruniu-58
- 6
-URL:https://torun.pl/pl/aktualnosc/weekend-w-toruniu-586
-END:VEVENT
-BEGIN:VEVENT
-UID:e9-20261122@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;TZID=Europe/Warsaw:20261122T163000
-DTEND;TZID=Europe/Warsaw:20261122T173000
-SUMMARY:Tup tup idzie noc — koncert dla dzieci i rodziców
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://torun.pl/pl/aktualnosc/weekend-w-toruniu-58
- 6
-URL:https://torun.pl/pl/aktualnosc/weekend-w-toruniu-586
-END:VEVENT
-BEGIN:VEVENT
-UID:e134-20261127@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1whxpnu-20261127@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261127T190000
 DTEND;TZID=Europe/Warsaw:20261127T210000
 SUMMARY:Pink Floyd Tribute — The Echoes Project
 LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:Źródło: https://odnowa.umk.pl/
-URL:https://odnowa.umk.pl/
+DESCRIPTION:Bilety: https://www.kupbilecik.pl/pl/event/212367/torun/pink-fl
+ oyd-tribute-the-echoes-project Źródło: https://odnowa.umk.pl/wydarzenie
+ /pink-floyd-tribute/
+URL:https://odnowa.umk.pl/wydarzenie/pink-floyd-tribute/
 END:VEVENT
 BEGIN:VEVENT
-UID:e135-20261128@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1nokrcn-20261128@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261128T190000
 DTEND;TZID=Europe/Warsaw:20261128T210000
-SUMMARY:Meteroids
+SUMMARY:Meteroids — koncert z okazji 30. urodzin Radia Sfera
 LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:Źródło: https://odnowa.umk.pl/
-URL:https://odnowa.umk.pl/
+DESCRIPTION:Źródło: https://odnowa.umk.pl/wydarzenie/meteroids/
+URL:https://odnowa.umk.pl/wydarzenie/meteroids/
 END:VEVENT
 BEGIN:VEVENT
-UID:e103-20261129@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e73s2wd-20261129@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261129T130000
 DTEND;TZID=Europe/Warsaw:20261129T160000
 SUMMARY:Koncert Wokalistów Studia Wokalnego Działowa-Art
 LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
  ń
-DESCRIPTION:Źródło: https://www.tak.torun.pl/hub/harmonogram/
-URL:https://www.tak.torun.pl/hub/harmonogram/
+DESCRIPTION:Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kultur
+ alny-hub/koncert-studia-wokalnego-dzialowa-art/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/koncert-st
+ udia-wokalnego-dzialowa-art/
 END:VEVENT
 BEGIN:VEVENT
-UID:e136-20261130@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1ii041l-20261129@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261129T170000
+DTEND;TZID=Europe/Warsaw:20261129T190000
+SUMMARY:Golden Hits of Queen vol. 2 — koncert andrzejkowy
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1325
+ &idt=e63b1927f0a35fab383e32522d916231 Źródło: https://jordanki.torun.pl
+ /event/golden-hits-of-queen-2/
+URL:https://jordanki.torun.pl/event/golden-hits-of-queen-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:eswwssy-20261130@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261130T190000
+DTEND;TZID=Europe/Warsaw:20261130T210000
+SUMMARY:Patrycja Markowska — 25 lat na scenie
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://www.kupbilecik.pl/pl/event/165250/torun/patrycj
+ a-markowska Źródło: https://jordanki.torun.pl/event/patrycja-markowska/
+URL:https://jordanki.torun.pl/event/patrycja-markowska/
+END:VEVENT
+BEGIN:VEVENT
+UID:e16m7vne-20261130@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261130T190000
 DTEND;TZID=Europe/Warsaw:20261130T210000
 SUMMARY:Dom o Zielonych Progach
 LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:Źródło: https://odnowa.umk.pl/
-URL:https://odnowa.umk.pl/
+DESCRIPTION:Bilety: https://biletyna.pl/koncert/Dom-o-Zielonych-Progach/Tor
+ un Źródło: https://odnowa.umk.pl/wydarzenie/dom-o-zielonych-progach/
+URL:https://odnowa.umk.pl/wydarzenie/dom-o-zielonych-progach/
 END:VEVENT
 BEGIN:VEVENT
-UID:e55-20261203@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e5d0uno-20261203@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261203T190000
 DTEND;TZID=Europe/Warsaw:20261203T210000
 SUMMARY:Pod dachami Paryża 2
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/event/pod-dachami-paryza/
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1320
+ &idt=176bd35d29fec06f9bc7e210e6727516 Źródło: https://jordanki.torun.pl
+ /event/pod-dachami-paryza/
 URL:https://jordanki.torun.pl/event/pod-dachami-paryza/
 END:VEVENT
 BEGIN:VEVENT
-UID:e139-20261203@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:elwjxz2-20261203@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261203T190000
 DTEND;TZID=Europe/Warsaw:20261203T210000
 SUMMARY:Daria ze Śląska — „Halo. Co jest grane?” Tour
 LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:Źródło: https://odnowa.umk.pl/wydarzenie/daria-ze-slaska-2/
+DESCRIPTION:Bilety: https://biletyna.pl/koncert/Daria-ze-Slaska/Co-jest-gra
+ ne-Tour/Torun Źródło: https://odnowa.umk.pl/wydarzenie/daria-ze-slaska-
+ 2/
 URL:https://odnowa.umk.pl/wydarzenie/daria-ze-slaska-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:e54-20261204@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1uie2j7-20261204@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261204T190000
 DTEND;TZID=Europe/Warsaw:20261204T210000
-SUMMARY:Richard Bona — koncert z kwintetem
+SUMMARY:Richard Bona — koncert z kwintetem (wyprzedane)
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://artus.torun.pl/wydarzenia/
-URL:https://artus.torun.pl/wydarzenia/
+DESCRIPTION:Źródło: https://jordanki.torun.pl/event/richard-bona-metropo
+ lis-jazz-festival/
+URL:https://jordanki.torun.pl/event/richard-bona-metropolis-jazz-festival/
 END:VEVENT
 BEGIN:VEVENT
-UID:e56-20261208@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1pp9du-20261205@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261205T163000
+DTEND;TZID=Europe/Warsaw:20261205T183000
+SUMMARY:Klasyczny rap z Torunia (wyprzedane)
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Źródło: https://jordanki.torun.pl/event/klasyczny-rap-z-toru
+ nia-2/
+URL:https://jordanki.torun.pl/event/klasyczny-rap-z-torunia-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:ezvsj88-20261205@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261205T200000
+DTEND;TZID=Europe/Warsaw:20261205T220000
+SUMMARY:Głosy (nie)oczywiste #4 / Miasto / Klasyczny rap z Torunia (wyprze
+ dane)
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Źródło: https://jordanki.torun.pl/event/klasyczny-rap-z-toru
+ nia/
+URL:https://jordanki.torun.pl/event/klasyczny-rap-z-torunia/
+END:VEVENT
+BEGIN:VEVENT
+UID:ezzej8l-20261206@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261206T160000
+DTEND;TZID=Europe/Warsaw:20261206T170000
+SUMMARY:List do św. Mikołaja — koncert familijny
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1336
+ &idt=2e5f4eb720401f1f402c476982c33784 Źródło: https://jordanki.torun.pl
+ /event/list-do-sw-mikolaja-koncert-familijny/
+URL:https://jordanki.torun.pl/event/list-do-sw-mikolaja-koncert-familijny/
+END:VEVENT
+BEGIN:VEVENT
+UID:ez11nde-20261206@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261206T170000
+DTEND;TZID=Europe/Warsaw:20261206T190000
+SUMMARY:Eva Lanche — koncert na otwarcie wystawy „Autoportret”
+LOCATION:Galeria Sztuki Wozownia\, ul. Rabiańska 20 (wejście od ul. Ducha
+  Św. 6)\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://wozownia.pl/wystawa-pokonkurso
+ wa-autoportret/
+URL:https://wozownia.pl/wystawa-pokonkursowa-autoportret/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1gy3g1c-20261207@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261207T190000
+DTEND;TZID=Europe/Warsaw:20261207T210000
+SUMMARY:Zobaczyć Piosenkę
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://bilety.wikartevent.pl/event/view/id/666181 Źr
+ ódło: https://jordanki.torun.pl/event/zobaczyc-piosenke/
+URL:https://jordanki.torun.pl/event/zobaczyc-piosenke/
+END:VEVENT
+BEGIN:VEVENT
+UID:eji6jd5-20261208@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261208T120000
 DTEND;TZID=Europe/Warsaw:20261208T130000
-SUMMARY:Taneczna Mikołajkowa Misja — przeboje z „KPop Demon Hunters
- ” na żywo
+SUMMARY:K-POP Koncert: Łowcy Gwiazd
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/event_type/koncert/feed/
-URL:https://jordanki.torun.pl/event_type/koncert/feed/
+DESCRIPTION:Bilety: https://koncerty-widowiska.pl/k-pop-torun/ Źródło: h
+ ttps://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12/
+URL:https://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12/
 END:VEVENT
 BEGIN:VEVENT
-UID:e57-20261210@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1x2czzy-20261208@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261208T170000
+DTEND;TZID=Europe/Warsaw:20261208T180000
+SUMMARY:K-POP Koncert: Łowcy Gwiazd
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://koncerty-widowiska.pl/k-pop-torun/ Źródło: h
+ ttps://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12-2/
+URL:https://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:emwxtxy-20261209@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261209T190000
+DTEND;TZID=Europe/Warsaw:20261209T210000
+SUMMARY:Andrzej Piaseczny — „Kochajmy się zimą”
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://ticketclub.pl/koncerty/andrzej-piaseczny-kochaj
+ my-sie-zima-ckk-jordanki-torun-7420/ Źródło: https://jordanki.torun.pl/
+ event/andrzej-piaseczny-2/
+URL:https://jordanki.torun.pl/event/andrzej-piaseczny-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:edy3trf-20261210@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T170000
 DTEND;TZID=Europe/Warsaw:20261210T190000
 SUMMARY:Męskie Brzmienia — mocne uderzenie
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/event/meskie-brzmienia-mo
- cne-uderzenie/
+DESCRIPTION:Bilety: https://bilety.musiceverywhere.pl/event/view/id/685381 
+ Źródło: https://jordanki.torun.pl/event/meskie-brzmienia-mocne-uderzeni
+ e/
 URL:https://jordanki.torun.pl/event/meskie-brzmienia-mocne-uderzenie/
 END:VEVENT
 BEGIN:VEVENT
-UID:e172-20261211@kultura-torun-demo
-DTSTAMP:20261126T164620Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Zofia Konicka z zespołem — slam poetycki z muzyką
-LOCATION:Książnica Kopernikańska\, ul. Słowackiego 8\, Toruń
-DESCRIPTION:wstęp wolny. Godzina wg organizatora. Źródło: https://gra.
- fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-sprawdz-program-wy
- darzen.html
-URL:https://gra.fm/grudzien-pelen-atrakcji-w-ksiaznicy-kopernikanskiej-spr
- awdz-program-wydarzen.html
+UID:ejymxqf-20261210@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20261210T201500
+DTEND;TZID=Europe/Warsaw:20261210T221500
+SUMMARY:Męskie Brzmienia — mocne uderzenie
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://bilety.musiceverywhere.pl/event/view/id/700154 
+ Źródło: https://jordanki.torun.pl/event/meskie-brzmienia-mocne-uderzeni
+ e-2/
+URL:https://jordanki.torun.pl/event/meskie-brzmienia-mocne-uderzenie-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:e59-20261212@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:ebx0whn-20261212@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261212T180000
 DTEND;TZID=Europe/Warsaw:20261212T200000
 SUMMARY:Ciechowski symfonicznie
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1389
+ &idt=f815a97ac84ec36b71cb7b5769f62728 Źródło: https://jordanki.torun.pl
+ /event/ciechowski-symfonicznie-2026/
+URL:https://jordanki.torun.pl/event/ciechowski-symfonicznie-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:e60-20261213@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1o6e4pt-20261213@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261213T170000
 DTEND;TZID=Europe/Warsaw:20261213T190000
 SUMMARY:Alicja Majewska i Włodzimierz Korcz — „Jubileusz 50 lat”
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1288
+ &idt=a2ba25b5c5c1acbb39444f5903695462 Źródło: https://jordanki.torun.pl
+ /event/alicja-majewska-i-wlodzimierz-korcz-jubileusz-50-lat-2/
+URL:https://jordanki.torun.pl/event/alicja-majewska-i-wlodzimierz-korcz-jub
+ ileusz-50-lat-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:e62-20261214@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:ezujhwz-20261214@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T180000
 DTEND;TZID=Europe/Warsaw:20261214T200000
 SUMMARY:Poznaj muzykę. Muzyka Podhala — folklor i tradycja
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/nienumerowane.html?id=1
+ 379&idt=8a1c79e69b1cc984de99d5a1a3550607 Źródło: https://jordanki.torun
+ .pl/event/poznaj-muzyke-muzyka-podhala-folklor-i-tradycja/
+URL:https://jordanki.torun.pl/event/poznaj-muzyke-muzyka-podhala-folklor-i-
+ tradycja/
 END:VEVENT
 BEGIN:VEVENT
-UID:e67-20261218@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e11n481e-20261218@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261218T173000
 DTEND;TZID=Europe/Warsaw:20261218T193000
 SUMMARY:Koncert Królewski — Majestat Klasyki
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://biletyna.pl/event/view/id/518802 Źródło: htt
+ ps://jordanki.torun.pl/event/koncert-krolewski-majestat-klasyki/
+URL:https://jordanki.torun.pl/event/koncert-krolewski-majestat-klasyki/
 END:VEVENT
 BEGIN:VEVENT
-UID:e68-20261218@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:eje3g85-20261218@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261218T200000
 DTEND;TZID=Europe/Warsaw:20261218T220000
 SUMMARY:Pop Opera — od opery do musicalu
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://biletyna.pl/event/view/id/518803 Źródło: htt
+ ps://jordanki.torun.pl/event/pop-opera-od-opery-do-musicalu-2/
+URL:https://jordanki.torun.pl/event/pop-opera-od-opery-do-musicalu-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:e141-20261219@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e13ud07e-20261219@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T190000
 DTEND;TZID=Europe/Warsaw:20261219T210000
 SUMMARY:Koncert Specjalny Pamięci Grzegorza Ciechowskiego
 LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:Źródło: https://odnowa.umk.pl/wydarzenie/koncert-specjalny-
- pamieci-grzegorza-ciechowskiego-2/
-URL:https://odnowa.umk.pl/wydarzenie/koncert-specjalny-pamieci-grzegorza-c
- iechowskiego-2/
+DESCRIPTION:Bilety: https://www.bilety24.pl/kup-bilet-na-1633-koncert-specj
+ alny-pamieci-grzegorza-ciechowskiego-169605?id=1016535 Źródło: https://
+ odnowa.umk.pl/wydarzenie/koncert-specjalny-pamieci-grzegorza-ciechowskiego
+ -2/
+URL:https://odnowa.umk.pl/wydarzenie/koncert-specjalny-pamieci-grzegorza-ci
+ echowskiego-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:e71-20261220@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:ean1t86-20261220@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T150000
 DTEND;TZID=Europe/Warsaw:20261220T160000
-SUMMARY:„O sroczce\, która za morze odlecieć nie chciała”\, czyli k
- oncert na powitanie zimy
+SUMMARY:„O sroczce\, która za morze odlecieć nie chciała”\, czyli ko
+ ncert na powitanie zimy
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/nienumerowane.html?id=1
+ 357&idt=c2efd17be51ec7f174e5fb95cfd36109 Źródło: https://jordanki.torun
+ .pl/event/o-sroczce-ktora-za-morze-odleciec-nie-chciala-czyli-koncert-na-p
+ owitanie-zimy/
+URL:https://jordanki.torun.pl/event/o-sroczce-ktora-za-morze-odleciec-nie-c
+ hciala-czyli-koncert-na-powitanie-zimy/
 END:VEVENT
 BEGIN:VEVENT
-UID:e72-20261220@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e10w39hm-20261220@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T163000
 DTEND;TZID=Europe/Warsaw:20261220T173000
-SUMMARY:„O sroczce\, która za morze odlecieć nie chciała”\, czyli k
- oncert na powitanie zimy
+SUMMARY:„O sroczce\, która za morze odlecieć nie chciała”\, czyli ko
+ ncert na powitanie zimy
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/nienumerowane.html?id=1
+ 358&idt=d63695a4487e8d397c267fd3a2334484 Źródło: https://jordanki.torun
+ .pl/event/o-sroczce-ktora-za-morze-odleciec-nie-chciala-czyli-koncert-na-p
+ owitanie-zimy-2/
+URL:https://jordanki.torun.pl/event/o-sroczce-ktora-za-morze-odleciec-nie-c
+ hciala-czyli-koncert-na-powitanie-zimy-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:e74-20261221@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e13p2dx4-20261221@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261221T190000
 DTEND;TZID=Europe/Warsaw:20261221T210000
 SUMMARY:Varius Manx & Kasia Stankiewicz — SUPER EGO TOUR
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://bilety.adria-art.pl/event/view/id/671132/koncer
+ ty-varius-manx-kasia-stankiewicz-super-ego-tour Źródło: https://jordank
+ i.torun.pl/event/varius-manx-kasia-stankiewicz-super-ego-tour/
+URL:https://jordanki.torun.pl/event/varius-manx-kasia-stankiewicz-super-ego
+ -tour/
 END:VEVENT
 BEGIN:VEVENT
-UID:e75-20261222@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:ebxg8wq-20261222@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261222T193000
 DTEND;TZID=Europe/Warsaw:20261222T213000
-SUMMARY:Sławek Uniatowski — Magic Christmas Jazz Night
+SUMMARY:Sławek Uniatowski — Magic Christmas Jazz Night (wyprzedane)
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Brak wolnych miejsc w dniu zbierania danych. Źródło: https:
- //jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Źródło: https://jordanki.torun.pl/event/slawekuniatowski/
+URL:https://jordanki.torun.pl/event/slawekuniatowski/
 END:VEVENT
 BEGIN:VEVENT
-UID:e76-20261227@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1eii5dm-20261227@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261227T153000
 DTEND;TZID=Europe/Warsaw:20261227T173000
 SUMMARY:Noworoczny Koncert Wiedeński z Gwiazdami
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://www.kupbilecik.pl/imprezy/210274/Toru%C5%84/Now
+ oroczny+Koncert+Wiede%C5%84ski+z+Gwiazdami+2027/ Źródło: https://jordan
+ ki.torun.pl/event/noworoczny-koncert-wiedenski-z-gwiazdami_27/
+URL:https://jordanki.torun.pl/event/noworoczny-koncert-wiedenski-z-gwiazdam
+ i_27/
 END:VEVENT
 BEGIN:VEVENT
-UID:e77-20261228@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1ohmm9t-20261228@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261228T170000
 DTEND;TZID=Europe/Warsaw:20261228T190000
-SUMMARY:TGD Kolędy Świata — trasa 2026/2027
+SUMMARY:TGD Kolędy Świata — 10 lat
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://bilety.adria-art.pl/event/view/id/668349/koncer
+ ty-tgd-koledy-swiata-10-lat Źródło: https://jordanki.torun.pl/event/tgd
+ -koledy-swiata-2/
+URL:https://jordanki.torun.pl/event/tgd-koledy-swiata-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:e78-20261228@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:evav10k-20261228@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261228T190000
 DTEND;TZID=Europe/Warsaw:20261228T210000
 SUMMARY:Bridgerton — muzyka instrumentalna przy świecach
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://www.kupbilecik.pl/imprezy/213628/Toru%C5%84/Bri
+ dgertonowie+przy+%C5%9Bwiecach/ Źródło: https://jordanki.torun.pl/event
+ /bridgerton-muzyka-instrumentalna-przy-swiecach-4/
+URL:https://jordanki.torun.pl/event/bridgerton-muzyka-instrumentalna-przy-s
+ wiecach-4/
 END:VEVENT
 BEGIN:VEVENT
-UID:e79-20261229@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1dlw69c-20261229@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261229T200000
 DTEND;TZID=Europe/Warsaw:20261229T220000
-SUMMARY:Piotr Cugowski — Koncert świąteczny
+SUMMARY:Piotr Cugowski — koncert świąteczny
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://bilety.idziemyna.pl/event/view/id/710895 Źród
+ ło: https://jordanki.torun.pl/event/piotr-cugowski-koncert-swiateczny/
+URL:https://jordanki.torun.pl/event/piotr-cugowski-koncert-swiateczny/
 END:VEVENT
 BEGIN:VEVENT
-UID:e80-20261231@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:e1y847o0-20261231@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261231T170000
 DTEND;TZID=Europe/Warsaw:20261231T190000
-SUMMARY:Wielka Gala Sylwestrowa / Taneczne przeboje wszech czasów
+SUMMARY:Wielka Gala Sylwestrowa — taneczne przeboje wszech czasów
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1372
+ &idt=276c03a30445a51769a480978b769606 Źródło: https://jordanki.torun.pl
+ /event/wielka-gala-sylwestrowa-taneczne-przeboje-wszech-czasow/
+URL:https://jordanki.torun.pl/event/wielka-gala-sylwestrowa-taneczne-przebo
+ je-wszech-czasow/
 END:VEVENT
 BEGIN:VEVENT
-UID:e81-20261231@kultura-torun-demo
-DTSTAMP:20261126T164620Z
+UID:ezvajn3-20261231@kultura-torun-demo
+DTSTAMP:20261127T120000Z
 DTSTART;TZID=Europe/Warsaw:20261231T203000
 DTEND;TZID=Europe/Warsaw:20261231T223000
-SUMMARY:Wielka Gala Sylwestrowa / Taneczne przeboje wszech czasów
+SUMMARY:Wielka Gala Sylwestrowa — taneczne przeboje wszech czasów
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/ckk-jordanki/nadchodzace-
- wydarzenia/page/2/
-URL:https://jordanki.torun.pl/ckk-jordanki/nadchodzace-wydarzenia/page/2/
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1373
+ &idt=d01521c816ec8a277869243f17753140 Źródło: https://jordanki.torun.pl
+ /event/wielka-gala-sylwestrowa-taneczne-przeboje-wszech-czasow-2/
+URL:https://jordanki.torun.pl/event/wielka-gala-sylwestrowa-taneczne-przebo
+ je-wszech-czasow-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:e9utsv0-20270102@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270102T170000
+DTEND;TZID=Europe/Warsaw:20270102T190000
+SUMMARY:Orkiestra Księżniczek — Noworoczny Koncert Wiedeński
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://www.orkiestraksiezniczek.pl/bilety/torun/ Źró
+ dło: https://jordanki.torun.pl/event/noworocznykoncertwiedenski/
+URL:https://jordanki.torun.pl/event/noworocznykoncertwiedenski/
+END:VEVENT
+BEGIN:VEVENT
+UID:el6l1la-20270103@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270103T170000
+DTEND;TZID=Europe/Warsaw:20270103T190000
+SUMMARY:Nad pięknym\, modrym Dunajem — koncert noworoczny
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1337
+ &idt=590b3e6b7543bcc3c517366d26394516 Źródło: https://jordanki.torun.pl
+ /event/nad-pieknym-modrym-dunajem-koncert-noworoczny/
+URL:https://jordanki.torun.pl/event/nad-pieknym-modrym-dunajem-koncert-nowo
+ roczny/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1364o71-20270104@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270104T190000
+DTEND;TZID=Europe/Warsaw:20270104T210000
+SUMMARY:Kolędy Pospieszalskich
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletyna.pl/event/view/id/709031 Źródło: htt
+ ps://jordanki.torun.pl/event/koledy-pospieszalskich/
+URL:https://jordanki.torun.pl/event/koledy-pospieszalskich/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2w0wz5-20270105@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270105T180000
+DTEND;TZID=Europe/Warsaw:20270105T200000
+SUMMARY:Queen Symfonicznie — trasa XV-lecia
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Źródło: https://jordanki.torun.pl/event/queen-symfonicznie-t
+ rasa-xv-lecia/
+URL:https://jordanki.torun.pl/event/queen-symfonicznie-trasa-xv-lecia/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1bb3lna-20270106@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270106T190000
+DTEND;TZID=Europe/Warsaw:20270106T210000
+SUMMARY:Małgorzata Ostrowska — 45 lat. Koncert jubileuszowy
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://bilety.adria-art.pl/event/view/id/684968/koncer
+ ty-malgorzata-ostrowska-45-lat-koncert-jubileuszowy Źródło: https://jor
+ danki.torun.pl/event/malgorzata-ostrowska-45-lat-koncert-jubileuszowy/
+URL:https://jordanki.torun.pl/event/malgorzata-ostrowska-45-lat-koncert-jub
+ ileuszowy/
+END:VEVENT
+BEGIN:VEVENT
+UID:el08u2f-20270107@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270107T170000
+DTEND;TZID=Europe/Warsaw:20270107T190000
+SUMMARY:Pod włoskim niebem
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://bilety.musiceverywhere.pl/event/view/id/694793 
+ Źródło: https://jordanki.torun.pl/event/pod-wloskim-niebem-2027-2/
+URL:https://jordanki.torun.pl/event/pod-wloskim-niebem-2027-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:erngpqn-20270107@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270107T201500
+DTEND;TZID=Europe/Warsaw:20270107T221500
+SUMMARY:Pod włoskim niebem
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://bilety.musiceverywhere.pl/event/view/id/694832 
+ Źródło: https://jordanki.torun.pl/event/pod-wloskim-niebem-2027/
+URL:https://jordanki.torun.pl/event/pod-wloskim-niebem-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:elrgu6k-20270109@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270109T200000
+DTEND;TZID=Europe/Warsaw:20270109T220000
+SUMMARY:Najpiękniejsze polskie filmy i seriale
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://www.kupbilecik.pl/imprezy/202853/torun/najpiekn
+ iejsze.polskie.filmy.i.seriale/ Źródło: https://jordanki.torun.pl/event
+ /najpiekniejsze-polskie-filmy-i-seriale-2/
+URL:https://jordanki.torun.pl/event/najpiekniejsze-polskie-filmy-i-seriale-
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+UID:elopaio-20270110@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270110T170000
+DTEND;TZID=Europe/Warsaw:20270110T190000
+SUMMARY:Beethoven / kontrasty #1
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1338
+ &idt=8d0e89b7df642cecbc0af7f79fa63463 Źródło: https://jordanki.torun.pl
+ /event/beethoven-kontrasty-1/
+URL:https://jordanki.torun.pl/event/beethoven-kontrasty-1/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2egaft-20270112@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270112T170000
+DTEND;TZID=Europe/Warsaw:20270112T190000
+SUMMARY:Mazowsze Świątecznie
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1323
+ &idt=c64b0efdf8f95e36662af90296432235 Źródło: https://jordanki.torun.pl
+ /event/mazowsze-swiatecznie-2-2/
+URL:https://jordanki.torun.pl/event/mazowsze-swiatecznie-2-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:e10ajwzf-20270112@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270112T200000
+DTEND;TZID=Europe/Warsaw:20270112T220000
+SUMMARY:Mazowsze Świątecznie
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1324
+ &idt=4e0f7e9797003078c09f8dd712b29654 Źródło: https://jordanki.torun.pl
+ /event/mazowsze-swiatecznie-2/
+URL:https://jordanki.torun.pl/event/mazowsze-swiatecznie-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:e16krgv1-20270113@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270113T190000
+DTEND;TZID=Europe/Warsaw:20270113T210000
+SUMMARY:Lords of the Sound — The Music of Hans Zimmer
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://lordsofthesound.pl/koncert/torun/ Źródło: ht
+ tps://jordanki.torun.pl/event/lords-of-the-sound-the-music-of-hans-zimmer/
+URL:https://jordanki.torun.pl/event/lords-of-the-sound-the-music-of-hans-zi
+ mmer/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1sxi4w2-20270116@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270116T180000
+DTEND;TZID=Europe/Warsaw:20270116T200000
+SUMMARY:Beethoven / kontrasty #2
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1339
+ &idt=12379328788a550beef7ae31ab104182 Źródło: https://jordanki.torun.pl
+ /event/beethoven-kontrasty-2/
+URL:https://jordanki.torun.pl/event/beethoven-kontrasty-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:efagrmk-20270117@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270117T150000
+DTEND;TZID=Europe/Warsaw:20270117T160000
+SUMMARY:„Tango z dziadkiem” — koncert dla dzieci i rodziców
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/nienumerowane.html?id=1
+ 359&idt=66c36a21bec49ea93284fdc808c24734 Źródło: https://jordanki.torun
+ .pl/event/tango-z-dziadkiem/
+URL:https://jordanki.torun.pl/event/tango-z-dziadkiem/
+END:VEVENT
+BEGIN:VEVENT
+UID:e18a7uwx-20270117@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270117T160000
+DTEND;TZID=Europe/Warsaw:20270117T180000
+SUMMARY:Koncert Wiedeński — Johann Strauss Gala
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://www.kupbilecik.pl/imprezy/216811/Toru%C5%84/Kon
+ cert+Wiede%C5%84ski+-+Johann+Strauss+Gala/ Źródło: https://jordanki.tor
+ un.pl/event/koncert-wiedenski-johann-strauss-gala_17/
+URL:https://jordanki.torun.pl/event/koncert-wiedenski-johann-strauss-gala_1
+ 7/
+END:VEVENT
+BEGIN:VEVENT
+UID:e129lc94-20270117@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270117T163000
+DTEND;TZID=Europe/Warsaw:20270117T173000
+SUMMARY:„Tango z dziadkiem” — koncert dla dzieci i rodziców
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/nienumerowane.html?id=1
+ 360&idt=f9006c2134a4f2ff2de1405b67921063 Źródło: https://jordanki.torun
+ .pl/event/tango-z-dziadkiem-2/
+URL:https://jordanki.torun.pl/event/tango-z-dziadkiem-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ghxclo-20270118@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270118T180000
+DTEND;TZID=Europe/Warsaw:20270118T200000
+SUMMARY:Poznaj muzykę. Muzyka poważna?
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/nienumerowane.html?id=1
+ 380&idt=af6e8648e1acb1d99dc787ef12044164 Źródło: https://jordanki.torun
+ .pl/event/poznaj-muzyke-muzyka-powazna/
+URL:https://jordanki.torun.pl/event/poznaj-muzyke-muzyka-powazna/
+END:VEVENT
+BEGIN:VEVENT
+UID:eyybygy-20270129@kultura-torun-demo
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Warsaw:20270129T190000
+DTEND;TZID=Europe/Warsaw:20270129T210000
+SUMMARY:Bal — Noc tysiąca nut
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1390
+ &idt=3560edf07b4593f898c9305f1f081872 Źródło: https://jordanki.torun.pl
+ /event/bal-noc-tysiaca-nut-2027/
+URL:https://jordanki.torun.pl/event/bal-noc-tysiaca-nut-2027/
 END:VEVENT
 END:VCALENDAR
