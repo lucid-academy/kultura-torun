@@ -24,364 +24,8 @@ TZNAME:CEST
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e11p812x-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Akademia Twórczych Pomysłów. Jesień w Stumilowym Lesie
-LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/27-listopada-akademia-two
- rczych-pomyslow-jesien-w-stumilowym-lesie
-URL:https://ksiaznica.torun.pl/27-listopada-akademia-tworczych-pomyslow-jes
- ien-w-stumilowym-lesie
-END:VEVENT
-BEGIN:VEVENT
-UID:e5y3vu1-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T163000
-DTEND;TZID=Europe/Warsaw:20261128T173000
-SUMMARY:Elmer. Słoń w kratkę — premiera
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:Bilety: https://bilety.bajpomorski.pl/MSI/mvc/pl?sort=NameDesc&
- date=2026-11-28&datestart=0 Źródło: https://bajpomorski.pl/spektakle/el
- mer-slon-w-kratke/
-URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
-END:VEVENT
-BEGIN:VEVENT
-UID:e16hy3z8-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T110000
-DTEND;TZID=Europe/Warsaw:20261129T120000
-SUMMARY:Etnoigraszki: Szkoła? Cepy i stodoła!
-LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
-DESCRIPTION:20 zł\, ulgowy 15 zł\, rodzinny 50 zł. Bilety: https://www.b
- ilety24.pl/inne/1404-etnoigraszki-szkola-cepy-i-stodola-169091?id=1013372 
- Źródło: https://etnomuzeum.pl/wydarzenia/etnoigraszki-szkola-cepy-i-sto
- dola/
-URL:https://etnomuzeum.pl/wydarzenia/etnoigraszki-szkola-cepy-i-stodola/
-END:VEVENT
-BEGIN:VEVENT
-UID:ef7mmig-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T120000
-DTEND;TZID=Europe/Warsaw:20261129T130000
-SUMMARY:Elmer. Słoń w kratkę
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:Bilety: https://bilety.bajpomorski.pl/MSI/mvc/pl?sort=NameDesc&
- date=2026-11-29&datestart=0 Źródło: https://bajpomorski.pl/spektakle/el
- mer-slon-w-kratke/
-URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1tie8a6-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T140000
-DTEND;TZID=Europe/Warsaw:20261129T150000
-SUMMARY:Elmer. Słoń w kratkę (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:Źródło: https://bajpomorski.pl/spektakle/elmer-slon-w-kratke
- /
-URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1qs6zfk-20261130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261130T170000
-DTEND;TZID=Europe/Warsaw:20261130T180000
-SUMMARY:Chełmionkowe Andrzejki — zajęcia dla przedszkolaków z rodzicam
- i
-LOCATION:Biblioteka Chełmionka\, ul. Żwirki i Wigury 39/41\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/30-listopada-chelmionkowe
- -andrzejki
-URL:https://ksiaznica.torun.pl/30-listopada-chelmionkowe-andrzejki
-END:VEVENT
-BEGIN:VEVENT
-UID:ebutb89-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T100000
-DTEND;TZID=Europe/Warsaw:20261201T110000
-SUMMARY:Elmer. Słoń w kratkę (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:Źródło: https://bajpomorski.pl/spektakle/elmer-slon-w-kratke
- /
-URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
-END:VEVENT
-BEGIN:VEVENT
-UID:eisuwzw-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T093000
-DTEND;TZID=Europe/Warsaw:20261202T111000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:emad7ex-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T120000
-DTEND;TZID=Europe/Warsaw:20261202T134000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1tzjpx1-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T093000
-DTEND;TZID=Europe/Warsaw:20261203T111000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1lned48-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T120000
-DTEND;TZID=Europe/Warsaw:20261203T134000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:eldtd0v-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T170000
-DTEND;TZID=Europe/Warsaw:20261203T180000
-SUMMARY:Kawaii. Sekrety uroczych rysunków — czarujący świat Harry’eg
- o Pottera
-LOCATION:Mediateka w Młynach\, ul. Kościuszki 77\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/3-grudnia-kawaii-sekrety-
- uroczych-rysunkow-czarujacy-swiat-harryego-pottera
-URL:https://ksiaznica.torun.pl/3-grudnia-kawaii-sekrety-uroczych-rysunkow-c
- zarujacy-swiat-harryego-pottera
-END:VEVENT
-BEGIN:VEVENT
-UID:e1ant9qi-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T093000
-DTEND;TZID=Europe/Warsaw:20261204T111000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:emu7nav-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T120000
-DTEND;TZID=Europe/Warsaw:20261204T134000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1siuumy-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T143000
-DTEND;TZID=Europe/Warsaw:20261204T153000
-SUMMARY:Pikkuli i Świąteczny Renifer
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
- kkuli-i-swiateczny-renifer/
-URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1p199xg-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T161500
-DTEND;TZID=Europe/Warsaw:20261204T171500
-SUMMARY:Elf. Świąteczne życzenie
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
- f-swiateczne-zyczenie/
-URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1m1n03x-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T110000
-DTEND;TZID=Europe/Warsaw:20261205T120000
-SUMMARY:Poznaj teatr — mikołajkowe zwiedzanie teatru
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3829 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e177vw2q-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T121500
-DTEND;TZID=Europe/Warsaw:20261205T131500
-SUMMARY:Mikołajki w Kinie Centrum: Pikkuli i Świąteczny Renifer
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-pikkuli-i-swiateczny-renifer/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-pikkuli-i-swiateczn
- y-renifer/
-END:VEVENT
-BEGIN:VEVENT
-UID:e8n37rv-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T130000
-DTEND;TZID=Europe/Warsaw:20261205T140000
-SUMMARY:Poznaj teatr — mikołajkowe zwiedzanie teatru
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3830 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:emr9bux-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T140000
-DTEND;TZID=Europe/Warsaw:20261205T150000
-SUMMARY:Mikołajki w Kinie Centrum: Warsztat Świętego Mikołaja
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-warsztat-swietego-mikolaja/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-warsztat-swietego-m
- ikolaja/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1jtkddb-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T160000
-DTEND;TZID=Europe/Warsaw:20261205T170000
-SUMMARY:Mikołajki w Kinie Centrum: Elf. Świąteczne życzenie
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-elf-swiateczne-zyczenie/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-elf-swiateczne-zycz
- enie/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1qysuqs-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T110000
-DTEND;TZID=Europe/Warsaw:20261206T120000
-SUMMARY:Niedziela w teatrze — mikołajkowo-piernikowa (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1o8rr60-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T121500
-DTEND;TZID=Europe/Warsaw:20261206T131500
-SUMMARY:Mikołajki w Kinie Centrum: Warsztat Świętego Mikołaja
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-warsztat-swietego-mikolaja/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-warsztat-swietego-m
- ikolaja/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1pobd5v-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T140000
-DTEND;TZID=Europe/Warsaw:20261206T150000
-SUMMARY:Mikołajki w Kinie Centrum: Pikkuli i Świąteczny Renifer
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-pikkuli-i-swiateczny-renifer/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-pikkuli-i-swiateczn
- y-renifer/
-END:VEVENT
-BEGIN:VEVENT
-UID:ezzej8l-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T160000
-DTEND;TZID=Europe/Warsaw:20261206T170000
-SUMMARY:List do św. Mikołaja — koncert familijny
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1336
- &idt=2e5f4eb720401f1f402c476982c33784 Źródło: https://jordanki.torun.pl
- /event/list-do-sw-mikolaja-koncert-familijny/
-URL:https://jordanki.torun.pl/event/list-do-sw-mikolaja-koncert-familijny/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1dk05d2-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T160000
-DTEND;TZID=Europe/Warsaw:20261206T170000
-SUMMARY:Mikołajki w Kinie Centrum: Elf. Świąteczne życzenie
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-elf-swiateczne-zyczenie/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-elf-swiateczne-zycz
- enie/
-END:VEVENT
-BEGIN:VEVENT
-UID:eji6jd5-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T120000
-DTEND;TZID=Europe/Warsaw:20261208T130000
-SUMMARY:K-POP Koncert: Łowcy Gwiazd
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://koncerty-widowiska.pl/k-pop-torun/ Źródło: h
- ttps://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12/
-URL:https://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12/
-END:VEVENT
-BEGIN:VEVENT
-UID:e16o8y1f-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T120000
-DTEND;TZID=Europe/Warsaw:20261208T134000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:e13d2e3t-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T153000
-DTEND;TZID=Europe/Warsaw:20261208T163000
-SUMMARY:Pikkuli i Świąteczny Renifer
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
- kkuli-i-swiateczny-renifer/
-URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1x2czzy-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T170000
-DTEND;TZID=Europe/Warsaw:20261208T180000
-SUMMARY:K-POP Koncert: Łowcy Gwiazd
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://koncerty-widowiska.pl/k-pop-torun/ Źródło: h
- ttps://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12-2/
-URL:https://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1ykp3he-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Świąteczna pracownia małych artystów
-LOCATION:Biblioteka Stare Miasto\, ul. Jęczmienna 23\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/8-grudnia-swiateczna-prac
- ownia-malych-artystow
-URL:https://ksiaznica.torun.pl/8-grudnia-swiateczna-pracownia-malych-artyst
- ow
-END:VEVENT
-BEGIN:VEVENT
 UID:e4c5ycv-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T093000
 DTEND;TZID=Europe/Warsaw:20261209T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -392,7 +36,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1rm76si-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T120000
 DTEND;TZID=Europe/Warsaw:20261209T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -403,7 +47,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev5bflp-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T150000
 DTEND;TZID=Europe/Warsaw:20261209T160000
 SUMMARY:Pikkuli i Świąteczny Renifer
@@ -414,7 +58,7 @@ URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
 END:VEVENT
 BEGIN:VEVENT
 UID:e16srjs5-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T093000
 DTEND;TZID=Europe/Warsaw:20261210T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -425,7 +69,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e14l6ufs-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T120000
 DTEND;TZID=Europe/Warsaw:20261210T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -436,7 +80,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1nt2pv7-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T150000
 DTEND;TZID=Europe/Warsaw:20261210T160000
 SUMMARY:Pikkuli i Świąteczny Renifer
@@ -447,7 +91,7 @@ URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
 END:VEVENT
 BEGIN:VEVENT
 UID:edhc48f-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T170000
 DTEND;TZID=Europe/Warsaw:20261210T180000
 SUMMARY:Bożonarodzeniowe zajęcia plastyczne
@@ -458,8 +102,20 @@ URL:https://ksiaznica.torun.pl/10-grudnia-bozonarodzeniowe-zajecia-plastycz
  ne
 END:VEVENT
 BEGIN:VEVENT
+UID:e1bfpe04-20261210@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261210T170000
+DTEND;TZID=Europe/Warsaw:20261210T180000
+SUMMARY:Klub Kreatywnego Malucha. Gwiazdka z Disneyem
+LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/10-grudnia-klub-kreatywne
+ go-malucha-gwiazdka-z-disneyem
+URL:https://ksiaznica.torun.pl/10-grudnia-klub-kreatywnego-malucha-gwiazdka
+ -z-disneyem
+END:VEVENT
+BEGIN:VEVENT
 UID:enf8rek-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T093000
 DTEND;TZID=Europe/Warsaw:20261211T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -470,7 +126,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e70yjjt-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T120000
 DTEND;TZID=Europe/Warsaw:20261211T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -480,8 +136,30 @@ DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1k5ssao-20261211@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261211T143000
+DTEND;TZID=Europe/Warsaw:20261211T153000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1lp4tp2-20261211@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261211T161500
+DTEND;TZID=Europe/Warsaw:20261211T171500
+SUMMARY:Elf. Świąteczne życzenie
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
+ f-swiateczne-zyczenie/
+URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
+END:VEVENT
+BEGIN:VEVENT
 UID:eau2ju0-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T170000
 DTEND;TZID=Europe/Warsaw:20261211T180000
 SUMMARY:Akademia Twórczych Pomysłów. Warsztaty świąteczne
@@ -492,8 +170,76 @@ URL:https://ksiaznica.torun.pl/11-grudnia-akademia-tworczych-pomyslow-warsz
  taty-swiateczne
 END:VEVENT
 BEGIN:VEVENT
+UID:eyn0r7i-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T110000
+DTEND;TZID=Europe/Warsaw:20261212T130000
+SUMMARY:Świąteczne origami. Kusudama na choinkę
+LOCATION:Muzeum Sztuki Azji — Kamienica pod Gwiazdą\, Rynek Staromiejski
+  35\, Toruń
+DESCRIPTION:12 zł. Źródło: https://muzeum.torun.pl/aktualnosci/swiatecz
+ ne-origami-kusudama-na-choinke/
+URL:https://muzeum.torun.pl/aktualnosci/swiateczne-origami-kusudama-na-choi
+ nke/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1gffw2x-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T121500
+DTEND;TZID=Europe/Warsaw:20261212T131500
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
+UID:eek80sy-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T140000
+DTEND;TZID=Europe/Warsaw:20261212T150000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
+UID:e32c6bf-20261213@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261213T121500
+DTEND;TZID=Europe/Warsaw:20261213T131500
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
+UID:e17w5u10-20261213@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261213T140000
+DTEND;TZID=Europe/Warsaw:20261213T150000
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
+UID:e70ubl6-20261214@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261214T170000
+DTEND;TZID=Europe/Warsaw:20261214T180000
+SUMMARY:Zima w Hogwarcie — warsztaty literacko-plastyczne
+LOCATION:Mediateka Strzałowa\, ul. Strzałowa 15 (lewobrzeże)\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/14-grudnia-zima-w-hogwarc
+ ie
+URL:https://ksiaznica.torun.pl/14-grudnia-zima-w-hogwarcie
+END:VEVENT
+BEGIN:VEVENT
 UID:e1n487ct-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T093000
 DTEND;TZID=Europe/Warsaw:20261215T103000
 SUMMARY:Elmer. Słoń w kratkę (wyprzedane)
@@ -503,8 +249,19 @@ DESCRIPTION:Źródło: https://bajpomorski.pl/spektakle/elmer-slon-w-kratke
 URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
+UID:egh7n4q-20261215@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261215T100000
+DTEND;TZID=Europe/Warsaw:20261215T113000
+SUMMARY:Etnowyprawka Malucha: PAPIER!
+LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
+DESCRIPTION:40 zł (dziecko z opiekunem). Źródło: https://etnomuzeum.pl/
+ aktualnosci/grudzien-w-etnomuzeum-2/
+URL:https://etnomuzeum.pl/aktualnosci/grudzien-w-etnomuzeum-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:esjm1lh-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T120000
 DTEND;TZID=Europe/Warsaw:20261215T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -514,8 +271,19 @@ DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e19kiyqs-20261215@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261215T160000
+DTEND;TZID=Europe/Warsaw:20261215T170000
+SUMMARY:Elf. Świąteczne życzenie
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
+ f-swiateczne-zyczenie/
+URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1bxlxkj-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T093000
 DTEND;TZID=Europe/Warsaw:20261216T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -526,7 +294,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1p1ur3a-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T120000
 DTEND;TZID=Europe/Warsaw:20261216T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -536,8 +304,19 @@ DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e150tbvz-20261216@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261216T160000
+DTEND;TZID=Europe/Warsaw:20261216T170000
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
 UID:e6x7ge2-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T093000
 DTEND;TZID=Europe/Warsaw:20261217T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -548,7 +327,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ww1nc7-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T120000
 DTEND;TZID=Europe/Warsaw:20261217T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -558,8 +337,19 @@ DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:ed00zgu-20261217@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261217T160000
+DTEND;TZID=Europe/Warsaw:20261217T170000
+SUMMARY:Elf. Świąteczne życzenie
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
+ f-swiateczne-zyczenie/
+URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
+END:VEVENT
+BEGIN:VEVENT
 UID:ezk2nxp-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T170000
 DTEND;TZID=Europe/Warsaw:20261217T180000
 SUMMARY:Gwiazdka w Bullerbyn — wielka przygoda małych odkrywców
@@ -570,10 +360,10 @@ URL:https://ksiaznica.torun.pl/17-grudnia-gwiazdka-w-bullerbyn-wielka-przyg
  oda-malych-odkrywcow
 END:VEVENT
 BEGIN:VEVENT
-UID:e1g2aawf-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+UID:erhnon9-20261217@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261217T170000
+DTEND;TZID=Europe/Warsaw:20261217T180000
 SUMMARY:Disney i tajemnica uwielbianych książek — escape room
 LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
 DESCRIPTION:Źródło: https://ksiaznica.torun.pl/17-grudnia-disney-i-tajem
@@ -582,8 +372,19 @@ URL:https://ksiaznica.torun.pl/17-grudnia-disney-i-tajemnica-uwielbianych-k
  siazek-escape-room
 END:VEVENT
 BEGIN:VEVENT
+UID:e11mayxr-20261217@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261217T170000
+DTEND;TZID=Europe/Warsaw:20261217T180000
+SUMMARY:Głośno czytamy — świat odkrywamy
+LOCATION:Mediateka Strzałowa\, ul. Strzałowa 15 (lewobrzeże)\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/17-grudnia-glosno-czytamy
+ -swiat-odkrywamy
+URL:https://ksiaznica.torun.pl/17-grudnia-glosno-czytamy-swiat-odkrywamy
+END:VEVENT
+BEGIN:VEVENT
 UID:ej8ejfx-20261218@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261218T093000
 DTEND;TZID=Europe/Warsaw:20261218T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -594,7 +395,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:ey64fjk-20261218@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261218T120000
 DTEND;TZID=Europe/Warsaw:20261218T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -604,44 +405,107 @@ DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1bgpw54-20261218@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261218T140000
+DTEND;TZID=Europe/Warsaw:20261218T150000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
+UID:e78c5kd-20261218@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261218T160000
+DTEND;TZID=Europe/Warsaw:20261218T170000
+SUMMARY:Elf. Świąteczne życzenie
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
+ f-swiateczne-zyczenie/
+URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
+END:VEVENT
+BEGIN:VEVENT
 UID:eqdro9d-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T120000
 DTEND;TZID=Europe/Warsaw:20261219T134000
-SUMMARY:Opowieść wigilijna
+SUMMARY:Opowieść wigilijna (wyprzedane)
 LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Bilety: https://bilety.bajpomorski.pl/M
- SI/mvc/pl?sort=NameDesc&date=2026-12-19&datestart=0 Źródło: https://baj
- pomorski.pl/spektakle/opowiesc-wigilijna/
+DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
+ akle/opowiesc-wigilijna/
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1jh7j9q-20261219@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261219T140000
+DTEND;TZID=Europe/Warsaw:20261219T150000
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1vj5d5h-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T160000
 DTEND;TZID=Europe/Warsaw:20261219T174000
-SUMMARY:Opowieść wigilijna
+SUMMARY:Opowieść wigilijna (wyprzedane)
 LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Bilety: https://bilety.bajpomorski.pl/M
- SI/mvc/pl?sort=NameDesc&date=2026-12-19&datestart=0 Źródło: https://baj
- pomorski.pl/spektakle/opowiesc-wigilijna/
+DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
+ akle/opowiesc-wigilijna/
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
+END:VEVENT
+BEGIN:VEVENT
+UID:ed8fe73-20261219@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261219T160000
+DTEND;TZID=Europe/Warsaw:20261219T170000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
+UID:emz4ws7-20261220@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261220T110000
+DTEND;TZID=Europe/Warsaw:20261220T123000
+SUMMARY:Etnoigraszki: Co jest grane?!
+LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
+DESCRIPTION:20 zł\, ulgowy 15 zł\, rodzinny 50 zł. Źródło: https://et
+ nomuzeum.pl/aktualnosci/grudzien-w-etnomuzeum-2/
+URL:https://etnomuzeum.pl/aktualnosci/grudzien-w-etnomuzeum-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1b7dipp-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T120000
 DTEND;TZID=Europe/Warsaw:20261220T134000
-SUMMARY:Opowieść wigilijna
+SUMMARY:Opowieść wigilijna (wyprzedane)
 LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Bilety: https://bilety.bajpomorski.pl/M
- SI/mvc/pl?sort=NameDesc&date=2026-12-20&datestart=0 Źródło: https://baj
- pomorski.pl/spektakle/opowiesc-wigilijna/
+DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
+ akle/opowiesc-wigilijna/
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e14g1sdd-20261220@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261220T140000
+DTEND;TZID=Europe/Warsaw:20261220T150000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
 UID:ean1t86-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T150000
 DTEND;TZID=Europe/Warsaw:20261220T160000
 SUMMARY:„O sroczce\, która za morze odlecieć nie chciała”\, czyli ko
@@ -656,19 +520,29 @@ URL:https://jordanki.torun.pl/event/o-sroczce-ktora-za-morze-odleciec-nie-c
 END:VEVENT
 BEGIN:VEVENT
 UID:e1sad061-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T160000
 DTEND;TZID=Europe/Warsaw:20261220T174000
-SUMMARY:Opowieść wigilijna
+SUMMARY:Opowieść wigilijna (wyprzedane)
 LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Bilety: https://bilety.bajpomorski.pl/M
- SI/mvc/pl?sort=NameDesc&date=2026-12-20&datestart=0 Źródło: https://baj
- pomorski.pl/spektakle/opowiesc-wigilijna/
+DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
+ akle/opowiesc-wigilijna/
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:earua8-20261220@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261220T160000
+DTEND;TZID=Europe/Warsaw:20261220T170000
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
 UID:e10w39hm-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T163000
 DTEND;TZID=Europe/Warsaw:20261220T173000
 SUMMARY:„O sroczce\, która za morze odlecieć nie chciała”\, czyli ko
@@ -682,8 +556,41 @@ URL:https://jordanki.torun.pl/event/o-sroczce-ktora-za-morze-odleciec-nie-c
  hciala-czyli-koncert-na-powitanie-zimy-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:e182uhwb-20261222@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261222T140000
+DTEND;TZID=Europe/Warsaw:20261222T150000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
+UID:e10q7khi-20261222@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261222T160000
+DTEND;TZID=Europe/Warsaw:20261222T170000
+SUMMARY:Elf. Świąteczne życzenie
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
+ f-swiateczne-zyczenie/
+URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
+END:VEVENT
+BEGIN:VEVENT
+UID:e18h5m2x-20261223@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261223T140000
+DTEND;TZID=Europe/Warsaw:20261223T150000
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
 UID:e17jomwx-20261230@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261230T120000
 DTEND;TZID=Europe/Warsaw:20261230T130000
 SUMMARY:Śpiąca Królewna — Sylwester dla dzieci
@@ -695,7 +602,7 @@ URL:https://bajpomorski.pl/spektakle/spiaca-krolewna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e6g22r9-20261230@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261230T160000
 DTEND;TZID=Europe/Warsaw:20261230T170000
 SUMMARY:Śpiąca Królewna — Sylwester dla dzieci
@@ -707,7 +614,7 @@ URL:https://bajpomorski.pl/spektakle/spiaca-krolewna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1yz4cwh-20270102@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270102T120000
 DTEND;TZID=Europe/Warsaw:20270102T130000
 SUMMARY:Elmer. Słoń w kratkę
@@ -719,7 +626,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:etf5f23-20270102@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270102T140000
 DTEND;TZID=Europe/Warsaw:20270102T150000
 SUMMARY:Elmer. Słoń w kratkę
@@ -731,7 +638,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:eeyzrb0-20270103@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270103T120000
 DTEND;TZID=Europe/Warsaw:20270103T130000
 SUMMARY:Elmer. Słoń w kratkę
@@ -743,7 +650,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1krgt62-20270103@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270103T140000
 DTEND;TZID=Europe/Warsaw:20270103T150000
 SUMMARY:Elmer. Słoń w kratkę
@@ -755,18 +662,19 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e11ni8sb-20270105@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270105T093000
 DTEND;TZID=Europe/Warsaw:20270105T103000
 SUMMARY:Elmer. Słoń w kratkę
 LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:Źródło: https://bajpomorski.pl/spektakle/elmer-slon-w-kratke
- /
+DESCRIPTION:Bilety: https://bilety.bajpomorski.pl/MSI/mvc/pl?sort=NameDesc&
+ date=2027-01-05&datestart=0 Źródło: https://bajpomorski.pl/spektakle/el
+ mer-slon-w-kratke/
 URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1o3h4n6-20270108@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270108T093000
 DTEND;TZID=Europe/Warsaw:20270108T103000
 SUMMARY:Elmer. Słoń w kratkę
@@ -777,7 +685,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e15krwqe-20270109@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270109T120000
 DTEND;TZID=Europe/Warsaw:20270109T130000
 SUMMARY:Elmer. Słoń w kratkę
@@ -789,7 +697,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1fvbexs-20270109@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270109T140000
 DTEND;TZID=Europe/Warsaw:20270109T150000
 SUMMARY:Elmer. Słoń w kratkę
@@ -801,7 +709,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:exh4xiw-20270110@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270110T120000
 DTEND;TZID=Europe/Warsaw:20270110T130000
 SUMMARY:Elmer. Słoń w kratkę
@@ -813,7 +721,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1df5nse-20270110@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270110T140000
 DTEND;TZID=Europe/Warsaw:20270110T150000
 SUMMARY:Elmer. Słoń w kratkę
@@ -825,7 +733,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e6qp49-20270114@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270114T093000
 DTEND;TZID=Europe/Warsaw:20270114T101500
 SUMMARY:Puszek
@@ -835,7 +743,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:e17tbgs-20270115@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270115T093000
 DTEND;TZID=Europe/Warsaw:20270115T101500
 SUMMARY:Puszek
@@ -845,7 +753,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1wqm3c2-20270116@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270116T120000
 DTEND;TZID=Europe/Warsaw:20270116T124500
 SUMMARY:Puszek
@@ -857,7 +765,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:ey42rjw-20270116@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270116T140000
 DTEND;TZID=Europe/Warsaw:20270116T144500
 SUMMARY:Puszek
@@ -869,7 +777,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:e18ul56v-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T120000
 DTEND;TZID=Europe/Warsaw:20270117T124500
 SUMMARY:Puszek
@@ -881,7 +789,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:e17hvmb9-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T140000
 DTEND;TZID=Europe/Warsaw:20270117T144500
 SUMMARY:Puszek
@@ -893,7 +801,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:efagrmk-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T150000
 DTEND;TZID=Europe/Warsaw:20270117T160000
 SUMMARY:„Tango z dziadkiem” — koncert dla dzieci i rodziców
@@ -905,7 +813,7 @@ URL:https://jordanki.torun.pl/event/tango-z-dziadkiem/
 END:VEVENT
 BEGIN:VEVENT
 UID:e129lc94-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T163000
 DTEND;TZID=Europe/Warsaw:20270117T173000
 SUMMARY:„Tango z dziadkiem” — koncert dla dzieci i rodziców
@@ -917,7 +825,7 @@ URL:https://jordanki.torun.pl/event/tango-z-dziadkiem-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:ezp53do-20270120@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270120T093000
 DTEND;TZID=Europe/Warsaw:20270120T101500
 SUMMARY:Puszek
@@ -927,7 +835,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:eczbfs1-20270120@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270120T113000
 DTEND;TZID=Europe/Warsaw:20270120T121500
 SUMMARY:Puszek
@@ -937,7 +845,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:ei9u5kp-20270121@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270121T093000
 DTEND;TZID=Europe/Warsaw:20270121T101500
 SUMMARY:Puszek
@@ -947,7 +855,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:e157po0k-20270122@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270122T093000
 DTEND;TZID=Europe/Warsaw:20270122T102500
 SUMMARY:Kapelusz Pani Wrony
@@ -958,7 +866,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:e6piigz-20270122@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270122T113000
 DTEND;TZID=Europe/Warsaw:20270122T121500
 SUMMARY:Puszek
@@ -968,7 +876,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1wh0bbk-20270123@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270123T120000
 DTEND;TZID=Europe/Warsaw:20270123T125500
 SUMMARY:Kapelusz Pani Wrony
@@ -980,7 +888,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:ewbf2vg-20270124@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270124T110000
 DTEND;TZID=Europe/Warsaw:20270124T120000
 SUMMARY:Niedziela w teatrze — Dziadkowie i dziatki
@@ -991,7 +899,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:ekbn6tt-20270124@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270124T120000
 DTEND;TZID=Europe/Warsaw:20270124T125500
 SUMMARY:Kapelusz Pani Wrony
@@ -1003,7 +911,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:evy5kww-20270126@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270126T093000
 DTEND;TZID=Europe/Warsaw:20270126T102500
 SUMMARY:Kapelusz Pani Wrony
@@ -1014,7 +922,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:eeb8u5b-20270126@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270126T113000
 DTEND;TZID=Europe/Warsaw:20270126T122500
 SUMMARY:Kapelusz Pani Wrony
@@ -1025,7 +933,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:enuravj-20270127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270127T093000
 DTEND;TZID=Europe/Warsaw:20270127T102500
 SUMMARY:Kapelusz Pani Wrony
@@ -1036,7 +944,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1yrznbk-20270127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270127T113000
 DTEND;TZID=Europe/Warsaw:20270127T122500
 SUMMARY:Kapelusz Pani Wrony
@@ -1047,7 +955,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1gj75p6-20270128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270128T093000
 DTEND;TZID=Europe/Warsaw:20270128T102500
 SUMMARY:Kapelusz Pani Wrony
@@ -1058,7 +966,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:elgrp0x-20270128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270128T113000
 DTEND;TZID=Europe/Warsaw:20270128T122500
 SUMMARY:Kapelusz Pani Wrony
@@ -1069,7 +977,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:e9cgecp-20270129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270129T093000
 DTEND;TZID=Europe/Warsaw:20270129T102500
 SUMMARY:Kapelusz Pani Wrony
@@ -1080,7 +988,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:e68a8le-20270129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270129T113000
 DTEND;TZID=Europe/Warsaw:20270129T122500
 SUMMARY:Kapelusz Pani Wrony
@@ -1091,7 +999,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:eznqb28-20270130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270130T120000
 DTEND;TZID=Europe/Warsaw:20270130T125500
 SUMMARY:Kapelusz Pani Wrony
@@ -1103,7 +1011,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:e13fpobb-20270131@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270131T120000
 DTEND;TZID=Europe/Warsaw:20270131T130000
 SUMMARY:Niedźwiedź i Masza\, czyli gdzie moja kasza?
@@ -1116,7 +1024,7 @@ URL:https://bajpomorski.pl/spektakle/niedzwiedz-i-masza-czyli-gdzie-moja-ka
 END:VEVENT
 BEGIN:VEVENT
 UID:e1pxjzod-20270131@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270131T140000
 DTEND;TZID=Europe/Warsaw:20270131T150000
 SUMMARY:Niedźwiedź i Masza\, czyli gdzie moja kasza?

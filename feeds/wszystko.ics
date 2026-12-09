@@ -24,1694 +24,8 @@ TZNAME:CEST
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e11cs557-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T093000
-DTEND;TZID=Europe/Warsaw:20261127T113000
-SUMMARY:Ćwiczenia stylistyczne
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3770 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:etw0tbn-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T123000
-DTEND;TZID=Europe/Warsaw:20261127T143000
-SUMMARY:Ćwiczenia stylistyczne
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3771 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1q6c7f9-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T160000
-DTEND;TZID=Europe/Warsaw:20261127T180000
-SUMMARY:Lalka
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/la
- lka/
-URL:https://csw.torun.pl/kino/lalka/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1kg5i8a-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T170000
-DTEND;TZID=Europe/Warsaw:20261127T183000
-SUMMARY:Książka z TREszczem — prelekcje i warsztaty: jak osiągnąć od
- porność psychiczną
-LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/27-listopada-ksiazka-z-tr
- eszczem-prelekcje-i-warsztaty-jak-osiagnac-odpornosc-psychiczna
-URL:https://ksiaznica.torun.pl/27-listopada-ksiazka-z-treszczem-prelekcje-i
- -warsztaty-jak-osiagnac-odpornosc-psychiczna
-END:VEVENT
-BEGIN:VEVENT
-UID:e18kdp5f-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T173000
-DTEND;TZID=Europe/Warsaw:20261127T190000
-SUMMARY:Spotkanie z Bartkiem Kieżunem
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/27-listopad
- a-spotkanie-z-bartkiem-kiezunem-torunski-festiwal-ksiazki
-URL:https://ksiaznica.torun.pl/27-listopada-spotkanie-z-bartkiem-kiezunem-t
- orunski-festiwal-ksiazki
-END:VEVENT
-BEGIN:VEVENT
-UID:e1s7wf8x-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T180000
-DTEND;TZID=Europe/Warsaw:20261127T200000
-SUMMARY:Noce i dnie (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e8wpfyx-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T180000
-DTEND;TZID=Europe/Warsaw:20261127T193000
-SUMMARY:Na drogach duszy. Dźwiękowa podróż ze Stanisławem Przybyszewsk
- im — premiera słuchowiska
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/na-dro
- gach-duszy-dzwiekowa-podroz-ze-stanislawem-przybyszewskim/
-URL:https://csw.torun.pl/literatura/na-drogach-duszy-dzwiekowa-podroz-ze-st
- anislawem-przybyszewskim/
-END:VEVENT
-BEGIN:VEVENT
-UID:ei8ycjn-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T180000
-DTEND;TZID=Europe/Warsaw:20261127T190000
-SUMMARY:Etnofotografie Wileńszczyzny — wernisaż wystawy
-LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
-DESCRIPTION:Źródło: https://etnomuzeum.pl/wydarzenia/etnofotografie-wile
- nszczyzny-wernisaz-wystawy/
-URL:https://etnomuzeum.pl/wydarzenia/etnofotografie-wilenszczyzny-wernisaz-
- wystawy/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1bbmfyc-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T190000
-DTEND;TZID=Europe/Warsaw:20261127T210000
-SUMMARY:„Nebenan” / „Po sąsiedzku” — Deutsches Theater Göttinge
- n
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł w przedsprzedaży\, 50 zł od tygodnia przed spektaklem.
-  Bilety: https://bilety.bajpomorski.pl/MSI/mvc/pl?sort=NameDesc&date=2026-
- 11-27&datestart=0 Źródło: https://bajpomorski.pl/spektakle/nebenan-deut
- sches-theater-gottingen/
-URL:https://bajpomorski.pl/spektakle/nebenan-deutsches-theater-gottingen/
-END:VEVENT
-BEGIN:VEVENT
-UID:egc3oxc-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T190000
-DTEND;TZID=Europe/Warsaw:20261127T203000
-SUMMARY:Spotkanie z Tomaszem Jastrunem
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/27-listopad
- a-spotkanie-z-tomaszem-jastrunem-torunski-festiwal-ksiazki
-URL:https://ksiaznica.torun.pl/27-listopada-spotkanie-z-tomaszem-jastrunem-
- torunski-festiwal-ksiazki
-END:VEVENT
-BEGIN:VEVENT
-UID:e14ssgw3-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T190000
-DTEND;TZID=Europe/Warsaw:20261127T203000
-SUMMARY:Dom\, w którym mieszkasz najbardziej — spotkanie z Justyną Kró
- l-Filipiuk
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/27-listopad
- a-dom-w-ktorym-mieszkasz-najbardziej-spotkanie-z-justyna-krol-filipiuk
-URL:https://ksiaznica.torun.pl/27-listopada-dom-w-ktorym-mieszkasz-najbardz
- iej-spotkanie-z-justyna-krol-filipiuk
-END:VEVENT
-BEGIN:VEVENT
-UID:e1qqwxa0-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T190000
-DTEND;TZID=Europe/Warsaw:20261127T210000
-SUMMARY:Zobaczysz wszystko
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/zo
- baczysz-wszystko/
-URL:https://csw.torun.pl/kino/zobaczysz-wszystko/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1whxpnu-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T190000
-DTEND;TZID=Europe/Warsaw:20261127T210000
-SUMMARY:Pink Floyd Tribute — The Echoes Project
-LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:Bilety: https://www.kupbilecik.pl/pl/event/212367/torun/pink-fl
- oyd-tribute-the-echoes-project Źródło: https://odnowa.umk.pl/wydarzenie
- /pink-floyd-tribute/
-URL:https://odnowa.umk.pl/wydarzenie/pink-floyd-tribute/
-END:VEVENT
-BEGIN:VEVENT
-UID:e11p812x-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Akademia Twórczych Pomysłów. Jesień w Stumilowym Lesie
-LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/27-listopada-akademia-two
- rczych-pomyslow-jesien-w-stumilowym-lesie
-URL:https://ksiaznica.torun.pl/27-listopada-akademia-tworczych-pomyslow-jes
- ien-w-stumilowym-lesie
-END:VEVENT
-BEGIN:VEVENT
-UID:et8c78c-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T110000
-DTEND;TZID=Europe/Warsaw:20261128T120000
-SUMMARY:Oprowadzanie po Ratuszu Staromiejskim z przewodnikiem
-LOCATION:Ratusz Staromiejski\, Rynek Staromiejski 1\, Toruń
-DESCRIPTION:w cenie biletu wstępu do Ratusza. Bilety: https://bilety.muzeu
- m.torun.pl/ Źródło: https://muzeum.torun.pl/aktualnosci/oprowadzanie-po
- -ratuszu-staromiejskim/
-URL:https://muzeum.torun.pl/aktualnosci/oprowadzanie-po-ratuszu-staromiejsk
- im/
-END:VEVENT
-BEGIN:VEVENT
-UID:e8z4tuz-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T120000
-DTEND;TZID=Europe/Warsaw:20261128T130000
-SUMMARY:Poznaj teatr EXTREME! (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev1swys-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T120000
-DTEND;TZID=Europe/Warsaw:20261128T133000
-SUMMARY:Notatnik malarski — warsztaty dla młodzieży i dorosłych
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:30 zł. Źródło: https://csw.torun.pl/edukacja/notatnik-malar
- ski-warsztaty-dla-mlodziezy-i-osob-doroslych-listopad-2026/
-URL:https://csw.torun.pl/edukacja/notatnik-malarski-warsztaty-dla-mlodziezy
- -i-osob-doroslych-listopad-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1ml6kd-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T140000
-DTEND;TZID=Europe/Warsaw:20261128T150000
-SUMMARY:Poznaj teatr EXTREME! (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:emvm3cx-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T140000
-DTEND;TZID=Europe/Warsaw:20261128T153000
-SUMMARY:Rola sportu i kultury fizycznej w codzienności mieszkańców — w
- ykład
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/28-listopad
- a-rola-sportu-i-kultury-fizycznej-w-codziennosci-mieszkancow
-URL:https://ksiaznica.torun.pl/28-listopada-rola-sportu-i-kultury-fizycznej
- -w-codziennosci-mieszkancow
-END:VEVENT
-BEGIN:VEVENT
-UID:etg9mxf-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T150000
-DTEND;TZID=Europe/Warsaw:20261128T172000
-SUMMARY:Klaps! 50 twarzy Greya
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:bilety od 80 zł. Bilety: https://adria-art.pl/repertuar/21/tea
- tr-klaps-50-twarzy-greya Źródło: https://jordanki.torun.pl/event/klaps-
- 50-twarzy-greya-3-2/
-URL:https://jordanki.torun.pl/event/klaps-50-twarzy-greya-3-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:euj6cq0-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T160000
-DTEND;TZID=Europe/Warsaw:20261128T173000
-SUMMARY:Toruński Festiwal Książki: spotkanie z Sylwią Zientek („Mela 
- Muter. Wierna sobie”)
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/toruns
- ki-festiwal-ksiazki-spotkania-w-csw/
-URL:https://csw.torun.pl/literatura/torunski-festiwal-ksiazki-spotkania-w-c
- sw/
-END:VEVENT
-BEGIN:VEVENT
-UID:e5y3vu1-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T163000
-DTEND;TZID=Europe/Warsaw:20261128T173000
-SUMMARY:Elmer. Słoń w kratkę — premiera
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:Bilety: https://bilety.bajpomorski.pl/MSI/mvc/pl?sort=NameDesc&
- date=2026-11-28&datestart=0 Źródło: https://bajpomorski.pl/spektakle/el
- mer-slon-w-kratke/
-URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
-END:VEVENT
-BEGIN:VEVENT
-UID:e11a54qs-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T180000
-DTEND;TZID=Europe/Warsaw:20261128T200000
-SUMMARY:Noce i dnie (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e5k6o9j-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T190000
-DTEND;TZID=Europe/Warsaw:20261128T212000
-SUMMARY:Klaps! 50 twarzy Greya
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:bilety od 80 zł. Bilety: https://adria-art.pl/repertuar/21/tea
- tr-klaps-50-twarzy-greya Źródło: https://jordanki.torun.pl/event/klaps-
- 50-twarzy-greya-3/
-URL:https://jordanki.torun.pl/event/klaps-50-twarzy-greya-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1arjcgm-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T190000
-DTEND;TZID=Europe/Warsaw:20261128T203000
-SUMMARY:Spotkanie z Barbarą Wysoczańską
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/28-listopad
- a-spotkanie-z-barbara-wysoczanska-torunski-festiwal-ksiazki
-URL:https://ksiaznica.torun.pl/28-listopada-spotkanie-z-barbara-wysoczanska
- -torunski-festiwal-ksiazki
-END:VEVENT
-BEGIN:VEVENT
-UID:e1nokrcn-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T190000
-DTEND;TZID=Europe/Warsaw:20261128T210000
-SUMMARY:Meteroids — koncert z okazji 30. urodzin Radia Sfera
-LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:Źródło: https://odnowa.umk.pl/wydarzenie/meteroids/
-URL:https://odnowa.umk.pl/wydarzenie/meteroids/
-END:VEVENT
-BEGIN:VEVENT
-UID:e16hy3z8-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T110000
-DTEND;TZID=Europe/Warsaw:20261129T120000
-SUMMARY:Etnoigraszki: Szkoła? Cepy i stodoła!
-LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
-DESCRIPTION:20 zł\, ulgowy 15 zł\, rodzinny 50 zł. Bilety: https://www.b
- ilety24.pl/inne/1404-etnoigraszki-szkola-cepy-i-stodola-169091?id=1013372 
- Źródło: https://etnomuzeum.pl/wydarzenia/etnoigraszki-szkola-cepy-i-sto
- dola/
-URL:https://etnomuzeum.pl/wydarzenia/etnoigraszki-szkola-cepy-i-stodola/
-END:VEVENT
-BEGIN:VEVENT
-UID:ef7mmig-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T120000
-DTEND;TZID=Europe/Warsaw:20261129T130000
-SUMMARY:Elmer. Słoń w kratkę
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:Bilety: https://bilety.bajpomorski.pl/MSI/mvc/pl?sort=NameDesc&
- date=2026-11-29&datestart=0 Źródło: https://bajpomorski.pl/spektakle/el
- mer-slon-w-kratke/
-URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1w0zmfy-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T123000
-DTEND;TZID=Europe/Warsaw:20261129T143000
-SUMMARY:Zobaczysz wszystko
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/zo
- baczysz-wszystko/
-URL:https://csw.torun.pl/kino/zobaczysz-wszystko/
-END:VEVENT
-BEGIN:VEVENT
-UID:e73s2wd-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T130000
-DTEND;TZID=Europe/Warsaw:20261129T160000
-SUMMARY:Koncert Wokalistów Studia Wokalnego Działowa-Art
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kultur
- alny-hub/koncert-studia-wokalnego-dzialowa-art/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/koncert-st
- udia-wokalnego-dzialowa-art/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1tie8a6-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T140000
-DTEND;TZID=Europe/Warsaw:20261129T150000
-SUMMARY:Elmer. Słoń w kratkę (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:Źródło: https://bajpomorski.pl/spektakle/elmer-slon-w-kratke
- /
-URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1octrc1-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T150000
-DTEND;TZID=Europe/Warsaw:20261129T163000
-SUMMARY:Spotkanie z Mikołajem Grynbergiem
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/29-listopad
- a-spotkanie-z-mikolajem-grynbergiem-torunski-festiwal-ksiazki
-URL:https://ksiaznica.torun.pl/29-listopada-spotkanie-z-mikolajem-grynbergi
- em-torunski-festiwal-ksiazki
-END:VEVENT
-BEGIN:VEVENT
-UID:e2fr67d-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T160000
-DTEND;TZID=Europe/Warsaw:20261129T180000
-SUMMARY:Noce i dnie
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3766 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1p45bcv-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T160000
-DTEND;TZID=Europe/Warsaw:20261129T180000
-SUMMARY:Lalka
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/la
- lka/
-URL:https://csw.torun.pl/kino/lalka/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1ii041l-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T170000
-DTEND;TZID=Europe/Warsaw:20261129T190000
-SUMMARY:Golden Hits of Queen vol. 2 — koncert andrzejkowy
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1325
- &idt=e63b1927f0a35fab383e32522d916231 Źródło: https://jordanki.torun.pl
- /event/golden-hits-of-queen-2/
-URL:https://jordanki.torun.pl/event/golden-hits-of-queen-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:e6gjkd2-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T170000
-DTEND;TZID=Europe/Warsaw:20261129T183000
-SUMMARY:Spotkanie z Antoniną Tosiek
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/29-listopad
- a-spotkanie-z-antonina-tosiek-torunski-festiwal-ksiazki
-URL:https://ksiaznica.torun.pl/29-listopada-spotkanie-z-antonina-tosiek-tor
- unski-festiwal-ksiazki
-END:VEVENT
-BEGIN:VEVENT
-UID:eiczkhm-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T190000
-DTEND;TZID=Europe/Warsaw:20261129T210000
-SUMMARY:Zobaczysz wszystko
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/zo
- baczysz-wszystko/
-URL:https://csw.torun.pl/kino/zobaczysz-wszystko/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1fp3szd-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T200000
-DTEND;TZID=Europe/Warsaw:20261129T220000
-SUMMARY:Ćwiczenia stylistyczne (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1qs6zfk-20261130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261130T170000
-DTEND;TZID=Europe/Warsaw:20261130T180000
-SUMMARY:Chełmionkowe Andrzejki — zajęcia dla przedszkolaków z rodzicam
- i
-LOCATION:Biblioteka Chełmionka\, ul. Żwirki i Wigury 39/41\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/30-listopada-chelmionkowe
- -andrzejki
-URL:https://ksiaznica.torun.pl/30-listopada-chelmionkowe-andrzejki
-END:VEVENT
-BEGIN:VEVENT
-UID:e1dv8x6k-20261130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261130T180000
-DTEND;TZID=Europe/Warsaw:20261130T190000
-SUMMARY:Cykliczne warsztaty wokalne
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:wstęp wolny. Źródło: https://www.tak.torun.pl/co-robimy/wyd
- arzenia-kulturalny-hub/warsztaty-wokalne-grupa-warsztatowa/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
- wokalne-grupa-warsztatowa/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1sre4vb-20261130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261130T180000
-DTEND;TZID=Europe/Warsaw:20261130T200000
-SUMMARY:Salonik Gamingowy w Kulturalnym hubie
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Bilety: https://www.tak.torun.pl/hub/zakup/?bilet=98986 Źród
- ło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/otwarty-
- salonik-gamingowy/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/otwarty-sa
- lonik-gamingowy/
-END:VEVENT
-BEGIN:VEVENT
-UID:eswwssy-20261130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261130T190000
-DTEND;TZID=Europe/Warsaw:20261130T210000
-SUMMARY:Patrycja Markowska — 25 lat na scenie
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://www.kupbilecik.pl/pl/event/165250/torun/patrycj
- a-markowska Źródło: https://jordanki.torun.pl/event/patrycja-markowska/
-URL:https://jordanki.torun.pl/event/patrycja-markowska/
-END:VEVENT
-BEGIN:VEVENT
-UID:e16m7vne-20261130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261130T190000
-DTEND;TZID=Europe/Warsaw:20261130T210000
-SUMMARY:Dom o Zielonych Progach
-LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:Bilety: https://biletyna.pl/koncert/Dom-o-Zielonych-Progach/Tor
- un Źródło: https://odnowa.umk.pl/wydarzenie/dom-o-zielonych-progach/
-URL:https://odnowa.umk.pl/wydarzenie/dom-o-zielonych-progach/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1kigfzn-20261130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Zanim napisałaś „Dzień dobry\, Asiu” — spotkanie z Joanną
-  Waszin
-LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/30-listopada-zanim-napisa
- las-dzien-dobry-asiu-spotkanie-z-joanna-waszin
-URL:https://ksiaznica.torun.pl/30-listopada-zanim-napisalas-dzien-dobry-asi
- u-spotkanie-z-joanna-waszin
-END:VEVENT
-BEGIN:VEVENT
-UID:ebutb89-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T100000
-DTEND;TZID=Europe/Warsaw:20261201T110000
-SUMMARY:Elmer. Słoń w kratkę (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:Źródło: https://bajpomorski.pl/spektakle/elmer-slon-w-kratke
- /
-URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
-END:VEVENT
-BEGIN:VEVENT
-UID:e11a4lrh-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T113000
-DTEND;TZID=Europe/Warsaw:20261201T133000
-SUMMARY:Wtorek dla seniora
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Bilety: https://www.tak.torun.pl/hub/zakup/?bilet=95882 Źród
- ło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztat
- y-wtorek-dla-seniora/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
- wtorek-dla-seniora/
-END:VEVENT
-BEGIN:VEVENT
-UID:e19x43bz-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T120000
-DTEND;TZID=Europe/Warsaw:20261201T130000
-SUMMARY:Dzień na plus — spacer dla seniorów po wystawie Przeglądu Sztu
- ki Książki
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł. Źródło: https://csw.torun.pl/sztuka/dzien-na-plus-sp
- acer-dla-seniorow-po-wystawie-2-ogolnopolski-przeglad-sztuki-ksiazki-2/
-URL:https://csw.torun.pl/sztuka/dzien-na-plus-spacer-dla-seniorow-po-wystaw
- ie-2-ogolnopolski-przeglad-sztuki-ksiazki-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1sl0c2n-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T120000
-DTEND;TZID=Europe/Warsaw:20261201T133000
-SUMMARY:Pracownia biżuterii UV — spinki do mankietów
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:45 zł. Źródło: https://csw.torun.pl/literatura/sztuka-uzytk
- owa-pracownia-bizuterii-uv-spinki-do-mankietow/
-URL:https://csw.torun.pl/literatura/sztuka-uzytkowa-pracownia-bizuterii-uv-
- spinki-do-mankietow/
-END:VEVENT
-BEGIN:VEVENT
-UID:ez4urjq-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T163000
-DTEND;TZID=Europe/Warsaw:20261201T183000
-SUMMARY:Lalka
-LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:15 zł\, ulgowy 12 zł. Bilety: https://www.bilety24.pl/kup-bil
- et-na-1634-lalka-171178?id=1025410 Źródło: https://odnowa.umk.pl/kino/l
- alka/
-URL:https://odnowa.umk.pl/kino/lalka/
-END:VEVENT
-BEGIN:VEVENT
-UID:ewnrpjw-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T170000
-DTEND;TZID=Europe/Warsaw:20261201T190000
-SUMMARY:Warsztaty fotograficzne dla dorosłych
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kultur
- alny-hub/warsztaty-fotograficzne-dorosli-hub/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
- fotograficzne-dorosli-hub/
-END:VEVENT
-BEGIN:VEVENT
-UID:eodqkz3-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T180000
-DTEND;TZID=Europe/Warsaw:20261201T200000
-SUMMARY:Warsztaty literackie dla dorosłych
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:wstęp wolny. Bilety: https://www.tak.torun.pl/hub/zakup/?bilet
- =82054 Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny
- -hub/warsztaty-literackie-dla-doroslych-2/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
- literackie-dla-doroslych-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:e14uh3oz-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T180000
-DTEND;TZID=Europe/Warsaw:20261201T193000
-SUMMARY:Felieton jako sztuka patrzenia na świat z dystansem — spotkanie 
- z Agatą Passent
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/1-grudnia-f
- elieton-jako-sztuka-patrzenia-na-swiat-z-dystansem-spotkanie-z-agata-passe
- nt
-URL:https://ksiaznica.torun.pl/1-grudnia-felieton-jako-sztuka-patrzenia-na-
- swiat-z-dystansem-spotkanie-z-agata-passent
-END:VEVENT
-BEGIN:VEVENT
-UID:eb5hhok-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T180000
-DTEND;TZID=Europe/Warsaw:20261201T200000
-SUMMARY:Powidoki — seans i spotkanie z Pawłem Edelmanem
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:Źródło: https://csw.torun.pl/kino/powidoki-spotkanie-z-pawle
- m-edelmanem/
-URL:https://csw.torun.pl/kino/powidoki-spotkanie-z-pawlem-edelmanem/
-END:VEVENT
-BEGIN:VEVENT
-UID:eo1w39s-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T190000
-DTEND;TZID=Europe/Warsaw:20261201T203000
-SUMMARY:Andrzej Poniedzielski — „Dobry wieczór…?”
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://bilety.adria-art.pl/event/view/id/642656/kabare
- ty-andrzej-poniedzielski-dobry-wieczor Źródło: https://jordanki.torun.p
- l/event/andrzej-poniedzielski-dobry-wieczor/
-URL:https://jordanki.torun.pl/event/andrzej-poniedzielski-dobry-wieczor/
-END:VEVENT
-BEGIN:VEVENT
-UID:ea8oddq-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T191500
-DTEND;TZID=Europe/Warsaw:20261201T211500
-SUMMARY:APF: Dybuk | Droga młodych (Mir Kumen On)
-LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:15 zł\, ulgowy 12 zł. Bilety: https://www.bilety24.pl/kup-bil
- et-na-1634-akademia-polskiego-filmu-dybuk-droga-mlodych-mir-kumen-on--1642
- 47?id=985693 Źródło: https://odnowa.umk.pl/kino/akademia-polskiego-film
- u-dybuk-droga-mlodych-mir-kumen-on/
-URL:https://odnowa.umk.pl/kino/akademia-polskiego-filmu-dybuk-droga-mlodych
- -mir-kumen-on/
-END:VEVENT
-BEGIN:VEVENT
-UID:eisuwzw-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T093000
-DTEND;TZID=Europe/Warsaw:20261202T111000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:emad7ex-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T120000
-DTEND;TZID=Europe/Warsaw:20261202T134000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:erbbej2-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T160000
-DTEND;TZID=Europe/Warsaw:20261202T173000
-SUMMARY:Dzień Piernika — Środy z przyrodą w bibliotece
-LOCATION:Biblioteka Multimedialna Pod Bażantem\, ul. Fałata 35\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/2-grudnia-d
- zien-piernika-srody-z-przyroda-w-bibliotece
-URL:https://ksiaznica.torun.pl/2-grudnia-dzien-piernika-srody-z-przyroda-w-
- bibliotece
-END:VEVENT
-BEGIN:VEVENT
-UID:e18l5k15-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T163000
-DTEND;TZID=Europe/Warsaw:20261202T180000
-SUMMARY:Pracownia biżuterii UV — spinki do mankietów
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:45 zł. Źródło: https://csw.torun.pl/literatura/sztuka-uzytk
- owa-pracownia-bizuterii-uv-spinki-do-mankietow/
-URL:https://csw.torun.pl/literatura/sztuka-uzytkowa-pracownia-bizuterii-uv-
- spinki-do-mankietow/
-END:VEVENT
-BEGIN:VEVENT
-UID:edqqija-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T170000
-DTEND;TZID=Europe/Warsaw:20261202T190000
-SUMMARY:Krąg Kobiet — Taniec Dakini
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kultur
- alny-hub/pazdziernik-krag-kobiet-taniec-dakini-listopad/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/pazdzierni
- k-krag-kobiet-taniec-dakini-listopad/
-END:VEVENT
-BEGIN:VEVENT
-UID:eilhz0w-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T180000
-DTEND;TZID=Europe/Warsaw:20261202T193000
-SUMMARY:Cierpliwe Genowefy\, bezwstydne Magdaleny — spotkanie z Anną Brz
- ezińską
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/2-grudnia-c
- ierpliwe-genowefy-bezwstydne-magdaleny-spotkanie-z-anna-brzezinska
-URL:https://ksiaznica.torun.pl/2-grudnia-cierpliwe-genowefy-bezwstydne-magd
- aleny-spotkanie-z-anna-brzezinska
-END:VEVENT
-BEGIN:VEVENT
-UID:e1ay0zqi-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T190000
-DTEND;TZID=Europe/Warsaw:20261202T210000
-SUMMARY:Zobaczysz wszystko
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/zo
- baczysz-wszystko/
-URL:https://csw.torun.pl/kino/zobaczysz-wszystko/
-END:VEVENT
-BEGIN:VEVENT
-UID:eti3nbn-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Finał konkursu filmowego „Nakręć zmiany”
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:Źródło: https://csw.torun.pl/kino/final-konkursu-nakrec-zmia
- ny/
-URL:https://csw.torun.pl/kino/final-konkursu-nakrec-zmiany/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1tzjpx1-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T093000
-DTEND;TZID=Europe/Warsaw:20261203T111000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1lned48-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T120000
-DTEND;TZID=Europe/Warsaw:20261203T134000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1f943fy-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T160000
-DTEND;TZID=Europe/Warsaw:20261203T190000
-SUMMARY:Kurs Brydża
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:wstęp wolny. Bilety: https://www.tak.torun.pl/hub/zakup/?bilet
- =99640 Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny
- -hub/kurs-brydza-hub/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/kurs-brydz
- a-hub/
-END:VEVENT
-BEGIN:VEVENT
-UID:emps4co-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T160000
-DTEND;TZID=Europe/Warsaw:20261203T173000
-SUMMARY:Poznajmy się i porozmawiajmy — polsko-ukraiński klub dyskusyjny
-LOCATION:Biblioteka Lelewela\, ul. Lelewela 3\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/3-grudnia-poznajmy-sie-i-
- porozmawiajmy
-URL:https://ksiaznica.torun.pl/3-grudnia-poznajmy-sie-i-porozmawiajmy
-END:VEVENT
-BEGIN:VEVENT
-UID:eg5z6b8-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T160000
-DTEND;TZID=Europe/Warsaw:20261203T180000
-SUMMARY:Lalka
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/la
- lka/
-URL:https://csw.torun.pl/kino/lalka/
-END:VEVENT
-BEGIN:VEVENT
-UID:eldtd0v-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T170000
-DTEND;TZID=Europe/Warsaw:20261203T180000
-SUMMARY:Kawaii. Sekrety uroczych rysunków — czarujący świat Harry’eg
- o Pottera
-LOCATION:Mediateka w Młynach\, ul. Kościuszki 77\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/3-grudnia-kawaii-sekrety-
- uroczych-rysunkow-czarujacy-swiat-harryego-pottera
-URL:https://ksiaznica.torun.pl/3-grudnia-kawaii-sekrety-uroczych-rysunkow-c
- zarujacy-swiat-harryego-pottera
-END:VEVENT
-BEGIN:VEVENT
-UID:ev5moaa-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T170000
-DTEND;TZID=Europe/Warsaw:20261203T183000
-SUMMARY:Święta z makramą — Klub Kreatywnych Katarzynki
-LOCATION:Biblioteka Multimedialna Pod Bażantem\, ul. Fałata 35\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/3-grudnia-s
- wieta-z-makrama-klub-kreatywnych-katarzynki
-URL:https://ksiaznica.torun.pl/3-grudnia-swieta-z-makrama-klub-kreatywnych-
- katarzynki
-END:VEVENT
-BEGIN:VEVENT
-UID:elqvr8s-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T180000
-DTEND;TZID=Europe/Warsaw:20261203T200000
-SUMMARY:Warsztaty Teatralne
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Bilety: https://www.tak.torun.pl/hub/zakup/?bilet=99089 Źród
- ło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztat
- y-teatralne-hub/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
- teatralne-hub/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1l9fgb0-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T180000
-DTEND;TZID=Europe/Warsaw:20261203T193000
-SUMMARY:Otwarte spotkanie przedmikołajkowe — Toruński Klub Poetów
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/3-grudnia-o
- twarte-spotkanie-przedmikolajkowe-torunski-klub-poetow
-URL:https://ksiaznica.torun.pl/3-grudnia-otwarte-spotkanie-przedmikolajkowe
- -torunski-klub-poetow
-END:VEVENT
-BEGIN:VEVENT
-UID:e862eua-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T180000
-DTEND;TZID=Europe/Warsaw:20261203T193000
-SUMMARY:Wieczór Toruński: Meletemata Thorunensia i początek czasopism na
- ukowych w XVIII-wiecznej Polsce
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/3-grudnia-wieczor-torunsk
- i-meletemata-thorunensia-i-poczatek-czasopism-naukowych-w-xviii-wiecznej
-URL:https://ksiaznica.torun.pl/3-grudnia-wieczor-torunski-meletemata-thorun
- ensia-i-poczatek-czasopism-naukowych-w-xviii-wiecznej
-END:VEVENT
-BEGIN:VEVENT
-UID:eydqc2r-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T180000
-DTEND;TZID=Europe/Warsaw:20261203T193000
-SUMMARY:Czym uwodzi dizajn — spotkanie z Małgorzatą Czyńską
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/czym-u
- wodzi-dizajn-spotkanie-z-malgorzata-czynska/
-URL:https://csw.torun.pl/literatura/czym-uwodzi-dizajn-spotkanie-z-malgorza
- ta-czynska/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1hwexpy-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T190000
-DTEND;TZID=Europe/Warsaw:20261203T210000
-SUMMARY:Kandyd\, czyli optymizm
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3808 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e5d0uno-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T190000
-DTEND;TZID=Europe/Warsaw:20261203T210000
-SUMMARY:Pod dachami Paryża 2
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1320
- &idt=176bd35d29fec06f9bc7e210e6727516 Źródło: https://jordanki.torun.pl
- /event/pod-dachami-paryza/
-URL:https://jordanki.torun.pl/event/pod-dachami-paryza/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1rofrrn-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T190000
-DTEND;TZID=Europe/Warsaw:20261203T210000
-SUMMARY:Zobaczysz wszystko
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/zo
- baczysz-wszystko/
-URL:https://csw.torun.pl/kino/zobaczysz-wszystko/
-END:VEVENT
-BEGIN:VEVENT
-UID:elwjxz2-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T190000
-DTEND;TZID=Europe/Warsaw:20261203T210000
-SUMMARY:Daria ze Śląska — „Halo. Co jest grane?” Tour
-LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:Bilety: https://biletyna.pl/koncert/Daria-ze-Slaska/Co-jest-gra
- ne-Tour/Torun Źródło: https://odnowa.umk.pl/wydarzenie/daria-ze-slaska-
- 2/
-URL:https://odnowa.umk.pl/wydarzenie/daria-ze-slaska-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1ant9qi-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T093000
-DTEND;TZID=Europe/Warsaw:20261204T111000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:emu7nav-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T120000
-DTEND;TZID=Europe/Warsaw:20261204T134000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1siuumy-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T143000
-DTEND;TZID=Europe/Warsaw:20261204T153000
-SUMMARY:Pikkuli i Świąteczny Renifer
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
- kkuli-i-swiateczny-renifer/
-URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1p199xg-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T161500
-DTEND;TZID=Europe/Warsaw:20261204T171500
-SUMMARY:Elf. Świąteczne życzenie
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
- f-swiateczne-zyczenie/
-URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
-END:VEVENT
-BEGIN:VEVENT
-UID:ehhddw8-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T170000
-DTEND;TZID=Europe/Warsaw:20261204T183000
-SUMMARY:Piękno ma wiele twarzy — spotkanie dla mam i córek
-LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/4-grudnia-piekno-ma-wiele
- -twarzy
-URL:https://ksiaznica.torun.pl/4-grudnia-piekno-ma-wiele-twarzy
-END:VEVENT
-BEGIN:VEVENT
-UID:etbafkw-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T170000
-DTEND;TZID=Europe/Warsaw:20261204T183000
-SUMMARY:Od Kopernika do TikToka — jak popularyzować naukę w XXI wieku? 
- Debata Kopernikańska
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/4-grudnia-od-kopernika-do
- -tiktoka-jak-popularyzowac-nauke-w-xxi-wieku-debata-kopernikanska
-URL:https://ksiaznica.torun.pl/4-grudnia-od-kopernika-do-tiktoka-jak-popula
- ryzowac-nauke-w-xxi-wieku-debata-kopernikanska
-END:VEVENT
-BEGIN:VEVENT
-UID:ehwdow1-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T180000
-DTEND;TZID=Europe/Warsaw:20261204T200000
-SUMMARY:Tierra viva
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/ti
- erra-viva/
-URL:https://csw.torun.pl/kino/tierra-viva/
-END:VEVENT
-BEGIN:VEVENT
-UID:e17xbosh-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T190000
-DTEND;TZID=Europe/Warsaw:20261204T210000
-SUMMARY:Kandyd\, czyli optymizm
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3809 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1uie2j7-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T190000
-DTEND;TZID=Europe/Warsaw:20261204T210000
-SUMMARY:Richard Bona — koncert z kwintetem (wyprzedane)
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/event/richard-bona-metropo
- lis-jazz-festival/
-URL:https://jordanki.torun.pl/event/richard-bona-metropolis-jazz-festival/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1uz1y31-20261204@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261204T200000
-DTEND;TZID=Europe/Warsaw:20261204T220000
-SUMMARY:Egon Schiele. Poza tabu
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/eg
- on-schiele-poza-tabu/
-URL:https://csw.torun.pl/kino/egon-schiele-poza-tabu/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1m1n03x-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T110000
-DTEND;TZID=Europe/Warsaw:20261205T120000
-SUMMARY:Poznaj teatr — mikołajkowe zwiedzanie teatru
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3829 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1mp0tsa-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T110000
-DTEND;TZID=Europe/Warsaw:20261205T123000
-SUMMARY:Z domowej półki do muzealnej gabloty. Biografie rzeczy z PRL — 
- prelekcja
-LOCATION:Dom Mikołaja Kopernika\, ul. Kopernika 15/17\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://muzeum.torun.pl/aktualnosci/mi
- kolajki-dla-doroslych-w-domu-mikolaja-kopernika/
-URL:https://muzeum.torun.pl/aktualnosci/mikolajki-dla-doroslych-w-domu-miko
- laja-kopernika/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1thjyog-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T120000
-DTEND;TZID=Europe/Warsaw:20261205T180000
-SUMMARY:X-Mas Kram — świąteczne targi rękodzieła
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny na targi. Źródło: https://csw.torun.pl/sztuka/x
- -mas-kram-2026-swiateczne-targi-rekodziela-w-csw/
-URL:https://csw.torun.pl/sztuka/x-mas-kram-2026-swiateczne-targi-rekodziela
- -w-csw/
-END:VEVENT
-BEGIN:VEVENT
-UID:e177vw2q-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T121500
-DTEND;TZID=Europe/Warsaw:20261205T131500
-SUMMARY:Mikołajki w Kinie Centrum: Pikkuli i Świąteczny Renifer
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-pikkuli-i-swiateczny-renifer/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-pikkuli-i-swiateczn
- y-renifer/
-END:VEVENT
-BEGIN:VEVENT
-UID:e8n37rv-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T130000
-DTEND;TZID=Europe/Warsaw:20261205T140000
-SUMMARY:Poznaj teatr — mikołajkowe zwiedzanie teatru
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3830 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:emr9bux-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T140000
-DTEND;TZID=Europe/Warsaw:20261205T150000
-SUMMARY:Mikołajki w Kinie Centrum: Warsztat Świętego Mikołaja
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-warsztat-swietego-mikolaja/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-warsztat-swietego-m
- ikolaja/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1kav6dn-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T160000
-DTEND;TZID=Europe/Warsaw:20261205T180000
-SUMMARY:Lekarz na telefon (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e15rpd5h-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T160000
-DTEND;TZID=Europe/Warsaw:20261205T210000
-SUMMARY:Mikograjki w Książnicy
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/5-grudnia-mikograjki-w-ks
- iaznicy
-URL:https://ksiaznica.torun.pl/5-grudnia-mikograjki-w-ksiaznicy
-END:VEVENT
-BEGIN:VEVENT
-UID:e1jtkddb-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T160000
-DTEND;TZID=Europe/Warsaw:20261205T170000
-SUMMARY:Mikołajki w Kinie Centrum: Elf. Świąteczne życzenie
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-elf-swiateczne-zyczenie/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-elf-swiateczne-zycz
- enie/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1pp9du-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T163000
-DTEND;TZID=Europe/Warsaw:20261205T183000
-SUMMARY:Klasyczny rap z Torunia (wyprzedane)
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/event/klasyczny-rap-z-toru
- nia-2/
-URL:https://jordanki.torun.pl/event/klasyczny-rap-z-torunia-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:e5cf1rj-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T180000
-DTEND;TZID=Europe/Warsaw:20261205T200000
-SUMMARY:Kandyd\, czyli optymizm
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3810 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:eesnf37-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T180000
-DTEND;TZID=Europe/Warsaw:20261205T200000
-SUMMARY:Egon Schiele. Poza tabu
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/eg
- on-schiele-poza-tabu/
-URL:https://csw.torun.pl/kino/egon-schiele-poza-tabu/
-END:VEVENT
-BEGIN:VEVENT
-UID:ezvsj88-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T200000
-DTEND;TZID=Europe/Warsaw:20261205T220000
-SUMMARY:Głosy (nie)oczywiste #4 / Miasto / Klasyczny rap z Torunia (wyprze
- dane)
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Źródło: https://jordanki.torun.pl/event/klasyczny-rap-z-toru
- nia/
-URL:https://jordanki.torun.pl/event/klasyczny-rap-z-torunia/
-END:VEVENT
-BEGIN:VEVENT
-UID:e12uvcpz-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T200000
-DTEND;TZID=Europe/Warsaw:20261205T220000
-SUMMARY:Tierra viva
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/ti
- erra-viva/
-URL:https://csw.torun.pl/kino/tierra-viva/
-END:VEVENT
-BEGIN:VEVENT
-UID:exrnlzs-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Ubierz choinkę\, obdaruj rodzinkę — warsztaty bożonarodzeniowe
-  z twórcami ludowymi
-LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
-DESCRIPTION:40 zł\, ulgowy 30 zł\, rodzinny 90 zł. Bilety: https://www.b
- ilety24.pl/inne/1404-warsztaty-bozonarodzeniowe-169995?id=1019465 Źródł
- o: https://etnomuzeum.pl/wydarzenia/ubierz-choinke-obdaruj-rodzinke-warszt
- aty-bozonarodzeniowe/
-URL:https://etnomuzeum.pl/wydarzenia/ubierz-choinke-obdaruj-rodzinke-warszt
- aty-bozonarodzeniowe/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1qysuqs-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T110000
-DTEND;TZID=Europe/Warsaw:20261206T120000
-SUMMARY:Niedziela w teatrze — mikołajkowo-piernikowa (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1i66nb9-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T110000
-DTEND;TZID=Europe/Warsaw:20261206T123000
-SUMMARY:Pieczęć pamięci — rzeźbiarski warsztat kopernikański
-LOCATION:Dom Mikołaja Kopernika\, ul. Kopernika 15/17\, Toruń
-DESCRIPTION:Źródło: https://muzeum.torun.pl/aktualnosci/mikolajki-dla-do
- roslych-w-domu-mikolaja-kopernika/
-URL:https://muzeum.torun.pl/aktualnosci/mikolajki-dla-doroslych-w-domu-miko
- laja-kopernika/
-END:VEVENT
-BEGIN:VEVENT
-UID:ey9memn-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T120000
-DTEND;TZID=Europe/Warsaw:20261206T170000
-SUMMARY:Mikołajkowa Wielka Garażówka 2026
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kultur
- alny-hub/mikolajkowa-wielka-garazowka-2026/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/mikolajkow
- a-wielka-garazowka-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1o8rr60-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T121500
-DTEND;TZID=Europe/Warsaw:20261206T131500
-SUMMARY:Mikołajki w Kinie Centrum: Warsztat Świętego Mikołaja
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-warsztat-swietego-mikolaja/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-warsztat-swietego-m
- ikolaja/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1pobd5v-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T140000
-DTEND;TZID=Europe/Warsaw:20261206T150000
-SUMMARY:Mikołajki w Kinie Centrum: Pikkuli i Świąteczny Renifer
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-pikkuli-i-swiateczny-renifer/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-pikkuli-i-swiateczn
- y-renifer/
-END:VEVENT
-BEGIN:VEVENT
-UID:e4hqwma-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T160000
-DTEND;TZID=Europe/Warsaw:20261206T180000
-SUMMARY:Lekarz na telefon (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:ezzej8l-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T160000
-DTEND;TZID=Europe/Warsaw:20261206T170000
-SUMMARY:List do św. Mikołaja — koncert familijny
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1336
- &idt=2e5f4eb720401f1f402c476982c33784 Źródło: https://jordanki.torun.pl
- /event/list-do-sw-mikolaja-koncert-familijny/
-URL:https://jordanki.torun.pl/event/list-do-sw-mikolaja-koncert-familijny/
-END:VEVENT
-BEGIN:VEVENT
-UID:e12c19yx-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T160000
-DTEND;TZID=Europe/Warsaw:20261206T173000
-SUMMARY:Marcepanowa miłość — spotkanie z Agnieszką Lis i projekcja fi
- lmu „Piernikowe serce”
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/6-grudnia-m
- arcepanowa-milosc-spotkanie-z-agnieszka-lis-i-projekcja-filmu-piernikowe-s
- erce
-URL:https://ksiaznica.torun.pl/6-grudnia-marcepanowa-milosc-spotkanie-z-agn
- ieszka-lis-i-projekcja-filmu-piernikowe-serce
-END:VEVENT
-BEGIN:VEVENT
-UID:e1dk05d2-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T160000
-DTEND;TZID=Europe/Warsaw:20261206T170000
-SUMMARY:Mikołajki w Kinie Centrum: Elf. Świąteczne życzenie
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:10 zł\, z warsztatem 15 zł. Źródło: https://csw.torun.pl/k
- ino/mikolajki-w-kinie-centrum-elf-swiateczne-zyczenie/
-URL:https://csw.torun.pl/kino/mikolajki-w-kinie-centrum-elf-swiateczne-zycz
- enie/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1rjd8ff-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T160000
-DTEND;TZID=Europe/Warsaw:20261206T170000
-SUMMARY:Autoportret — otwarcie wystawy pokonkursowej
-LOCATION:Galeria Sztuki Wozownia\, ul. Rabiańska 20 (wejście od ul. Ducha
-  Św. 6)\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://wozownia.pl/wystawa-pokonkurso
- wa-autoportret/
-URL:https://wozownia.pl/wystawa-pokonkursowa-autoportret/
-END:VEVENT
-BEGIN:VEVENT
-UID:ez11nde-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T170000
-DTEND;TZID=Europe/Warsaw:20261206T190000
-SUMMARY:Eva Lanche — koncert na otwarcie wystawy „Autoportret”
-LOCATION:Galeria Sztuki Wozownia\, ul. Rabiańska 20 (wejście od ul. Ducha
-  Św. 6)\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://wozownia.pl/wystawa-pokonkurso
- wa-autoportret/
-URL:https://wozownia.pl/wystawa-pokonkursowa-autoportret/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1nblcd8-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T180000
-DTEND;TZID=Europe/Warsaw:20261206T200000
-SUMMARY:Kandyd\, czyli optymizm
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3811 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1cicplr-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T180000
-DTEND;TZID=Europe/Warsaw:20261206T200000
-SUMMARY:Tierra viva
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/ti
- erra-viva/
-URL:https://csw.torun.pl/kino/tierra-viva/
-END:VEVENT
-BEGIN:VEVENT
-UID:en2j8or-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Kiermasz Bożonarodzeniowy
-LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
-DESCRIPTION:6 zł\, ulgowy 4 zł\, rodzinny 12 zł. Bilety: https://www.bil
- ety24.pl/inne/1404-kiermasz-bozonarodzeniowy-2026-169993?id=1019459 Źród
- ło: https://etnomuzeum.pl/wydarzenia/kiermasz-bozonarodzeniowy/
-URL:https://etnomuzeum.pl/wydarzenia/kiermasz-bozonarodzeniowy/
-END:VEVENT
-BEGIN:VEVENT
-UID:ex3lyio-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T163000
-DTEND;TZID=Europe/Warsaw:20261207T183000
-SUMMARY:Filmowe poniedziałki
-LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/filmowe-
- poniedzialki-grudzien-2026-seans-1/
-URL:https://artus.torun.pl/events/filmowe-poniedzialki-grudzien-2026-seans-
- 1/
-END:VEVENT
-BEGIN:VEVENT
-UID:e12ehwd1-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T173000
-DTEND;TZID=Europe/Warsaw:20261207T190000
-SUMMARY:Wielki Grecki Przekręt\, czyli dlaczego nie warto udawać Greka 
- — Spotkania z kulturą
-LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/7-grudnia-w
- ielki-grecki-przekret-czyli-dlaczego-nie-warto-udawac-greka-spotkania-z-ku
- ltura-w
-URL:https://ksiaznica.torun.pl/7-grudnia-wielki-grecki-przekret-czyli-dlacz
- ego-nie-warto-udawac-greka-spotkania-z-kultura-w
-END:VEVENT
-BEGIN:VEVENT
-UID:e1w9v8kd-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T180000
-DTEND;TZID=Europe/Warsaw:20261207T190000
-SUMMARY:Cykliczne warsztaty wokalne
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:wstęp wolny. Źródło: https://www.tak.torun.pl/co-robimy/wyd
- arzenia-kulturalny-hub/warsztaty-wokalne-grupa-warsztatowa/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
- wokalne-grupa-warsztatowa/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1yix7ip-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T180000
-DTEND;TZID=Europe/Warsaw:20261207T193000
-SUMMARY:Wszystkie dzieci śpią w jeziorze — spotkanie z Agnieszką Dulę
- bą-Kaszą
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/7-grudnia-w
- szystkie-dzieci-spia-w-jeziorze-spotkanie-z-agnieszka-duleba-kasza
-URL:https://ksiaznica.torun.pl/7-grudnia-wszystkie-dzieci-spia-w-jeziorze-s
- potkanie-z-agnieszka-duleba-kasza
-END:VEVENT
-BEGIN:VEVENT
-UID:e1dg3kn4-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T180000
-DTEND;TZID=Europe/Warsaw:20261207T193000
-SUMMARY:Travel Story Night #8 — Genggelang\, kulturowe dziedzictwo Lombok
- u
-LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://odnowa.umk.pl/wydarzenie/trave
- l-story-night-8/
-URL:https://odnowa.umk.pl/wydarzenie/travel-story-night-8/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1gy3g1c-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T190000
-DTEND;TZID=Europe/Warsaw:20261207T210000
-SUMMARY:Zobaczyć Piosenkę
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://bilety.wikartevent.pl/event/view/id/666181 Źr
- ódło: https://jordanki.torun.pl/event/zobaczyc-piosenke/
-URL:https://jordanki.torun.pl/event/zobaczyc-piosenke/
-END:VEVENT
-BEGIN:VEVENT
-UID:e10v51zj-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Gdy światło zwycięża mrok\, czyli od Adwentu do Trzech Króli
-LOCATION:Ośrodek Czytelnictwa Chorych i Niepełnosprawnych\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/7-grudnia-gdy-swiatlo-zwy
- cieza-mrok-czyli-od-adwentu-do-trzech-kroli
-URL:https://ksiaznica.torun.pl/7-grudnia-gdy-swiatlo-zwycieza-mrok-czyli-od
- -adwentu-do-trzech-kroli
-END:VEVENT
-BEGIN:VEVENT
-UID:eji6jd5-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T120000
-DTEND;TZID=Europe/Warsaw:20261208T130000
-SUMMARY:K-POP Koncert: Łowcy Gwiazd
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://koncerty-widowiska.pl/k-pop-torun/ Źródło: h
- ttps://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12/
-URL:https://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12/
-END:VEVENT
-BEGIN:VEVENT
-UID:e16o8y1f-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T120000
-DTEND;TZID=Europe/Warsaw:20261208T134000
-SUMMARY:Opowieść wigilijna (wyprzedane)
-LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
- akle/opowiesc-wigilijna/
-URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
-END:VEVENT
-BEGIN:VEVENT
-UID:e13d2e3t-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T153000
-DTEND;TZID=Europe/Warsaw:20261208T163000
-SUMMARY:Pikkuli i Świąteczny Renifer
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
- kkuli-i-swiateczny-renifer/
-URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1x2czzy-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T170000
-DTEND;TZID=Europe/Warsaw:20261208T180000
-SUMMARY:K-POP Koncert: Łowcy Gwiazd
-LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
-DESCRIPTION:Bilety: https://koncerty-widowiska.pl/k-pop-torun/ Źródło: h
- ttps://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12-2/
-URL:https://jordanki.torun.pl/event/k-pop-koncert-lowcy-gwiazd_12-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1t83rz-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T170000
-DTEND;TZID=Europe/Warsaw:20261208T190000
-SUMMARY:Warsztaty fotograficzne dla dorosłych
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kultur
- alny-hub/warsztaty-fotograficzne-dorosli-hub/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
- fotograficzne-dorosli-hub/
-END:VEVENT
-BEGIN:VEVENT
-UID:e12fvezm-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T170000
-DTEND;TZID=Europe/Warsaw:20261208T183000
-SUMMARY:Warsztaty fotograficzne w ramach Dni Grzegorza Ciechowskiego
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:Bilety: https://www.tak.torun.pl/hub/zakup/?bilet=103931 Źród
- ło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/fotogram
- y-w-ciemni-dni-grzegorza-ciechowskiego/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/fotogramy-
- w-ciemni-dni-grzegorza-ciechowskiego/
-END:VEVENT
-BEGIN:VEVENT
-UID:egawx2m-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T170000
-DTEND;TZID=Europe/Warsaw:20261208T180000
-SUMMARY:Pejzaż z wyobraźni — otwarcie wystawy
-LOCATION:Biblioteka Stare Miasto\, ul. Jęczmienna 23\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/8-grudnia-pejzaz-z-wyobra
- zni
-URL:https://ksiaznica.torun.pl/8-grudnia-pejzaz-z-wyobrazni
-END:VEVENT
-BEGIN:VEVENT
-UID:e796f1t-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T170000
-DTEND;TZID=Europe/Warsaw:20261208T183000
-SUMMARY:Mój kolorowy świat — Zimowe kwiaty (dla młodzieży i dorosłyc
- h)
-LOCATION:Biblioteka Multimedialna Pod Bażantem\, ul. Fałata 35\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/8-grudnia-m
- oj-kolorowy-swiat-zimowe-kwiaty
-URL:https://ksiaznica.torun.pl/8-grudnia-moj-kolorowy-swiat-zimowe-kwiaty
-END:VEVENT
-BEGIN:VEVENT
-UID:e1px5zfi-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T170000
-DTEND;TZID=Europe/Warsaw:20261208T190000
-SUMMARY:Zobaczysz wszystko
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/zo
- baczysz-wszystko/
-URL:https://csw.torun.pl/kino/zobaczysz-wszystko/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1muig3s-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T170000
-DTEND;TZID=Europe/Warsaw:20261208T190000
-SUMMARY:Primetime
-LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:15 zł\, ulgowy 12 zł. Bilety: https://www.bilety24.pl/kup-bil
- et-na-1634-primetime-171235?id=1026070 Źródło: https://odnowa.umk.pl/ki
- no/primetime/
-URL:https://odnowa.umk.pl/kino/primetime/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1w2gii2-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T180000
-DTEND;TZID=Europe/Warsaw:20261208T200000
-SUMMARY:Lekarz na telefon (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:eoyv4vh-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T180000
-DTEND;TZID=Europe/Warsaw:20261208T193000
-SUMMARY:Zegarmistrz Hans Düringer i jego dzieło życia — zegar astronom
- iczny w Gdańsku
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/8-grudnia-z
- egarmistrz-hans-duringer-i-jego-dzielo-zycia-zegar-astronomiczny-w-gdansku
-URL:https://ksiaznica.torun.pl/8-grudnia-zegarmistrz-hans-duringer-i-jego-d
- zielo-zycia-zegar-astronomiczny-w-gdansku
-END:VEVENT
-BEGIN:VEVENT
-UID:ezz6jvx-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T190000
-DTEND;TZID=Europe/Warsaw:20261208T210000
-SUMMARY:Bez alko i dragów jestem nudna
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3798 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:eitaj66-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T191500
-DTEND;TZID=Europe/Warsaw:20261208T211500
-SUMMARY:APF: Powstanie Warszawskie | Wzywamy Pana Smitha
-LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:15 zł\, ulgowy 12 zł. Bilety: https://www.bilety24.pl/kup-bil
- et-na-1634-akademia-polskiego-filmu-powstanie-warszawskie-wzywamy-pana-smi
- tha-164250?id=985694 Źródło: https://odnowa.umk.pl/kino/akademia-polski
- ego-filmu-powstanie-warszawskie-wzywamy-pana-smitha/
-URL:https://odnowa.umk.pl/kino/akademia-polskiego-filmu-powstanie-warszawsk
- ie-wzywamy-pana-smitha/
-END:VEVENT
-BEGIN:VEVENT
-UID:eh4zhhr-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T200000
-DTEND;TZID=Europe/Warsaw:20261208T220000
-SUMMARY:Lekarz na telefon (wyprzedane)
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
-UID:eh39lgc-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T200000
-DTEND;TZID=Europe/Warsaw:20261208T220000
-SUMMARY:Tierra viva
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/ti
- erra-viva/
-URL:https://csw.torun.pl/kino/tierra-viva/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1ykp3he-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Świąteczna pracownia małych artystów
-LOCATION:Biblioteka Stare Miasto\, ul. Jęczmienna 23\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/8-grudnia-swiateczna-prac
- ownia-malych-artystow
-URL:https://ksiaznica.torun.pl/8-grudnia-swiateczna-pracownia-malych-artyst
- ow
-END:VEVENT
-BEGIN:VEVENT
 UID:e4c5ycv-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T093000
 DTEND;TZID=Europe/Warsaw:20261209T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -1722,7 +36,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:eichcqw-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T110000
 DTEND;TZID=Europe/Warsaw:20261209T130000
 SUMMARY:Bez alko i dragów jestem nudna (wyprzedane)
@@ -1732,7 +46,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1rm76si-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T120000
 DTEND;TZID=Europe/Warsaw:20261209T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -1743,7 +57,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:eqaelng-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T120000
 DTEND;TZID=Europe/Warsaw:20261209T140000
 SUMMARY:Kino dla Seniora: Dzień dziecka księdza Jana Kaczkowskiego
@@ -1755,7 +69,7 @@ URL:https://csw.torun.pl/kino/kino-dla-seniora-dzien-dziecka-ksiedza-jana-k
 END:VEVENT
 BEGIN:VEVENT
 UID:ev5bflp-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T150000
 DTEND;TZID=Europe/Warsaw:20261209T160000
 SUMMARY:Pikkuli i Świąteczny Renifer
@@ -1766,7 +80,7 @@ URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1tisz0l-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T160000
 DTEND;TZID=Europe/Warsaw:20261209T173000
 SUMMARY:Dzień Choinki — Środy z przyrodą w bibliotece
@@ -1778,9 +92,9 @@ URL:https://ksiaznica.torun.pl/9-grudnia-dzien-choinki-srody-z-przyroda-w-b
 END:VEVENT
 BEGIN:VEVENT
 UID:e1jlykcq-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T163000
-DTEND;TZID=Europe/Warsaw:20261209T180000
+DTEND;TZID=Europe/Warsaw:20261209T193000
 SUMMARY:Warsztaty linorytu w ramach Dni Grzegorza Ciechowskiego
 LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
  ń
@@ -1792,7 +106,7 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/linoryt-dn
 END:VEVENT
 BEGIN:VEVENT
 UID:e1rnley9-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T163000
 DTEND;TZID=Europe/Warsaw:20261209T180000
 SUMMARY:Sztuka użytkowa: Kinusaiga — malowanie patchworkiem
@@ -1804,7 +118,7 @@ URL:https://csw.torun.pl/literatura/sztuka-uzytkowa-kinusaiga-malowanie-pat
 END:VEVENT
 BEGIN:VEVENT
 UID:e18fvlib-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T170000
 DTEND;TZID=Europe/Warsaw:20261209T190000
 SUMMARY:Krąg Kobiet — Taniec Dakini
@@ -1817,7 +131,7 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/pazdzierni
 END:VEVENT
 BEGIN:VEVENT
 UID:e553enl-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T170000
 DTEND;TZID=Europe/Warsaw:20261209T190000
 SUMMARY:Tierra viva
@@ -1827,8 +141,21 @@ DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/ti
 URL:https://csw.torun.pl/kino/tierra-viva/
 END:VEVENT
 BEGIN:VEVENT
+UID:eczuxpr-20261209@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261209T180000
+DTEND;TZID=Europe/Warsaw:20261209T193000
+SUMMARY:„Zośka i Rudy” — spotkanie z Kornelią Sobczak
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/9-grudnia-z
+ oska-i-rudy-spotkanie-z-kornelia-sobczak
+URL:https://ksiaznica.torun.pl/9-grudnia-zoska-i-rudy-spotkanie-z-kornelia-
+ sobczak
+END:VEVENT
+BEGIN:VEVENT
 UID:emwxtxy-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T190000
 DTEND;TZID=Europe/Warsaw:20261209T210000
 SUMMARY:Andrzej Piaseczny — „Kochajmy się zimą”
@@ -1840,7 +167,7 @@ URL:https://jordanki.torun.pl/event/andrzej-piaseczny-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:el40vct-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T190000
 DTEND;TZID=Europe/Warsaw:20261209T210000
 SUMMARY:Zobaczysz wszystko
@@ -1851,7 +178,7 @@ URL:https://csw.torun.pl/kino/zobaczysz-wszystko/
 END:VEVENT
 BEGIN:VEVENT
 UID:e16srjs5-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T093000
 DTEND;TZID=Europe/Warsaw:20261210T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -1862,7 +189,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e14l6ufs-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T120000
 DTEND;TZID=Europe/Warsaw:20261210T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -1873,7 +200,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1nt2pv7-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T150000
 DTEND;TZID=Europe/Warsaw:20261210T160000
 SUMMARY:Pikkuli i Świąteczny Renifer
@@ -1884,7 +211,7 @@ URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
 END:VEVENT
 BEGIN:VEVENT
 UID:ecen3ha-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T160000
 DTEND;TZID=Europe/Warsaw:20261210T190000
 SUMMARY:Kurs Brydża
@@ -1898,7 +225,7 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/kurs-brydz
 END:VEVENT
 BEGIN:VEVENT
 UID:e1to37u4-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T163000
 DTEND;TZID=Europe/Warsaw:20261210T180000
 SUMMARY:Rękodzieło między regałami — świąteczne dzwonki (dla doros
@@ -1911,7 +238,7 @@ URL:https://ksiaznica.torun.pl/10-grudnia-rekodzielo-miedzy-regalami-swiate
 END:VEVENT
 BEGIN:VEVENT
 UID:edy3trf-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T170000
 DTEND;TZID=Europe/Warsaw:20261210T190000
 SUMMARY:Męskie Brzmienia — mocne uderzenie
@@ -1923,7 +250,7 @@ URL:https://jordanki.torun.pl/event/meskie-brzmienia-mocne-uderzenie/
 END:VEVENT
 BEGIN:VEVENT
 UID:ek8khwi-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T170000
 DTEND;TZID=Europe/Warsaw:20261210T183000
 SUMMARY:Święta z makramą — Klub Kreatywnych Katarzynki
@@ -1935,7 +262,7 @@ URL:https://ksiaznica.torun.pl/10-grudnia-swieta-z-makrama-klub-kreatywnych
 END:VEVENT
 BEGIN:VEVENT
 UID:e1rtsb30-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T170000
 DTEND;TZID=Europe/Warsaw:20261210T183000
 SUMMARY:Kryzys w Jowiszu\, czyli gdzie na zakupy i czego jeszcze nie wiecie
@@ -1949,7 +276,7 @@ URL:https://ksiaznica.torun.pl/10-grudnia-kryzys-w-jowiszu-czyli-gdzie-na-z
 END:VEVENT
 BEGIN:VEVENT
 UID:edhc48f-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T170000
 DTEND;TZID=Europe/Warsaw:20261210T180000
 SUMMARY:Bożonarodzeniowe zajęcia plastyczne
@@ -1960,8 +287,20 @@ URL:https://ksiaznica.torun.pl/10-grudnia-bozonarodzeniowe-zajecia-plastycz
  ne
 END:VEVENT
 BEGIN:VEVENT
+UID:e1bfpe04-20261210@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261210T170000
+DTEND;TZID=Europe/Warsaw:20261210T180000
+SUMMARY:Klub Kreatywnego Malucha. Gwiazdka z Disneyem
+LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/10-grudnia-klub-kreatywne
+ go-malucha-gwiazdka-z-disneyem
+URL:https://ksiaznica.torun.pl/10-grudnia-klub-kreatywnego-malucha-gwiazdka
+ -z-disneyem
+END:VEVENT
+BEGIN:VEVENT
 UID:e3tby8t-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T170000
 DTEND;TZID=Europe/Warsaw:20261210T190000
 SUMMARY:Zobaczysz wszystko
@@ -1971,8 +310,46 @@ DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/zo
 URL:https://csw.torun.pl/kino/zobaczysz-wszystko/
 END:VEVENT
 BEGIN:VEVENT
+UID:ezftrl1-20261210@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261210T173000
+DTEND;TZID=Europe/Warsaw:20261210T190000
+SUMMARY:Dyskusyjny Klub Komiksu
+LOCATION:Mediateka w Młynach\, ul. Kościuszki 77\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/10-grudnia-dyskusyjny-klu
+ b-komiksu
+URL:https://ksiaznica.torun.pl/10-grudnia-dyskusyjny-klub-komiksu
+END:VEVENT
+BEGIN:VEVENT
+UID:e1c30998-20261210@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261210T180000
+DTEND;TZID=Europe/Warsaw:20261210T200000
+SUMMARY:Warsztaty Teatralne
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:Bilety: https://www.tak.torun.pl/hub/zakup/?bilet=99089 Źród
+ ło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztat
+ y-teatralne-hub/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
+ teatralne-hub/
+END:VEVENT
+BEGIN:VEVENT
+UID:e133d141-20261210@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261210T180000
+DTEND;TZID=Europe/Warsaw:20261210T193000
+SUMMARY:Kryminał w Książnicy — spotkanie z Dariuszem Gizakiem
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/10-grudnia-kryminal-w-ksi
+ aznicy-spotkanie-z-dariuszem-gizakiem
+URL:https://ksiaznica.torun.pl/10-grudnia-kryminal-w-ksiaznicy-spotkanie-z-
+ dariuszem-gizakiem
+END:VEVENT
+BEGIN:VEVENT
 UID:e1szkgwf-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T180000
 DTEND;TZID=Europe/Warsaw:20261210T193000
 SUMMARY:Co Się Tu Wystawia: Złe przeczucia. Sztuka i widmo historii
@@ -1983,8 +360,20 @@ URL:https://csw.torun.pl/literatura/co-sie-tu-wystawia-zle-przeczucia-sztuk
  a-i-widmo-historii/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1l7ikdx-20261210@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261210T180000
+DTEND;TZID=Europe/Warsaw:20261210T193000
+SUMMARY:Żywot pieśni\, pieśni żywota — wspólne śpiewanie na wystawi
+ e
+LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
+DESCRIPTION:10 zł. Źródło: https://etnomuzeum.pl/aktualnosci/grudzien-w
+ -etnomuzeum-2/
+URL:https://etnomuzeum.pl/aktualnosci/grudzien-w-etnomuzeum-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:efyb1tm-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T183000
 DTEND;TZID=Europe/Warsaw:20261210T200000
 SUMMARY:Czwartek z filozofią — Kierkegaard: mój geniusz jest moją modl
@@ -1997,7 +386,7 @@ URL:https://artus.torun.pl/events/kierkegaard-moj-geniusz-jest-moja-modlitw
 END:VEVENT
 BEGIN:VEVENT
 UID:e1qj3zef-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T190000
 DTEND;TZID=Europe/Warsaw:20261210T210000
 SUMMARY:Kariera Nikodema Dyzmy
@@ -2008,7 +397,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e67cb4d-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T200000
 DTEND;TZID=Europe/Warsaw:20261210T220000
 SUMMARY:Tierra viva
@@ -2019,7 +408,7 @@ URL:https://csw.torun.pl/kino/tierra-viva/
 END:VEVENT
 BEGIN:VEVENT
 UID:ejymxqf-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T201500
 DTEND;TZID=Europe/Warsaw:20261210T221500
 SUMMARY:Męskie Brzmienia — mocne uderzenie
@@ -2030,32 +419,8 @@ DESCRIPTION:Bilety: https://bilety.musiceverywhere.pl/event/view/id/700154
 URL:https://jordanki.torun.pl/event/meskie-brzmienia-mocne-uderzenie-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:e1voxx62-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Dyskusyjny Klub Komiksu
-LOCATION:Mediateka w Młynach\, ul. Kościuszki 77\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/10-grudnia-dyskusyjny-klu
- b-komiksu
-URL:https://ksiaznica.torun.pl/10-grudnia-dyskusyjny-klub-komiksu
-END:VEVENT
-BEGIN:VEVENT
-UID:etbzlom-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Kryminał w Książnicy — spotkanie z Dariuszem Gizakiem
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/10-grudnia-kryminal-w-ksi
- aznicy-spotkanie-z-dariuszem-gizakiem
-URL:https://ksiaznica.torun.pl/10-grudnia-kryminal-w-ksiaznicy-spotkanie-z-
- dariuszem-gizakiem
-END:VEVENT
-BEGIN:VEVENT
 UID:enf8rek-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T093000
 DTEND;TZID=Europe/Warsaw:20261211T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -2066,7 +431,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:edtjsuu-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T110000
 DTEND;TZID=Europe/Warsaw:20261211T130000
 SUMMARY:Kariera Nikodema Dyzmy
@@ -2077,7 +442,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e70yjjt-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T120000
 DTEND;TZID=Europe/Warsaw:20261211T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -2087,8 +452,30 @@ DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1k5ssao-20261211@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261211T143000
+DTEND;TZID=Europe/Warsaw:20261211T153000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1lp4tp2-20261211@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261211T161500
+DTEND;TZID=Europe/Warsaw:20261211T171500
+SUMMARY:Elf. Świąteczne życzenie
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
+ f-swiateczne-zyczenie/
+URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
+END:VEVENT
+BEGIN:VEVENT
 UID:eau2ju0-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T170000
 DTEND;TZID=Europe/Warsaw:20261211T180000
 SUMMARY:Akademia Twórczych Pomysłów. Warsztaty świąteczne
@@ -2100,7 +487,7 @@ URL:https://ksiaznica.torun.pl/11-grudnia-akademia-tworczych-pomyslow-warsz
 END:VEVENT
 BEGIN:VEVENT
 UID:ecjwx0w-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T171500
 DTEND;TZID=Europe/Warsaw:20261211T191500
 SUMMARY:Sąsiedzi z góry — spektakl komediowy
@@ -2112,7 +499,7 @@ URL:https://jordanki.torun.pl/event/sasiedzi-z-gory/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1tzvgxn-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T173000
 DTEND;TZID=Europe/Warsaw:20261211T190000
 SUMMARY:Chodź na słówko — wieczór zawierania znajomości
@@ -2122,8 +509,21 @@ DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/chodz-na
 URL:https://artus.torun.pl/events/chodz-na-slowko-grudzien/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1hwe3o6-20261211@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261211T180000
+DTEND;TZID=Europe/Warsaw:20261211T200000
+SUMMARY:Cykliczne warsztaty wokalne — dodatkowy nabór
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kultur
+ alny-hub/warsztaty-wokalne-grupa-warsztatowa-dodatkowy-nabor/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
+ wokalne-grupa-warsztatowa-dodatkowy-nabor/
+END:VEVENT
+BEGIN:VEVENT
 UID:ex28mos-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T180000
 DTEND;TZID=Europe/Warsaw:20261211T193000
 SUMMARY:8-18. Performance Zofii Konickiej
@@ -2134,8 +534,19 @@ DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/11-grudnia-
 URL:https://ksiaznica.torun.pl/11-grudnia-8-18-performance-zofii-konickiej
 END:VEVENT
 BEGIN:VEVENT
+UID:e102gudd-20261211@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261211T180000
+DTEND;TZID=Europe/Warsaw:20261211T200000
+SUMMARY:Odwilż
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/od
+ wilz/
+URL:https://csw.torun.pl/kino/odwilz/
+END:VEVENT
+BEGIN:VEVENT
 UID:e2e2baj-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T190000
 DTEND;TZID=Europe/Warsaw:20261211T210000
 SUMMARY:Bez alko i dragów jestem nudna (wyprzedane)
@@ -2145,7 +556,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e13se0ro-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T200000
 DTEND;TZID=Europe/Warsaw:20261211T220000
 SUMMARY:Sąsiedzi z góry — spektakl komediowy
@@ -2156,8 +567,31 @@ DESCRIPTION:Bilety: https://bilety.adria-art.pl/event/view/id/700938/teatr-
 URL:https://jordanki.torun.pl/event/sasiedzi-z-gory-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:erui34o-20261211@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261211T200000
+DTEND;TZID=Europe/Warsaw:20261211T220000
+SUMMARY:Witajcie w Laponii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wi
+ tajcie-w-laponii/
+URL:https://csw.torun.pl/kino/witajcie-w-laponii/
+END:VEVENT
+BEGIN:VEVENT
+UID:egludo4-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T090000
+DTEND;TZID=Europe/Warsaw:20261212T130000
+SUMMARY:Kreatywna Sobota w Waszej bibliotece
+LOCATION:Mediateka w Młynach\, ul. Kościuszki 77\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/12-i-19-grudnia-kreatywna
+ -sobota-w-waszej-bibliotece
+URL:https://ksiaznica.torun.pl/12-i-19-grudnia-kreatywna-sobota-w-waszej-bi
+ bliotece
+END:VEVENT
+BEGIN:VEVENT
 UID:ewg2wuo-20261212@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261212T100000
 DTEND;TZID=Europe/Warsaw:20261212T113000
 SUMMARY:Sztuka użytkowa: Kinusaiga — malowanie patchworkiem
@@ -2168,8 +602,68 @@ URL:https://csw.torun.pl/literatura/sztuka-uzytkowa-kinusaiga-malowanie-pat
  chworkiem/
 END:VEVENT
 BEGIN:VEVENT
+UID:e21wv9y-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T103000
+DTEND;TZID=Europe/Warsaw:20261212T120000
+SUMMARY:Tam i z powrotem — czyli o pieniądzach\, drzwiach i pewnym synu
+LOCATION:Ratusz Staromiejski\, Rynek Staromiejski 1\, Toruń
+DESCRIPTION:Źródło: https://muzeum.torun.pl/aktualnosci/tam-i-z-powrotem
+ -czyli-o-pieniadzach-drzwiach-i-pewnym-synu/
+URL:https://muzeum.torun.pl/aktualnosci/tam-i-z-powrotem-czyli-o-pieniadzac
+ h-drzwiach-i-pewnym-synu/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1m76ucm-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T110000
+DTEND;TZID=Europe/Warsaw:20261212T123000
+SUMMARY:zOBRAZowane — wykłady o sztuce: Tadeusz Kantor\, artysta totalny
+LOCATION:Ratusz Staromiejski\, Rynek Staromiejski 1\, Toruń
+DESCRIPTION:10 zł. Bilety: https://bilety.muzeum.torun.pl/ Źródło: http
+ s://muzeum.torun.pl/aktualnosci/zobrazowane-wyklady-o-sztuce-tadeusz-kanto
+ r-artysta-totalny/
+URL:https://muzeum.torun.pl/aktualnosci/zobrazowane-wyklady-o-sztuce-tadeus
+ z-kantor-artysta-totalny/
+END:VEVENT
+BEGIN:VEVENT
+UID:eyn0r7i-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T110000
+DTEND;TZID=Europe/Warsaw:20261212T130000
+SUMMARY:Świąteczne origami. Kusudama na choinkę
+LOCATION:Muzeum Sztuki Azji — Kamienica pod Gwiazdą\, Rynek Staromiejski
+  35\, Toruń
+DESCRIPTION:12 zł. Źródło: https://muzeum.torun.pl/aktualnosci/swiatecz
+ ne-origami-kusudama-na-choinke/
+URL:https://muzeum.torun.pl/aktualnosci/swiateczne-origami-kusudama-na-choi
+ nke/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1gffw2x-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T121500
+DTEND;TZID=Europe/Warsaw:20261212T131500
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
+UID:eek80sy-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T140000
+DTEND;TZID=Europe/Warsaw:20261212T150000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1ynbz9o-20261212@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261212T160000
 DTEND;TZID=Europe/Warsaw:20261212T180000
 SUMMARY:Weekend z Kinem Słowackim: Koń
@@ -2180,7 +674,7 @@ URL:https://csw.torun.pl/kino/weekend-z-kinem-slowackim-kon/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1abvbgm-20261212@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261212T180000
 DTEND;TZID=Europe/Warsaw:20261212T200000
 SUMMARY:Kariera Nikodema Dyzmy
@@ -2191,7 +685,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebx0whn-20261212@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261212T180000
 DTEND;TZID=Europe/Warsaw:20261212T200000
 SUMMARY:Ciechowski symfonicznie
@@ -2202,8 +696,33 @@ DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1389
 URL:https://jordanki.torun.pl/event/ciechowski-symfonicznie-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:ee67a80-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T180000
+DTEND;TZID=Europe/Warsaw:20261212T200000
+SUMMARY:Witajcie w Laponii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wi
+ tajcie-w-laponii/
+URL:https://csw.torun.pl/kino/witajcie-w-laponii/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1kpji9w-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T181800
+DTEND;TZID=Europe/Warsaw:20261212T200000
+SUMMARY:Dźwięk poza schematami — koncert: Kris Kuldkepp solo\, Jerzy Ma
+ zzoll\, Mar Krz.
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:wstęp wolny. Źródło: https://www.tak.torun.pl/co-robimy/wyd
+ arzenia-kulturalny-hub/koncert-warsztaty-kris-kuldkepp/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/koncert-wa
+ rsztaty-kris-kuldkepp/
+END:VEVENT
+BEGIN:VEVENT
 UID:e136yhua-20261212@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261212T190000
 DTEND;TZID=Europe/Warsaw:20261212T210000
 SUMMARY:14. urodziny Kolektywu Teraz
@@ -2214,8 +733,19 @@ DESCRIPTION:35 zł\, ulgowy 30 zł. Bilety: https://biletomat.pl/embedded/r
 URL:https://artus.torun.pl/events/14-urodziny-kolektywu-teraz/
 END:VEVENT
 BEGIN:VEVENT
+UID:eae9wrt-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T200000
+DTEND;TZID=Europe/Warsaw:20261212T220000
+SUMMARY:Odwilż
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/od
+ wilz/
+URL:https://csw.torun.pl/kino/odwilz/
+END:VEVENT
+BEGIN:VEVENT
 UID:e16f45xw-20261213@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261213T100000
 DTEND;TZID=Europe/Warsaw:20261213T110000
 SUMMARY:Spacer tematyczny: Toruń i Solidarność w stanie wojennym
@@ -2226,8 +756,45 @@ URL:https://csw.torun.pl/literatura/spacer-tematyczny-torun-i-solidarnosc-w
  -stanie-wojennym-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:ehz8f4d-20261213@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261213T111100
+DTEND;TZID=Europe/Warsaw:20261213T130000
+SUMMARY:Dźwięk poza schematami — warsztaty muzyki improwizowanej z Kris
+  Kuldkepp
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:wstęp wolny. Bilety: https://www.tak.torun.pl/hub/zakup/?bilet
+ =104776 Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturaln
+ y-hub/koncert-warsztaty-kris-kuldkepp/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/koncert-wa
+ rsztaty-kris-kuldkepp/
+END:VEVENT
+BEGIN:VEVENT
+UID:e32c6bf-20261213@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261213T121500
+DTEND;TZID=Europe/Warsaw:20261213T131500
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
+UID:e17w5u10-20261213@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261213T140000
+DTEND;TZID=Europe/Warsaw:20261213T150000
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1jhjr2j-20261213@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261213T160000
 DTEND;TZID=Europe/Warsaw:20261213T180000
 SUMMARY:Weekend z Kinem Słowackim: No i mamy\, cośmy chcieli
@@ -2239,7 +806,7 @@ URL:https://csw.torun.pl/kino/weekend-z-kinem-slowackim-no-i-mamy-cosmy-chc
 END:VEVENT
 BEGIN:VEVENT
 UID:e1o6e4pt-20261213@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261213T170000
 DTEND;TZID=Europe/Warsaw:20261213T190000
 SUMMARY:Alicja Majewska i Włodzimierz Korcz — „Jubileusz 50 lat”
@@ -2252,7 +819,7 @@ URL:https://jordanki.torun.pl/event/alicja-majewska-i-wlodzimierz-korcz-jub
 END:VEVENT
 BEGIN:VEVENT
 UID:eoia7vv-20261213@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261213T180000
 DTEND;TZID=Europe/Warsaw:20261213T200000
 SUMMARY:Kariera Nikodema Dyzmy
@@ -2262,8 +829,30 @@ DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3807 Źródło: h
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:et8jnfz-20261213@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261213T180000
+DTEND;TZID=Europe/Warsaw:20261213T200000
+SUMMARY:Odwilż
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/od
+ wilz/
+URL:https://csw.torun.pl/kino/odwilz/
+END:VEVENT
+BEGIN:VEVENT
+UID:e13z4z0q-20261213@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261213T200000
+DTEND;TZID=Europe/Warsaw:20261213T220000
+SUMMARY:Witajcie w Laponii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wi
+ tajcie-w-laponii/
+URL:https://csw.torun.pl/kino/witajcie-w-laponii/
+END:VEVENT
+BEGIN:VEVENT
 UID:etswc41-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T110000
 DTEND;TZID=Europe/Warsaw:20261214T173000
 SUMMARY:Bożonarodzeniowy kiermasz rękodzieła
@@ -2274,8 +863,22 @@ URL:https://ksiaznica.torun.pl/14-grudnia-bozonarodzeniowy-kiermasz-rekodzi
  ela
 END:VEVENT
 BEGIN:VEVENT
+UID:e15p9ejc-20261214@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261214T160000
+DTEND;TZID=Europe/Warsaw:20261214T200000
+SUMMARY:Salonik Gamingowy w Kulturalnym hubie
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:Bilety: https://www.tak.torun.pl/hub/zakup/?bilet=98986 Źród
+ ło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/otwarty-
+ salonik-gamingowy/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/otwarty-sa
+ lonik-gamingowy/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev0txlc-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T163000
 DTEND;TZID=Europe/Warsaw:20261214T183000
 SUMMARY:Filmowe poniedziałki
@@ -2287,7 +890,7 @@ URL:https://artus.torun.pl/events/filmowe-poniedzialki-grudzien-2026-seans-
 END:VEVENT
 BEGIN:VEVENT
 UID:eo7k0j-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T170000
 DTEND;TZID=Europe/Warsaw:20261214T183000
 SUMMARY:Dyskusyjny Klub Komiksu
@@ -2298,7 +901,7 @@ URL:https://ksiaznica.torun.pl/14-grudnia-dyskusyjny-klub-komiksu
 END:VEVENT
 BEGIN:VEVENT
 UID:e1r6zkk9-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T170000
 DTEND;TZID=Europe/Warsaw:20261214T183000
 SUMMARY:Światło w środku zimy — szwedzkie święto Sankta Lucia
@@ -2309,8 +912,19 @@ URL:https://ksiaznica.torun.pl/14-grudnia-swiatlo-w-srodku-zimy-szwedzkie-s
  wieto-sankta-lucia
 END:VEVENT
 BEGIN:VEVENT
+UID:e70ubl6-20261214@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261214T170000
+DTEND;TZID=Europe/Warsaw:20261214T180000
+SUMMARY:Zima w Hogwarcie — warsztaty literacko-plastyczne
+LOCATION:Mediateka Strzałowa\, ul. Strzałowa 15 (lewobrzeże)\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/14-grudnia-zima-w-hogwarc
+ ie
+URL:https://ksiaznica.torun.pl/14-grudnia-zima-w-hogwarcie
+END:VEVENT
+BEGIN:VEVENT
 UID:ekkpkge-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T173000
 DTEND;TZID=Europe/Warsaw:20261214T190000
 SUMMARY:Olka Szcześniak — „Wybryk natury”
@@ -2321,7 +935,7 @@ URL:https://jordanki.torun.pl/event/olka-szczesniak-3-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:ezujhwz-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T180000
 DTEND;TZID=Europe/Warsaw:20261214T200000
 SUMMARY:Poznaj muzykę. Muzyka Podhala — folklor i tradycja
@@ -2334,7 +948,7 @@ URL:https://jordanki.torun.pl/event/poznaj-muzyke-muzyka-podhala-folklor-i-
 END:VEVENT
 BEGIN:VEVENT
 UID:e1hbq8el-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T180000
 DTEND;TZID=Europe/Warsaw:20261214T190000
 SUMMARY:Cykliczne warsztaty wokalne
@@ -2346,8 +960,22 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
  wokalne-grupa-warsztatowa/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1ef0jtb-20261214@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261214T180000
+DTEND;TZID=Europe/Warsaw:20261214T193000
+SUMMARY:Wieczór Toruński: Lotte Jacobi. Z toruńskiego atelier na świato
+ we salony
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/14-grudnia-
+ wieczor-torunski-lotte-jacobi-z-torunskiego-atelier-na-swiatowe-salony
+URL:https://ksiaznica.torun.pl/14-grudnia-wieczor-torunski-lotte-jacobi-z-t
+ orunskiego-atelier-na-swiatowe-salony
+END:VEVENT
+BEGIN:VEVENT
 UID:e13egk0a-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T210000
 DTEND;TZID=Europe/Warsaw:20261214T223000
 SUMMARY:Olka Szcześniak — „Wybryk natury”
@@ -2358,7 +986,7 @@ URL:https://jordanki.torun.pl/event/olka-szczesniak-3-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1n487ct-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T093000
 DTEND;TZID=Europe/Warsaw:20261215T103000
 SUMMARY:Elmer. Słoń w kratkę (wyprzedane)
@@ -2368,8 +996,19 @@ DESCRIPTION:Źródło: https://bajpomorski.pl/spektakle/elmer-slon-w-kratke
 URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
+UID:egh7n4q-20261215@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261215T100000
+DTEND;TZID=Europe/Warsaw:20261215T113000
+SUMMARY:Etnowyprawka Malucha: PAPIER!
+LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
+DESCRIPTION:40 zł (dziecko z opiekunem). Źródło: https://etnomuzeum.pl/
+ aktualnosci/grudzien-w-etnomuzeum-2/
+URL:https://etnomuzeum.pl/aktualnosci/grudzien-w-etnomuzeum-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:ed7jhwv-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T110000
 DTEND;TZID=Europe/Warsaw:20261215T130000
 SUMMARY:Bez alko i dragów jestem nudna (wyprzedane)
@@ -2379,7 +1018,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:esjm1lh-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T120000
 DTEND;TZID=Europe/Warsaw:20261215T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -2390,7 +1029,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e15xlkxn-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T120000
 DTEND;TZID=Europe/Warsaw:20261215T133000
 SUMMARY:Sztuka użytkowa: bombki w tuszach alkoholowych
@@ -2401,8 +1040,19 @@ URL:https://csw.torun.pl/literatura/sztuka-uzytkowa-bombki-w-tuszach-alkoho
  lowych/
 END:VEVENT
 BEGIN:VEVENT
+UID:e19kiyqs-20261215@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261215T160000
+DTEND;TZID=Europe/Warsaw:20261215T170000
+SUMMARY:Elf. Świąteczne życzenie
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
+ f-swiateczne-zyczenie/
+URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1t53l6v-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T163000
 DTEND;TZID=Europe/Warsaw:20261215T180000
 SUMMARY:Akademia Mody Cyrkularnej dla młodzieży 16–20 lat
@@ -2414,7 +1064,7 @@ URL:https://ksiaznica.torun.pl/15-grudnia-akademia-mody-cyrkularnej-dla-mlo
 END:VEVENT
 BEGIN:VEVENT
 UID:epv3n5c-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T170000
 DTEND;TZID=Europe/Warsaw:20261215T190000
 SUMMARY:Zwiedzanie Teatru
@@ -2426,7 +1076,7 @@ URL:https://bajpomorski.pl/spektakle/zwiedzanie-teatru/
 END:VEVENT
 BEGIN:VEVENT
 UID:e18zb9b0-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T170000
 DTEND;TZID=Europe/Warsaw:20261215T183000
 SUMMARY:Warsztaty fotograficzne w ramach Dni Grzegorza Ciechowskiego
@@ -2440,7 +1090,7 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/fotogramy-
 END:VEVENT
 BEGIN:VEVENT
 UID:ez1a8nz-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T170000
 DTEND;TZID=Europe/Warsaw:20261215T183000
 SUMMARY:Dyskusyjny Klub Książki dla Dorosłych
@@ -2452,7 +1102,7 @@ URL:https://ksiaznica.torun.pl/15-grudnia-dyskusyjny-klub-ksiazki-dla-doros
 END:VEVENT
 BEGIN:VEVENT
 UID:ex4zlm1-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T170000
 DTEND;TZID=Europe/Warsaw:20261215T190000
 SUMMARY:Nasza rewolucja
@@ -2464,7 +1114,7 @@ URL:https://odnowa.umk.pl/kino/nasza-rewolucja/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1p40a77-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T173000
 DTEND;TZID=Europe/Warsaw:20261215T190000
 SUMMARY:Olka Szcześniak — „Wybryk natury”
@@ -2475,7 +1125,7 @@ URL:https://jordanki.torun.pl/event/olka-szczesniak-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1yfuqyc-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T180000
 DTEND;TZID=Europe/Warsaw:20261215T200000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -2484,19 +1134,43 @@ DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:eecso54-20261215@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261215T180000
+DTEND;TZID=Europe/Warsaw:20261215T193000
+SUMMARY:Premiera książki: Toruński Łuk Cezara i centralny plac nowoczes
+ nego miasta
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/15-grudnia-
+ premiera-ksiazki-torunski-luk-cezara-i-centralny-plac-nowoczesnego-miasta
+URL:https://ksiaznica.torun.pl/15-grudnia-premiera-ksiazki-torunski-luk-cez
+ ara-i-centralny-plac-nowoczesnego-miasta
+END:VEVENT
+BEGIN:VEVENT
+UID:e5b1pff-20261215@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261215T180000
+DTEND;TZID=Europe/Warsaw:20261215T200000
+SUMMARY:Witajcie w Laponii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wi
+ tajcie-w-laponii/
+URL:https://csw.torun.pl/kino/witajcie-w-laponii/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1vaq2qf-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T190000
 DTEND;TZID=Europe/Warsaw:20261215T210000
-SUMMARY:Bez alko i dragów jestem nudna
+SUMMARY:Bez alko i dragów jestem nudna (wyprzedane)
 LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3803 Źródło: h
- ttps://horzyca.pl/repertuar/
+DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:ewaakm2-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T190000
 DTEND;TZID=Europe/Warsaw:20261215T210000
 SUMMARY:Zwiedzanie Teatru (wyprzedane)
@@ -2507,7 +1181,7 @@ URL:https://bajpomorski.pl/spektakle/zwiedzanie-teatru/
 END:VEVENT
 BEGIN:VEVENT
 UID:e115eiqd-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T191500
 DTEND;TZID=Europe/Warsaw:20261215T211500
 SUMMARY:APF: Zakazane piosenki | 2 x 2 = 4
@@ -2521,7 +1195,7 @@ URL:https://odnowa.umk.pl/kino/akademia-polskiego-filmu-zakazane-piosenki-2
 END:VEVENT
 BEGIN:VEVENT
 UID:e9l9avx-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T200000
 DTEND;TZID=Europe/Warsaw:20261215T220000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -2530,8 +1204,19 @@ DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:ez6szda-20261215@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261215T200000
+DTEND;TZID=Europe/Warsaw:20261215T220000
+SUMMARY:Odwilż
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/od
+ wilz/
+URL:https://csw.torun.pl/kino/odwilz/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1kouxb7-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T210000
 DTEND;TZID=Europe/Warsaw:20261215T223000
 SUMMARY:Olka Szcześniak — „Wybryk natury”
@@ -2543,7 +1228,7 @@ URL:https://jordanki.torun.pl/event/olka-szczesniak-3-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1bxlxkj-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T093000
 DTEND;TZID=Europe/Warsaw:20261216T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -2554,7 +1239,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e184bpho-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T110000
 DTEND;TZID=Europe/Warsaw:20261216T130000
 SUMMARY:Bez alko i dragów jestem nudna (wyprzedane)
@@ -2564,7 +1249,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1p1ur3a-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T120000
 DTEND;TZID=Europe/Warsaw:20261216T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -2575,7 +1260,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1nmbu3n-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T160000
 DTEND;TZID=Europe/Warsaw:20261216T173000
 SUMMARY:Dzień Herbaty — Środy z przyrodą w bibliotece
@@ -2586,8 +1271,19 @@ URL:https://ksiaznica.torun.pl/16-grudnia-dzien-herbaty-srody-z-przyroda-w-
  bibliotece
 END:VEVENT
 BEGIN:VEVENT
+UID:e150tbvz-20261216@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261216T160000
+DTEND;TZID=Europe/Warsaw:20261216T170000
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
 UID:eqsglgf-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T163000
 DTEND;TZID=Europe/Warsaw:20261216T183000
 SUMMARY:Warsztaty graficzne w ramach Dni Grzegorza Ciechowskiego
@@ -2601,7 +1297,7 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/okladka-pl
 END:VEVENT
 BEGIN:VEVENT
 UID:e166mstt-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T163000
 DTEND;TZID=Europe/Warsaw:20261216T180000
 SUMMARY:Sztuka użytkowa: bombki w tuszach alkoholowych
@@ -2613,7 +1309,7 @@ URL:https://csw.torun.pl/literatura/sztuka-uzytkowa-bombki-w-tuszach-alkoho
 END:VEVENT
 BEGIN:VEVENT
 UID:etlculr-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T170000
 DTEND;TZID=Europe/Warsaw:20261216T190000
 SUMMARY:Krąg Kobiet — Taniec Dakini
@@ -2625,8 +1321,21 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/pazdzierni
  k-krag-kobiet-taniec-dakini-listopad/
 END:VEVENT
 BEGIN:VEVENT
+UID:env26z8-20261216@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261216T170000
+DTEND;TZID=Europe/Warsaw:20261216T183000
+SUMMARY:JAPA. Językowa Akademia Poezji i Autentyczności
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/16-grudnia-japa-jezykowa-
+ akademia-poezji-i-autentycznosci
+URL:https://ksiaznica.torun.pl/16-grudnia-japa-jezykowa-akademia-poezji-i-a
+ utentycznosci
+END:VEVENT
+BEGIN:VEVENT
 UID:e1qp965c-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T180000
 DTEND;TZID=Europe/Warsaw:20261216T200000
 SUMMARY:Spotkanie filozoficzne: Natura miłości
@@ -2637,7 +1346,7 @@ URL:https://csw.torun.pl/kino/spotkanie-filozoficzne-natura-milosci/
 END:VEVENT
 BEGIN:VEVENT
 UID:e6x7ge2-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T093000
 DTEND;TZID=Europe/Warsaw:20261217T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -2648,7 +1357,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:eexi3zg-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T110000
 DTEND;TZID=Europe/Warsaw:20261217T173000
 SUMMARY:Bożonarodzeniowy kiermasz rękodzieła
@@ -2660,7 +1369,7 @@ URL:https://ksiaznica.torun.pl/17-grudnia-bozonarodzeniowy-kiermasz-rekodzi
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ww1nc7-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T120000
 DTEND;TZID=Europe/Warsaw:20261217T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -2671,7 +1380,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e15r05m0-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T150000
 DTEND;TZID=Europe/Warsaw:20261217T170000
 SUMMARY:Warsztaty muzyczne — Syntezatorownia w hubie
@@ -2684,7 +1393,7 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/syntezator
 END:VEVENT
 BEGIN:VEVENT
 UID:e1jz26ej-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T160000
 DTEND;TZID=Europe/Warsaw:20261217T190000
 SUMMARY:Kurs Brydża
@@ -2697,8 +1406,19 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/kurs-brydz
  a-hub/
 END:VEVENT
 BEGIN:VEVENT
+UID:ed00zgu-20261217@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261217T160000
+DTEND;TZID=Europe/Warsaw:20261217T170000
+SUMMARY:Elf. Świąteczne życzenie
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
+ f-swiateczne-zyczenie/
+URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1y9p7jj-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T170000
 DTEND;TZID=Europe/Warsaw:20261217T183000
 SUMMARY:Święta z makramą — Klub Kreatywnych Katarzynki
@@ -2710,7 +1430,7 @@ URL:https://ksiaznica.torun.pl/17-grudnia-swieta-z-makrama-klub-kreatywnych
 END:VEVENT
 BEGIN:VEVENT
 UID:ezk2nxp-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T170000
 DTEND;TZID=Europe/Warsaw:20261217T180000
 SUMMARY:Gwiazdka w Bullerbyn — wielka przygoda małych odkrywców
@@ -2721,8 +1441,42 @@ URL:https://ksiaznica.torun.pl/17-grudnia-gwiazdka-w-bullerbyn-wielka-przyg
  oda-malych-odkrywcow
 END:VEVENT
 BEGIN:VEVENT
+UID:erhnon9-20261217@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261217T170000
+DTEND;TZID=Europe/Warsaw:20261217T180000
+SUMMARY:Disney i tajemnica uwielbianych książek — escape room
+LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/17-grudnia-disney-i-tajem
+ nica-uwielbianych-ksiazek-escape-room
+URL:https://ksiaznica.torun.pl/17-grudnia-disney-i-tajemnica-uwielbianych-k
+ siazek-escape-room
+END:VEVENT
+BEGIN:VEVENT
+UID:e11mayxr-20261217@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261217T170000
+DTEND;TZID=Europe/Warsaw:20261217T180000
+SUMMARY:Głośno czytamy — świat odkrywamy
+LOCATION:Mediateka Strzałowa\, ul. Strzałowa 15 (lewobrzeże)\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/17-grudnia-glosno-czytamy
+ -swiat-odkrywamy
+URL:https://ksiaznica.torun.pl/17-grudnia-glosno-czytamy-swiat-odkrywamy
+END:VEVENT
+BEGIN:VEVENT
+UID:e1avl4kb-20261217@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261217T170000
+DTEND;TZID=Europe/Warsaw:20261217T200000
+SUMMARY:Robótki: pająki ze słomy
+LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
+DESCRIPTION:35 zł. Źródło: https://etnomuzeum.pl/aktualnosci/grudzien-w
+ -etnomuzeum-2/
+URL:https://etnomuzeum.pl/aktualnosci/grudzien-w-etnomuzeum-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:edqpjyi-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T180000
 DTEND;TZID=Europe/Warsaw:20261217T200000
 SUMMARY:Opowieść Wigilijna
@@ -2733,8 +1487,33 @@ DESCRIPTION:Bilety: https://bilety.teatravatar.pl/a1347f4a-5594-429f-86b8-b
 URL:https://jordanki.torun.pl/event/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1s6e5yx-20261217@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261217T180000
+DTEND;TZID=Europe/Warsaw:20261217T200000
+SUMMARY:Warsztaty Teatralne
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:Bilety: https://www.tak.torun.pl/hub/zakup/?bilet=99089 Źród
+ ło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztat
+ y-teatralne-hub/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
+ teatralne-hub/
+END:VEVENT
+BEGIN:VEVENT
+UID:e116hrab-20261217@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261217T180000
+DTEND;TZID=Europe/Warsaw:20261217T200000
+SUMMARY:Odwilż
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/od
+ wilz/
+URL:https://csw.torun.pl/kino/odwilz/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1splab2-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T180000
 DTEND;TZID=Europe/Warsaw:20261217T200000
 SUMMARY:Diabły
@@ -2746,7 +1525,7 @@ URL:https://odnowa.umk.pl/kino/diably/
 END:VEVENT
 BEGIN:VEVENT
 UID:e63uu8b-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T190000
 DTEND;TZID=Europe/Warsaw:20261217T210000
 SUMMARY:Tytus Andronikus
@@ -2756,20 +1535,19 @@ DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3794 Źródło: h
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
-UID:e1g2aawf-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Disney i tajemnica uwielbianych książek — escape room
-LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/17-grudnia-disney-i-tajem
- nica-uwielbianych-ksiazek-escape-room
-URL:https://ksiaznica.torun.pl/17-grudnia-disney-i-tajemnica-uwielbianych-k
- siazek-escape-room
+UID:ekoih4u-20261217@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261217T200000
+DTEND;TZID=Europe/Warsaw:20261217T220000
+SUMMARY:Witajcie w Laponii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wi
+ tajcie-w-laponii/
+URL:https://csw.torun.pl/kino/witajcie-w-laponii/
 END:VEVENT
 BEGIN:VEVENT
 UID:ej8ejfx-20261218@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261218T093000
 DTEND;TZID=Europe/Warsaw:20261218T111000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -2780,7 +1558,7 @@ URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:ey64fjk-20261218@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261218T120000
 DTEND;TZID=Europe/Warsaw:20261218T134000
 SUMMARY:Opowieść wigilijna (wyprzedane)
@@ -2790,8 +1568,30 @@ DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1bgpw54-20261218@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261218T140000
+DTEND;TZID=Europe/Warsaw:20261218T150000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
+UID:e78c5kd-20261218@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261218T160000
+DTEND;TZID=Europe/Warsaw:20261218T170000
+SUMMARY:Elf. Świąteczne życzenie
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
+ f-swiateczne-zyczenie/
+URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
+END:VEVENT
+BEGIN:VEVENT
 UID:e11n481e-20261218@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261218T173000
 DTEND;TZID=Europe/Warsaw:20261218T193000
 SUMMARY:Koncert Królewski — Majestat Klasyki
@@ -2802,7 +1602,7 @@ URL:https://jordanki.torun.pl/event/koncert-krolewski-majestat-klasyki/
 END:VEVENT
 BEGIN:VEVENT
 UID:e13ch6in-20261218@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261218T173000
 DTEND;TZID=Europe/Warsaw:20261218T190000
 SUMMARY:Opowieść wigilijna — warsztaty literacko-plastyczne
@@ -2813,7 +1613,7 @@ URL:https://artus.torun.pl/events/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e139t7yb-20261218@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261218T180000
 DTEND;TZID=Europe/Warsaw:20261218T200000
 SUMMARY:Tytus Andronikus (wyprzedane)
@@ -2822,8 +1622,31 @@ DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1ohmp1u-20261218@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261218T180000
+DTEND;TZID=Europe/Warsaw:20261218T200000
+SUMMARY:Witajcie w Laponii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wi
+ tajcie-w-laponii/
+URL:https://csw.torun.pl/kino/witajcie-w-laponii/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1gfg05i-20261218@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261218T180000
+DTEND;TZID=Europe/Warsaw:20261218T200000
+SUMMARY:Rośliny w świętowaniu przesilenia zimowego — wykład etnobotan
+ iczny
+LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
+DESCRIPTION:10 zł. Źródło: https://etnomuzeum.pl/aktualnosci/grudzien-w
+ -etnomuzeum-2/
+URL:https://etnomuzeum.pl/aktualnosci/grudzien-w-etnomuzeum-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:eje3g85-20261218@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261218T200000
 DTEND;TZID=Europe/Warsaw:20261218T220000
 SUMMARY:Pop Opera — od opery do musicalu
@@ -2833,8 +1656,19 @@ DESCRIPTION:Bilety: https://biletyna.pl/event/view/id/518803 Źródło: htt
 URL:https://jordanki.torun.pl/event/pop-opera-od-opery-do-musicalu-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:evqu89z-20261218@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261218T200000
+DTEND;TZID=Europe/Warsaw:20261218T220000
+SUMMARY:Odwilż
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/od
+ wilz/
+URL:https://csw.torun.pl/kino/odwilz/
+END:VEVENT
+BEGIN:VEVENT
 UID:evmh9cv-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T090000
 DTEND;TZID=Europe/Warsaw:20261219T130000
 SUMMARY:Kreatywna Sobota w Waszej bibliotece
@@ -2846,7 +1680,7 @@ URL:https://ksiaznica.torun.pl/19-grudnia-kreatywna-sobota-w-waszej-bibliot
 END:VEVENT
 BEGIN:VEVENT
 UID:e13x6ewl-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T110000
 DTEND;TZID=Europe/Warsaw:20261219T123000
 SUMMARY:O władzy\, rodzinie i zemście — warsztaty do spektaklu „Tytus
@@ -2858,19 +1692,29 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:eqdro9d-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T120000
 DTEND;TZID=Europe/Warsaw:20261219T134000
-SUMMARY:Opowieść wigilijna
+SUMMARY:Opowieść wigilijna (wyprzedane)
 LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Bilety: https://bilety.bajpomorski.pl/M
- SI/mvc/pl?sort=NameDesc&date=2026-12-19&datestart=0 Źródło: https://baj
- pomorski.pl/spektakle/opowiesc-wigilijna/
+DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
+ akle/opowiesc-wigilijna/
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1jh7j9q-20261219@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261219T140000
+DTEND;TZID=Europe/Warsaw:20261219T150000
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
 UID:es6nrq6-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T160000
 DTEND;TZID=Europe/Warsaw:20261219T180000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -2880,7 +1724,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1wm10we-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T160000
 DTEND;TZID=Europe/Warsaw:20261219T180000
 SUMMARY:Dziadek do orzechów — Królewski Balet Klasyczny z orkiestrą
@@ -2892,19 +1736,29 @@ URL:https://jordanki.torun.pl/event/dziadek-do-orzechow-5-2-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1vj5d5h-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T160000
 DTEND;TZID=Europe/Warsaw:20261219T174000
-SUMMARY:Opowieść wigilijna
+SUMMARY:Opowieść wigilijna (wyprzedane)
 LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Bilety: https://bilety.bajpomorski.pl/M
- SI/mvc/pl?sort=NameDesc&date=2026-12-19&datestart=0 Źródło: https://baj
- pomorski.pl/spektakle/opowiesc-wigilijna/
+DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
+ akle/opowiesc-wigilijna/
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:ed8fe73-20261219@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261219T160000
+DTEND;TZID=Europe/Warsaw:20261219T170000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
 UID:eg7xg8x-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T170000
 DTEND;TZID=Europe/Warsaw:20261219T183000
 SUMMARY:Dni Grzegorza Ciechowskiego w CSW: spotkanie z Sylwią Gawłowską-
@@ -2917,7 +1771,7 @@ URL:https://csw.torun.pl/literatura/dni-grzegorza-ciechowskiego-w-csw-spotk
 END:VEVENT
 BEGIN:VEVENT
 UID:egsy5xe-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T180000
 DTEND;TZID=Europe/Warsaw:20261219T200000
 SUMMARY:Tytus Andronikus
@@ -2927,8 +1781,19 @@ DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3796 Źródło: h
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:ezrv3a1-20261219@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261219T180000
+DTEND;TZID=Europe/Warsaw:20261219T200000
+SUMMARY:Odwilż
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/od
+ wilz/
+URL:https://csw.torun.pl/kino/odwilz/
+END:VEVENT
+BEGIN:VEVENT
 UID:elprhnz-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T190000
 DTEND;TZID=Europe/Warsaw:20261219T210000
 SUMMARY:Dziadek do orzechów — Królewski Balet Klasyczny z orkiestrą
@@ -2940,7 +1805,7 @@ URL:https://jordanki.torun.pl/event/dziadek-do-orzechow-5-2-2-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e13ud07e-20261219@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261219T190000
 DTEND;TZID=Europe/Warsaw:20261219T210000
 SUMMARY:Koncert Specjalny Pamięci Grzegorza Ciechowskiego
@@ -2953,20 +1818,52 @@ URL:https://odnowa.umk.pl/wydarzenie/koncert-specjalny-pamieci-grzegorza-ci
  echowskiego-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1em08yo-20261219@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261219T200000
+DTEND;TZID=Europe/Warsaw:20261219T220000
+SUMMARY:Witajcie w Laponii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wi
+ tajcie-w-laponii/
+URL:https://csw.torun.pl/kino/witajcie-w-laponii/
+END:VEVENT
+BEGIN:VEVENT
+UID:emz4ws7-20261220@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261220T110000
+DTEND;TZID=Europe/Warsaw:20261220T123000
+SUMMARY:Etnoigraszki: Co jest grane?!
+LOCATION:Muzeum Etnograficzne\, Wały gen. Sikorskiego 19\, Toruń
+DESCRIPTION:20 zł\, ulgowy 15 zł\, rodzinny 50 zł. Źródło: https://et
+ nomuzeum.pl/aktualnosci/grudzien-w-etnomuzeum-2/
+URL:https://etnomuzeum.pl/aktualnosci/grudzien-w-etnomuzeum-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1b7dipp-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T120000
 DTEND;TZID=Europe/Warsaw:20261220T134000
-SUMMARY:Opowieść wigilijna
+SUMMARY:Opowieść wigilijna (wyprzedane)
 LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Bilety: https://bilety.bajpomorski.pl/M
- SI/mvc/pl?sort=NameDesc&date=2026-12-20&datestart=0 Źródło: https://baj
- pomorski.pl/spektakle/opowiesc-wigilijna/
+DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
+ akle/opowiesc-wigilijna/
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e14g1sdd-20261220@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261220T140000
+DTEND;TZID=Europe/Warsaw:20261220T150000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
 UID:ean1t86-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T150000
 DTEND;TZID=Europe/Warsaw:20261220T160000
 SUMMARY:„O sroczce\, która za morze odlecieć nie chciała”\, czyli ko
@@ -2981,7 +1878,7 @@ URL:https://jordanki.torun.pl/event/o-sroczce-ktora-za-morze-odleciec-nie-c
 END:VEVENT
 BEGIN:VEVENT
 UID:e1dt1l3e-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T160000
 DTEND;TZID=Europe/Warsaw:20261220T180000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -2991,19 +1888,29 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1sad061-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T160000
 DTEND;TZID=Europe/Warsaw:20261220T174000
-SUMMARY:Opowieść wigilijna
+SUMMARY:Opowieść wigilijna (wyprzedane)
 LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:40 zł\, ulgowy 37 zł. Bilety: https://bilety.bajpomorski.pl/M
- SI/mvc/pl?sort=NameDesc&date=2026-12-20&datestart=0 Źródło: https://baj
- pomorski.pl/spektakle/opowiesc-wigilijna/
+DESCRIPTION:40 zł\, ulgowy 37 zł. Źródło: https://bajpomorski.pl/spekt
+ akle/opowiesc-wigilijna/
 URL:https://bajpomorski.pl/spektakle/opowiesc-wigilijna/
 END:VEVENT
 BEGIN:VEVENT
+UID:earua8-20261220@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261220T160000
+DTEND;TZID=Europe/Warsaw:20261220T170000
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
 UID:e10w39hm-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T163000
 DTEND;TZID=Europe/Warsaw:20261220T173000
 SUMMARY:„O sroczce\, która za morze odlecieć nie chciała”\, czyli ko
@@ -3018,7 +1925,7 @@ URL:https://jordanki.torun.pl/event/o-sroczce-ktora-za-morze-odleciec-nie-c
 END:VEVENT
 BEGIN:VEVENT
 UID:e1dsfgew-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T170000
 DTEND;TZID=Europe/Warsaw:20261220T190000
 SUMMARY:Wszyscy kłamią\, czyli pic na wodę
@@ -3030,7 +1937,7 @@ URL:https://jordanki.torun.pl/event/wszyscy-klamia-czyli-pic-na-wode/
 END:VEVENT
 BEGIN:VEVENT
 UID:eqirzha-20261220@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261220T180000
 DTEND;TZID=Europe/Warsaw:20261220T200000
 SUMMARY:Tytus Andronikus
@@ -3040,8 +1947,57 @@ DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3797 Źródło: h
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:e10ew2g3-20261220@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261220T180000
+DTEND;TZID=Europe/Warsaw:20261220T200000
+SUMMARY:Witajcie w Laponii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wi
+ tajcie-w-laponii/
+URL:https://csw.torun.pl/kino/witajcie-w-laponii/
+END:VEVENT
+BEGIN:VEVENT
+UID:ebs9adi-20261220@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261220T200000
+DTEND;TZID=Europe/Warsaw:20261220T220000
+SUMMARY:Odwilż
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/od
+ wilz/
+URL:https://csw.torun.pl/kino/odwilz/
+END:VEVENT
+BEGIN:VEVENT
+UID:ei21g6m-20261221@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261221T150000
+DTEND;TZID=Europe/Warsaw:20261221T173000
+SUMMARY:Świąteczne dekoracje\, czyli jak poczuć magię Bożego Narodzeni
+ a
+LOCATION:Biblioteka Lelewela\, ul. Lelewela 3\, Toruń
+DESCRIPTION:Źródło: https://ksiaznica.torun.pl/21-grudnia-swiateczne-dek
+ oracje-czyli-jako-poczuc-magie-bozego-narodzenia
+URL:https://ksiaznica.torun.pl/21-grudnia-swiateczne-dekoracje-czyli-jako-p
+ oczuc-magie-bozego-narodzenia
+END:VEVENT
+BEGIN:VEVENT
+UID:e6xal4g-20261221@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261221T160000
+DTEND;TZID=Europe/Warsaw:20261221T200000
+SUMMARY:Salonik Gamingowy w Kulturalnym hubie
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:Bilety: https://www.tak.torun.pl/hub/zakup/?bilet=98986 Źród
+ ło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/otwarty-
+ salonik-gamingowy/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/otwarty-sa
+ lonik-gamingowy/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1944bue-20261221@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261221T170000
 DTEND;TZID=Europe/Warsaw:20261221T183000
 SUMMARY:Mama i córka w rytmie slow — warsztaty DIY
@@ -3053,7 +2009,7 @@ URL:https://ksiaznica.torun.pl/21-grudnia-mam-i-corka-w-rytmie-slow-warszta
 END:VEVENT
 BEGIN:VEVENT
 UID:eyx2slx-20261221@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261221T180000
 DTEND;TZID=Europe/Warsaw:20261221T190000
 SUMMARY:Cykliczne warsztaty wokalne
@@ -3066,7 +2022,7 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
 END:VEVENT
 BEGIN:VEVENT
 UID:e13p2dx4-20261221@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261221T190000
 DTEND;TZID=Europe/Warsaw:20261221T210000
 SUMMARY:Varius Manx & Kasia Stankiewicz — SUPER EGO TOUR
@@ -3078,21 +2034,54 @@ URL:https://jordanki.torun.pl/event/varius-manx-kasia-stankiewicz-super-ego
  -tour/
 END:VEVENT
 BEGIN:VEVENT
-UID:e6kfsa8-20261221@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Świąteczne dekoracje\, czyli jak poczuć magię Bożego Narodzeni
- a
-LOCATION:Biblioteka Lelewela\, ul. Lelewela 3\, Toruń
-DESCRIPTION:Źródło: https://ksiaznica.torun.pl/21-grudnia-swiateczne-dek
- oracje-czyli-jako-poczuc-magie-bozego-narodzenia
-URL:https://ksiaznica.torun.pl/21-grudnia-swiateczne-dekoracje-czyli-jako-p
- oczuc-magie-bozego-narodzenia
+UID:e182uhwb-20261222@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261222T140000
+DTEND;TZID=Europe/Warsaw:20261222T150000
+SUMMARY:Pikkuli i Świąteczny Renifer
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/pi
+ kkuli-i-swiateczny-renifer/
+URL:https://csw.torun.pl/kino/pikkuli-i-swiateczny-renifer/
+END:VEVENT
+BEGIN:VEVENT
+UID:e10q7khi-20261222@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261222T160000
+DTEND;TZID=Europe/Warsaw:20261222T170000
+SUMMARY:Elf. Świąteczne życzenie
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/el
+ f-swiateczne-zyczenie/
+URL:https://csw.torun.pl/kino/elf-swiateczne-zyczenie/
+END:VEVENT
+BEGIN:VEVENT
+UID:e14hi7pk-20261222@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261222T180000
+DTEND;TZID=Europe/Warsaw:20261222T200000
+SUMMARY:Klub konserwatorski — warsztaty odnawiania pamiątek (wyprzedane)
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:wstęp wolny. Źródło: https://www.tak.torun.pl/co-robimy/wyd
+ arzenia-kulturalny-hub/warsztaty-klub-konserwatorski-grudzien/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
+ klub-konserwatorski-grudzien/
+END:VEVENT
+BEGIN:VEVENT
+UID:ehtmip7-20261222@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261222T180000
+DTEND;TZID=Europe/Warsaw:20261222T200000
+SUMMARY:Odwilż
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/od
+ wilz/
+URL:https://csw.torun.pl/kino/odwilz/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebxg8wq-20261222@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261222T193000
 DTEND;TZID=Europe/Warsaw:20261222T213000
 SUMMARY:Sławek Uniatowski — Magic Christmas Jazz Night (wyprzedane)
@@ -3101,8 +2090,52 @@ DESCRIPTION:Źródło: https://jordanki.torun.pl/event/slawekuniatowski/
 URL:https://jordanki.torun.pl/event/slawekuniatowski/
 END:VEVENT
 BEGIN:VEVENT
+UID:el4nnbq-20261222@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261222T200000
+DTEND;TZID=Europe/Warsaw:20261222T220000
+SUMMARY:Witajcie w Laponii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wi
+ tajcie-w-laponii/
+URL:https://csw.torun.pl/kino/witajcie-w-laponii/
+END:VEVENT
+BEGIN:VEVENT
+UID:e18h5m2x-20261223@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261223T140000
+DTEND;TZID=Europe/Warsaw:20261223T150000
+SUMMARY:Warsztat Świętego Mikołaja
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wa
+ rsztat-swietego-mikolaja/
+URL:https://csw.torun.pl/kino/warsztat-swietego-mikolaja/
+END:VEVENT
+BEGIN:VEVENT
+UID:eae9d52-20261223@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261223T160000
+DTEND;TZID=Europe/Warsaw:20261223T180000
+SUMMARY:Witajcie w Laponii
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/wi
+ tajcie-w-laponii/
+URL:https://csw.torun.pl/kino/witajcie-w-laponii/
+END:VEVENT
+BEGIN:VEVENT
+UID:ecl5ham-20261223@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261223T180000
+DTEND;TZID=Europe/Warsaw:20261223T200000
+SUMMARY:Odwilż
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:16 zł\, ulgowy 14 zł. Źródło: https://csw.torun.pl/kino/od
+ wilz/
+URL:https://csw.torun.pl/kino/odwilz/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1eii5dm-20261227@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261227T153000
 DTEND;TZID=Europe/Warsaw:20261227T173000
 SUMMARY:Noworoczny Koncert Wiedeński z Gwiazdami
@@ -3114,11 +2147,11 @@ URL:https://jordanki.torun.pl/event/noworoczny-koncert-wiedenski-z-gwiazdam
  i_27/
 END:VEVENT
 BEGIN:VEVENT
-UID:e1ohmm9t-20261228@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+UID:e1ro3awq-20261228@kultura-torun-demo
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261228T170000
 DTEND;TZID=Europe/Warsaw:20261228T190000
-SUMMARY:TGD Kolędy Świata — 10 lat
+SUMMARY:TGD Kolędy Świata — trasa 2026/2027
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
 DESCRIPTION:Bilety: https://bilety.adria-art.pl/event/view/id/668349/koncer
  ty-tgd-koledy-swiata-10-lat Źródło: https://jordanki.torun.pl/event/tgd
@@ -3127,7 +2160,7 @@ URL:https://jordanki.torun.pl/event/tgd-koledy-swiata-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1vcjwyr-20261228@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261228T180000
 DTEND;TZID=Europe/Warsaw:20261228T190000
 SUMMARY:Poznaj teatr
@@ -3138,7 +2171,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:evav10k-20261228@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261228T190000
 DTEND;TZID=Europe/Warsaw:20261228T210000
 SUMMARY:Bridgerton — muzyka instrumentalna przy świecach
@@ -3150,8 +2183,18 @@ URL:https://jordanki.torun.pl/event/bridgerton-muzyka-instrumentalna-przy-s
  wiecach-4/
 END:VEVENT
 BEGIN:VEVENT
+UID:el3fd2w-20261229@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261229T180000
+DTEND;TZID=Europe/Warsaw:20261229T211500
+SUMMARY:Skrzypek na dachu
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:Źródło: https://csw.torun.pl/kino/skrzypek-na-dachu/
+URL:https://csw.torun.pl/kino/skrzypek-na-dachu/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1dlw69c-20261229@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261229T200000
 DTEND;TZID=Europe/Warsaw:20261229T220000
 SUMMARY:Piotr Cugowski — koncert świąteczny
@@ -3162,7 +2205,7 @@ URL:https://jordanki.torun.pl/event/piotr-cugowski-koncert-swiateczny/
 END:VEVENT
 BEGIN:VEVENT
 UID:e17jomwx-20261230@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261230T120000
 DTEND;TZID=Europe/Warsaw:20261230T130000
 SUMMARY:Śpiąca Królewna — Sylwester dla dzieci
@@ -3174,7 +2217,7 @@ URL:https://bajpomorski.pl/spektakle/spiaca-krolewna/
 END:VEVENT
 BEGIN:VEVENT
 UID:e6g22r9-20261230@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261230T160000
 DTEND;TZID=Europe/Warsaw:20261230T170000
 SUMMARY:Śpiąca Królewna — Sylwester dla dzieci
@@ -3185,8 +2228,18 @@ DESCRIPTION:Bilety: https://bilety.bajpomorski.pl/MSI/mvc/pl?sort=NameDesc&
 URL:https://bajpomorski.pl/spektakle/spiaca-krolewna/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1rcdm0t-20261230@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261230T180000
+DTEND;TZID=Europe/Warsaw:20261230T200000
+SUMMARY:André Rieu. Pada śnieg!
+LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
+DESCRIPTION:Źródło: https://csw.torun.pl/kino/andre-rieu-pada-snieg/
+URL:https://csw.torun.pl/kino/andre-rieu-pada-snieg/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1vl6s3u-20261230@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261230T190000
 DTEND;TZID=Europe/Warsaw:20261230T210000
 SUMMARY:Na ostrzu noża — spektakl z niespodzianką
@@ -3197,7 +2250,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1y847o0-20261231@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261231T170000
 DTEND;TZID=Europe/Warsaw:20261231T190000
 SUMMARY:Wielka Gala Sylwestrowa — taneczne przeboje wszech czasów
@@ -3210,17 +2263,18 @@ URL:https://jordanki.torun.pl/event/wielka-gala-sylwestrowa-taneczne-przebo
 END:VEVENT
 BEGIN:VEVENT
 UID:e1hcr2ul-20261231@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261231T200000
 DTEND;TZID=Europe/Warsaw:20261231T220000
-SUMMARY:Na ostrzu noża — spektakl sylwestrowy (wyprzedane)
+SUMMARY:Na ostrzu noża — spektakl sylwestrowy
 LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
+DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3812 Źródło: h
+ ttps://horzyca.pl/repertuar/
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:ezvajn3-20261231@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261231T203000
 DTEND;TZID=Europe/Warsaw:20261231T223000
 SUMMARY:Wielka Gala Sylwestrowa — taneczne przeboje wszech czasów
@@ -3233,7 +2287,7 @@ URL:https://jordanki.torun.pl/event/wielka-gala-sylwestrowa-taneczne-przebo
 END:VEVENT
 BEGIN:VEVENT
 UID:edbjr8i-20270101@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270101T170000
 DTEND;TZID=Europe/Warsaw:20270101T183000
 SUMMARY:Grupa MoCarta — „Wśród gwiazd”
@@ -3244,11 +2298,11 @@ DESCRIPTION:Bilety: https://bilety.adria-art.pl/event/view/id/709053/kabare
 URL:https://jordanki.torun.pl/event/grupa-mocarta-wsrod-gwiazd/
 END:VEVENT
 BEGIN:VEVENT
-UID:e1jwtc6-20270101@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+UID:eaolhh6-20270101@kultura-torun-demo
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270101T180000
 DTEND;TZID=Europe/Warsaw:20270101T200000
-SUMMARY:Na ostrzu noża — spektakl noworoczny
+SUMMARY:Na ostrzu noża — spektakl noworoczny z niespodzianką
 LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
 DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3824 Źródło: h
  ttps://horzyca.pl/repertuar/
@@ -3256,7 +2310,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1yz4cwh-20270102@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270102T120000
 DTEND;TZID=Europe/Warsaw:20270102T130000
 SUMMARY:Elmer. Słoń w kratkę
@@ -3268,7 +2322,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebblzfr-20270102@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270102T130000
 DTEND;TZID=Europe/Warsaw:20270102T140000
 SUMMARY:Poznaj teatr
@@ -3279,7 +2333,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:etf5f23-20270102@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270102T140000
 DTEND;TZID=Europe/Warsaw:20270102T150000
 SUMMARY:Elmer. Słoń w kratkę
@@ -3291,7 +2345,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e9utsv0-20270102@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270102T170000
 DTEND;TZID=Europe/Warsaw:20270102T190000
 SUMMARY:Orkiestra Księżniczek — Noworoczny Koncert Wiedeński
@@ -3302,7 +2356,7 @@ URL:https://jordanki.torun.pl/event/noworocznykoncertwiedenski/
 END:VEVENT
 BEGIN:VEVENT
 UID:e13310va-20270102@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270102T180000
 DTEND;TZID=Europe/Warsaw:20270102T200000
 SUMMARY:Na ostrzu noża
@@ -3313,7 +2367,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:eeyzrb0-20270103@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270103T120000
 DTEND;TZID=Europe/Warsaw:20270103T130000
 SUMMARY:Elmer. Słoń w kratkę
@@ -3325,7 +2379,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1krgt62-20270103@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270103T140000
 DTEND;TZID=Europe/Warsaw:20270103T150000
 SUMMARY:Elmer. Słoń w kratkę
@@ -3337,7 +2391,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:el6l1la-20270103@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270103T170000
 DTEND;TZID=Europe/Warsaw:20270103T190000
 SUMMARY:Nad pięknym\, modrym Dunajem — koncert noworoczny
@@ -3350,7 +2404,7 @@ URL:https://jordanki.torun.pl/event/nad-pieknym-modrym-dunajem-koncert-nowo
 END:VEVENT
 BEGIN:VEVENT
 UID:e13myn0f-20270103@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270103T180000
 DTEND;TZID=Europe/Warsaw:20270103T200000
 SUMMARY:Na ostrzu noża
@@ -3361,7 +2415,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1364o71-20270104@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270104T190000
 DTEND;TZID=Europe/Warsaw:20270104T210000
 SUMMARY:Kolędy Pospieszalskich
@@ -3372,18 +2426,19 @@ URL:https://jordanki.torun.pl/event/koledy-pospieszalskich/
 END:VEVENT
 BEGIN:VEVENT
 UID:e11ni8sb-20270105@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270105T093000
 DTEND;TZID=Europe/Warsaw:20270105T103000
 SUMMARY:Elmer. Słoń w kratkę
 LOCATION:Teatr Baj Pomorski\, ul. Piernikarska 9\, Toruń
-DESCRIPTION:Źródło: https://bajpomorski.pl/spektakle/elmer-slon-w-kratke
- /
+DESCRIPTION:Bilety: https://bilety.bajpomorski.pl/MSI/mvc/pl?sort=NameDesc&
+ date=2027-01-05&datestart=0 Źródło: https://bajpomorski.pl/spektakle/el
+ mer-slon-w-kratke/
 URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e2w0wz5-20270105@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270105T180000
 DTEND;TZID=Europe/Warsaw:20270105T200000
 SUMMARY:Queen Symfonicznie — trasa XV-lecia
@@ -3394,7 +2449,7 @@ URL:https://jordanki.torun.pl/event/queen-symfonicznie-trasa-xv-lecia/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1bb3lna-20270106@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270106T190000
 DTEND;TZID=Europe/Warsaw:20270106T210000
 SUMMARY:Małgorzata Ostrowska — 45 lat. Koncert jubileuszowy
@@ -3407,7 +2462,7 @@ URL:https://jordanki.torun.pl/event/malgorzata-ostrowska-45-lat-koncert-jub
 END:VEVENT
 BEGIN:VEVENT
 UID:el08u2f-20270107@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270107T170000
 DTEND;TZID=Europe/Warsaw:20270107T190000
 SUMMARY:Pod włoskim niebem
@@ -3418,7 +2473,7 @@ URL:https://jordanki.torun.pl/event/pod-wloskim-niebem-2027-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:erngpqn-20270107@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270107T201500
 DTEND;TZID=Europe/Warsaw:20270107T221500
 SUMMARY:Pod włoskim niebem
@@ -3429,7 +2484,7 @@ URL:https://jordanki.torun.pl/event/pod-wloskim-niebem-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1o3h4n6-20270108@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270108T093000
 DTEND;TZID=Europe/Warsaw:20270108T103000
 SUMMARY:Elmer. Słoń w kratkę
@@ -3439,8 +2494,22 @@ DESCRIPTION:Źródło: https://bajpomorski.pl/spektakle/elmer-slon-w-kratke
 URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1dy3eq5-20270108@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270108T200000
+DTEND;TZID=Europe/Warsaw:20270108T220000
+SUMMARY:Matt Dusk Sings Sinatra — „A Celebration of the New Year”
+LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
+DESCRIPTION:169–249 zł (bez opłaty serwisowej). Bilety: https://www.eve
+ ntim.pl/event/matt-dusk-sings-sinatra-a-celebration-of-the-new-year-centru
+ m-kulturalno-kongresowe-jordanki-21609383/ Źródło: https://jordanki.tor
+ un.pl/event/matt-dusk-sings-sinatra-a-celebration-of-the-new-year/
+URL:https://jordanki.torun.pl/event/matt-dusk-sings-sinatra-a-celebration-o
+ f-the-new-year/
+END:VEVENT
+BEGIN:VEVENT
 UID:ek0vvgb-20270109@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270109T120000
 DTEND;TZID=Europe/Warsaw:20270109T130000
 SUMMARY:Poznaj teatr
@@ -3451,7 +2520,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e15krwqe-20270109@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270109T120000
 DTEND;TZID=Europe/Warsaw:20270109T130000
 SUMMARY:Elmer. Słoń w kratkę
@@ -3463,7 +2532,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1fvbexs-20270109@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270109T140000
 DTEND;TZID=Europe/Warsaw:20270109T150000
 SUMMARY:Elmer. Słoń w kratkę
@@ -3475,7 +2544,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e9yoq9o-20270109@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270109T180000
 DTEND;TZID=Europe/Warsaw:20270109T200000
 SUMMARY:Tytus Andronikus
@@ -3486,7 +2555,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:elrgu6k-20270109@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270109T200000
 DTEND;TZID=Europe/Warsaw:20270109T220000
 SUMMARY:Najpiękniejsze polskie filmy i seriale
@@ -3499,7 +2568,7 @@ URL:https://jordanki.torun.pl/event/najpiekniejsze-polskie-filmy-i-seriale-
 END:VEVENT
 BEGIN:VEVENT
 UID:exh4xiw-20270110@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270110T120000
 DTEND;TZID=Europe/Warsaw:20270110T130000
 SUMMARY:Elmer. Słoń w kratkę
@@ -3511,7 +2580,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1df5nse-20270110@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270110T140000
 DTEND;TZID=Europe/Warsaw:20270110T150000
 SUMMARY:Elmer. Słoń w kratkę
@@ -3523,7 +2592,7 @@ URL:https://bajpomorski.pl/spektakle/elmer-slon-w-kratke/
 END:VEVENT
 BEGIN:VEVENT
 UID:e17irnbv-20270110@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270110T170000
 DTEND;TZID=Europe/Warsaw:20270110T190000
 SUMMARY:Tytus Andronikus
@@ -3534,7 +2603,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:elopaio-20270110@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270110T170000
 DTEND;TZID=Europe/Warsaw:20270110T190000
 SUMMARY:Beethoven / kontrasty #1
@@ -3545,8 +2614,20 @@ DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1338
 URL:https://jordanki.torun.pl/event/beethoven-kontrasty-1/
 END:VEVENT
 BEGIN:VEVENT
+UID:e10hjopw-20270111@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270111T163000
+DTEND;TZID=Europe/Warsaw:20270111T180500
+SUMMARY:Filmowe poniedziałki
+LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/filmowe-
+ poniedzialki-styczen-2027-seans-1/
+URL:https://artus.torun.pl/events/filmowe-poniedzialki-styczen-2027-seans-1
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:e2egaft-20270112@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270112T170000
 DTEND;TZID=Europe/Warsaw:20270112T190000
 SUMMARY:Mazowsze Świątecznie
@@ -3557,8 +2638,20 @@ DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1323
 URL:https://jordanki.torun.pl/event/mazowsze-swiatecznie-2-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1k7i9ed-20270112@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270112T170000
+DTEND;TZID=Europe/Warsaw:20270112T190000
+SUMMARY:Crash: Niebezpieczne pożądanie
+LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
+DESCRIPTION:15 zł\, ulgowy 12 zł. Bilety: https://www.bilety24.pl/kup-bil
+ et-na-1634-crash-niebezpieczne-pozadanie-171812?id=1029922 Źródło: http
+ s://odnowa.umk.pl/kino/crash-niebezpieczne-pozadanie/
+URL:https://odnowa.umk.pl/kino/crash-niebezpieczne-pozadanie/
+END:VEVENT
+BEGIN:VEVENT
 UID:e13q55q2-20270112@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270112T191500
 DTEND;TZID=Europe/Warsaw:20270112T211500
 SUMMARY:APF: Ostatni etap | Majdanek — cmentarzysko Europy
@@ -3572,7 +2665,7 @@ URL:https://odnowa.umk.pl/kino/akademia-polskiego-filmu-ostatni-etap-majdan
 END:VEVENT
 BEGIN:VEVENT
 UID:e10ajwzf-20270112@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270112T200000
 DTEND;TZID=Europe/Warsaw:20270112T220000
 SUMMARY:Mazowsze Świątecznie
@@ -3584,7 +2677,7 @@ URL:https://jordanki.torun.pl/event/mazowsze-swiatecznie-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e9fj0ug-20270113@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270113T190000
 DTEND;TZID=Europe/Warsaw:20270113T210000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -3594,7 +2687,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e16krgv1-20270113@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270113T190000
 DTEND;TZID=Europe/Warsaw:20270113T210000
 SUMMARY:Lords of the Sound — The Music of Hans Zimmer
@@ -3606,7 +2699,7 @@ URL:https://jordanki.torun.pl/event/lords-of-the-sound-the-music-of-hans-zi
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e6qp49-20270114@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270114T093000
 DTEND;TZID=Europe/Warsaw:20270114T101500
 SUMMARY:Puszek
@@ -3616,7 +2709,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:eenz24t-20270114@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270114T190000
 DTEND;TZID=Europe/Warsaw:20270114T210000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -3626,7 +2719,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e17tbgs-20270115@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270115T093000
 DTEND;TZID=Europe/Warsaw:20270115T101500
 SUMMARY:Puszek
@@ -3636,7 +2729,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:ehs7mnh-20270115@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270115T170000
 DTEND;TZID=Europe/Warsaw:20270115T183000
 SUMMARY:Maciej Stuhr — „Młody Stuhr u bram starości”
@@ -3649,7 +2742,7 @@ URL:https://jordanki.torun.pl/event/maciej-stuhr-mlody-stuhr-u-bram-starosc
 END:VEVENT
 BEGIN:VEVENT
 UID:egn53e2-20270115@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270115T190000
 DTEND;TZID=Europe/Warsaw:20270115T210000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -3659,7 +2752,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e12nmpc-20270115@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270115T203000
 DTEND;TZID=Europe/Warsaw:20270115T220000
 SUMMARY:Maciej Stuhr — „Młody Stuhr u bram starości”
@@ -3672,7 +2765,7 @@ URL:https://jordanki.torun.pl/event/maciej-stuhr-mlody-stuhr-u-bram-starosc
 END:VEVENT
 BEGIN:VEVENT
 UID:e1wqm3c2-20270116@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270116T120000
 DTEND;TZID=Europe/Warsaw:20270116T124500
 SUMMARY:Puszek
@@ -3684,7 +2777,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:ey42rjw-20270116@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270116T140000
 DTEND;TZID=Europe/Warsaw:20270116T144500
 SUMMARY:Puszek
@@ -3695,8 +2788,18 @@ DESCRIPTION:Bilety: https://bilety.bajpomorski.pl/MSI/mvc/pl?sort=NameDesc&
 URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
+UID:e14o5mp4-20270116@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270116T180000
+DTEND;TZID=Europe/Warsaw:20270116T200000
+SUMMARY:InceLIADA — premiera (wyprzedane)
+LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
+DESCRIPTION:Źródło: https://horzyca.pl/spektakle/inceliada/
+URL:https://horzyca.pl/spektakle/inceliada/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1sxi4w2-20270116@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270116T180000
 DTEND;TZID=Europe/Warsaw:20270116T200000
 SUMMARY:Beethoven / kontrasty #2
@@ -3708,7 +2811,7 @@ URL:https://jordanki.torun.pl/event/beethoven-kontrasty-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e18ul56v-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T120000
 DTEND;TZID=Europe/Warsaw:20270117T124500
 SUMMARY:Puszek
@@ -3720,7 +2823,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:e17hvmb9-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T140000
 DTEND;TZID=Europe/Warsaw:20270117T144500
 SUMMARY:Puszek
@@ -3732,7 +2835,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:efagrmk-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T150000
 DTEND;TZID=Europe/Warsaw:20270117T160000
 SUMMARY:„Tango z dziadkiem” — koncert dla dzieci i rodziców
@@ -3744,20 +2847,19 @@ URL:https://jordanki.torun.pl/event/tango-z-dziadkiem/
 END:VEVENT
 BEGIN:VEVENT
 UID:e18a7uwx-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T160000
 DTEND;TZID=Europe/Warsaw:20270117T180000
 SUMMARY:Koncert Wiedeński — Johann Strauss Gala
 LOCATION:CKK Jordanki\, al. Solidarności 1-3\, Toruń
 DESCRIPTION:Bilety: https://www.kupbilecik.pl/imprezy/216811/Toru%C5%84/Kon
  cert+Wiede%C5%84ski+-+Johann+Strauss+Gala/ Źródło: https://jordanki.tor
- un.pl/event/koncert-wiedenski-johann-strauss-gala_17/
-URL:https://jordanki.torun.pl/event/koncert-wiedenski-johann-strauss-gala_1
- 7/
+ un.pl/event/koncert-wiedenski-johann-straus-2027/
+URL:https://jordanki.torun.pl/event/koncert-wiedenski-johann-straus-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:e129lc94-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T163000
 DTEND;TZID=Europe/Warsaw:20270117T173000
 SUMMARY:„Tango z dziadkiem” — koncert dla dzieci i rodziców
@@ -3769,7 +2871,7 @@ URL:https://jordanki.torun.pl/event/tango-z-dziadkiem-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:er8yx9m-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T170000
 DTEND;TZID=Europe/Warsaw:20270117T190000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -3778,8 +2880,18 @@ DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:e9cxidq-20270117@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270117T180000
+DTEND;TZID=Europe/Warsaw:20270117T200000
+SUMMARY:InceLIADA (wyprzedane)
+LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
+DESCRIPTION:Źródło: https://horzyca.pl/spektakle/inceliada/
+URL:https://horzyca.pl/spektakle/inceliada/
+END:VEVENT
+BEGIN:VEVENT
 UID:e19740f0-20270117@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270117T190000
 DTEND;TZID=Europe/Warsaw:20270117T210000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -3788,8 +2900,20 @@ DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:eyqdjrh-20270118@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270118T163000
+DTEND;TZID=Europe/Warsaw:20270118T183000
+SUMMARY:Filmowe poniedziałki
+LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/filmowe-
+ poniedzialki-styczen-2027-seans-2/
+URL:https://artus.torun.pl/events/filmowe-poniedzialki-styczen-2027-seans-2
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:e1ghxclo-20270118@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270118T180000
 DTEND;TZID=Europe/Warsaw:20270118T200000
 SUMMARY:Poznaj muzykę. Muzyka poważna?
@@ -3801,7 +2925,7 @@ URL:https://jordanki.torun.pl/event/poznaj-muzyke-muzyka-powazna/
 END:VEVENT
 BEGIN:VEVENT
 UID:ekojd6m-20270119@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270119T191500
 DTEND;TZID=Europe/Warsaw:20270119T211500
 SUMMARY:APF: Przygoda na Mariensztacie | Kierunek — Nowa Huta!
@@ -3815,7 +2939,7 @@ URL:https://odnowa.umk.pl/kino/akademia-polskiego-filmu-przygoda-na-mariens
 END:VEVENT
 BEGIN:VEVENT
 UID:ezp53do-20270120@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270120T093000
 DTEND;TZID=Europe/Warsaw:20270120T101500
 SUMMARY:Puszek
@@ -3824,19 +2948,8 @@ DESCRIPTION:Źródło: https://bajpomorski.pl/spektakle/puszek/
 URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
-UID:eel1ofk-20270120@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20270120T110000
-DTEND;TZID=Europe/Warsaw:20270120T130000
-SUMMARY:Tajemniczy ogród
-LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
-DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3836 Źródło: h
- ttps://horzyca.pl/repertuar/
-URL:https://horzyca.pl/repertuar/
-END:VEVENT
-BEGIN:VEVENT
 UID:eczbfs1-20270120@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270120T113000
 DTEND;TZID=Europe/Warsaw:20270120T121500
 SUMMARY:Puszek
@@ -3846,7 +2959,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:et2xl3u-20270120@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270120T190000
 DTEND;TZID=Europe/Warsaw:20270120T210000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -3855,8 +2968,19 @@ DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:e6iggbp-20270120@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270120T190000
+DTEND;TZID=Europe/Warsaw:20270120T210000
+SUMMARY:InceLIADA
+LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
+DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3902 Źródło: h
+ ttps://horzyca.pl/spektakle/inceliada/
+URL:https://horzyca.pl/spektakle/inceliada/
+END:VEVENT
+BEGIN:VEVENT
 UID:ei9u5kp-20270121@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270121T093000
 DTEND;TZID=Europe/Warsaw:20270121T101500
 SUMMARY:Puszek
@@ -3866,7 +2990,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1m22xmd-20270121@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270121T110000
 DTEND;TZID=Europe/Warsaw:20270121T130000
 SUMMARY:Tajemniczy ogród
@@ -3877,7 +3001,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1vaav7h-20270121@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270121T190000
 DTEND;TZID=Europe/Warsaw:20270121T210000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -3886,8 +3010,19 @@ DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:ekj3p0m-20270121@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270121T190000
+DTEND;TZID=Europe/Warsaw:20270121T210000
+SUMMARY:InceLIADA
+LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
+DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3903 Źródło: h
+ ttps://horzyca.pl/spektakle/inceliada/
+URL:https://horzyca.pl/spektakle/inceliada/
+END:VEVENT
+BEGIN:VEVENT
 UID:e157po0k-20270122@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270122T093000
 DTEND;TZID=Europe/Warsaw:20270122T102500
 SUMMARY:Kapelusz Pani Wrony
@@ -3898,7 +3033,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:edntmrm-20270122@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270122T110000
 DTEND;TZID=Europe/Warsaw:20270122T130000
 SUMMARY:Tajemniczy ogród
@@ -3909,7 +3044,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e6piigz-20270122@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270122T113000
 DTEND;TZID=Europe/Warsaw:20270122T121500
 SUMMARY:Puszek
@@ -3919,7 +3054,7 @@ URL:https://bajpomorski.pl/spektakle/puszek/
 END:VEVENT
 BEGIN:VEVENT
 UID:eterjyk-20270122@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270122T190000
 DTEND;TZID=Europe/Warsaw:20270122T210000
 SUMMARY:Lekarz na telefon (wyprzedane)
@@ -3928,8 +3063,19 @@ DESCRIPTION:Źródło: https://horzyca.pl/repertuar/
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:eu0jc8r-20270122@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270122T190000
+DTEND;TZID=Europe/Warsaw:20270122T210000
+SUMMARY:InceLIADA
+LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
+DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3904 Źródło: h
+ ttps://horzyca.pl/spektakle/inceliada/
+URL:https://horzyca.pl/spektakle/inceliada/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1wh0bbk-20270123@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270123T120000
 DTEND;TZID=Europe/Warsaw:20270123T125500
 SUMMARY:Kapelusz Pani Wrony
@@ -3941,7 +3087,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:esiphny-20270123@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270123T160000
 DTEND;TZID=Europe/Warsaw:20270123T180000
 SUMMARY:Tajemniczy ogród
@@ -3951,8 +3097,19 @@ DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3839 Źródło: h
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:exsnhko-20270123@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270123T200000
+DTEND;TZID=Europe/Warsaw:20270123T220000
+SUMMARY:InceLIADA
+LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
+DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3905 Źródło: h
+ ttps://horzyca.pl/spektakle/inceliada/
+URL:https://horzyca.pl/spektakle/inceliada/
+END:VEVENT
+BEGIN:VEVENT
 UID:ewbf2vg-20270124@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270124T110000
 DTEND;TZID=Europe/Warsaw:20270124T120000
 SUMMARY:Niedziela w teatrze — Dziadkowie i dziatki
@@ -3963,7 +3120,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:ekbn6tt-20270124@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270124T120000
 DTEND;TZID=Europe/Warsaw:20270124T125500
 SUMMARY:Kapelusz Pani Wrony
@@ -3974,8 +3131,20 @@ DESCRIPTION:38 zł\, ulgowy 34 zł. Bilety: https://bilety.bajpomorski.pl/M
 URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1rm4wu8-20270124@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270124T120000
+DTEND;TZID=Europe/Warsaw:20270124T133000
+SUMMARY:Poranek seniora — koncert
+LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
+DESCRIPTION:12 zł\, ulgowy 10 zł. Bilety: https://biletomat.pl/embedded/r
+ ezerwacja/365563 Źródło: https://artus.torun.pl/events/poranek-seniora-
+ koncert-2027-styczen/
+URL:https://artus.torun.pl/events/poranek-seniora-koncert-2027-styczen/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1s3m8ww-20270124@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270124T150000
 DTEND;TZID=Europe/Warsaw:20270124T170000
 SUMMARY:Tajemniczy ogród
@@ -3985,8 +3154,31 @@ DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3840 Źródło: h
 URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
+UID:eph6hwx-20270124@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270124T190000
+DTEND;TZID=Europe/Warsaw:20270124T210000
+SUMMARY:InceLIADA
+LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
+DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3906 Źródło: h
+ ttps://horzyca.pl/spektakle/inceliada/
+URL:https://horzyca.pl/spektakle/inceliada/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1d5ui2t-20270125@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270125T163000
+DTEND;TZID=Europe/Warsaw:20270125T183000
+SUMMARY:Filmowe poniedziałki
+LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/filmowe-
+ poniedzialki-styczen-2027-seans-3/
+URL:https://artus.torun.pl/events/filmowe-poniedzialki-styczen-2027-seans-3
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:evy5kww-20270126@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270126T093000
 DTEND;TZID=Europe/Warsaw:20270126T102500
 SUMMARY:Kapelusz Pani Wrony
@@ -3997,7 +3189,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:eeb8u5b-20270126@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270126T113000
 DTEND;TZID=Europe/Warsaw:20270126T122500
 SUMMARY:Kapelusz Pani Wrony
@@ -4008,7 +3200,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:ese490z-20270126@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270126T191500
 DTEND;TZID=Europe/Warsaw:20270126T211500
 SUMMARY:APF: Człowiek na torze | Ludzie z pustego obszaru
@@ -4021,8 +3213,19 @@ URL:https://odnowa.umk.pl/kino/akademia-polskiego-filmu-czlowiek-na-torze-l
  udzie-z-pustego-obszaru/
 END:VEVENT
 BEGIN:VEVENT
+UID:e9ieltj-20270126@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270126T200000
+DTEND;TZID=Europe/Warsaw:20270126T220000
+SUMMARY:InceLIADA
+LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
+DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3907 Źródło: h
+ ttps://horzyca.pl/spektakle/inceliada/
+URL:https://horzyca.pl/spektakle/inceliada/
+END:VEVENT
+BEGIN:VEVENT
 UID:enuravj-20270127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270127T093000
 DTEND;TZID=Europe/Warsaw:20270127T102500
 SUMMARY:Kapelusz Pani Wrony
@@ -4032,8 +3235,19 @@ DESCRIPTION:38 zł\, ulgowy 34 zł. Źródło: https://bajpomorski.pl/spekt
 URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
+UID:e68wowb-20270127@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270127T110000
+DTEND;TZID=Europe/Warsaw:20270127T130000
+SUMMARY:Tajemniczy ogród
+LOCATION:Teatr im. Wilama Horzycy\, pl. Teatralny 1\, Toruń
+DESCRIPTION:Bilety: https://bilety.horzyca.pl/#/spectacle/3836 Źródło: h
+ ttps://horzyca.pl/repertuar/
+URL:https://horzyca.pl/repertuar/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1yrznbk-20270127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270127T113000
 DTEND;TZID=Europe/Warsaw:20270127T122500
 SUMMARY:Kapelusz Pani Wrony
@@ -4044,7 +3258,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e0hcbe-20270127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270127T180000
 DTEND;TZID=Europe/Warsaw:20270127T200000
 SUMMARY:Tchnienie
@@ -4055,7 +3269,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:ez66huz-20270127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270127T200000
 DTEND;TZID=Europe/Warsaw:20270127T220000
 SUMMARY:Tchnienie
@@ -4066,7 +3280,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1gj75p6-20270128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270128T093000
 DTEND;TZID=Europe/Warsaw:20270128T102500
 SUMMARY:Kapelusz Pani Wrony
@@ -4077,7 +3291,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:elgrp0x-20270128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270128T113000
 DTEND;TZID=Europe/Warsaw:20270128T122500
 SUMMARY:Kapelusz Pani Wrony
@@ -4088,7 +3302,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:e9cgecp-20270129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270129T093000
 DTEND;TZID=Europe/Warsaw:20270129T102500
 SUMMARY:Kapelusz Pani Wrony
@@ -4099,7 +3313,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:e68a8le-20270129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270129T113000
 DTEND;TZID=Europe/Warsaw:20270129T122500
 SUMMARY:Kapelusz Pani Wrony
@@ -4110,7 +3324,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:eyybygy-20270129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270129T190000
 DTEND;TZID=Europe/Warsaw:20270129T210000
 SUMMARY:Bal — Noc tysiąca nut
@@ -4121,8 +3335,20 @@ DESCRIPTION:Bilety: https://biletytos.pl/rezerwacja/numerowane.html?id=1390
 URL:https://jordanki.torun.pl/event/bal-noc-tysiaca-nut-2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:ekjeovs-20270129@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270129T190000
+DTEND;TZID=Europe/Warsaw:20270129T203000
+SUMMARY:Piastówny — rewiowy one woman show
+LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
+DESCRIPTION:Bilety: https://biletyna.pl/spektakl/Piastowny-rewiowy-One-Woma
+ n-Show/Torun Źródło: https://artus.torun.pl/events/piastowny-rewiowy-on
+ e-woman-show/
+URL:https://artus.torun.pl/events/piastowny-rewiowy-one-woman-show/
+END:VEVENT
+BEGIN:VEVENT
 UID:eznqb28-20270130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270130T120000
 DTEND;TZID=Europe/Warsaw:20270130T125500
 SUMMARY:Kapelusz Pani Wrony
@@ -4134,7 +3360,7 @@ URL:https://bajpomorski.pl/spektakle/kapelusz-pani-wrony/
 END:VEVENT
 BEGIN:VEVENT
 UID:elo3cum-20270130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270130T180000
 DTEND;TZID=Europe/Warsaw:20270130T200000
 SUMMARY:Bareja wieczorową porą
@@ -4145,7 +3371,7 @@ URL:https://horzyca.pl/repertuar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e13fpobb-20270131@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270131T120000
 DTEND;TZID=Europe/Warsaw:20270131T130000
 SUMMARY:Niedźwiedź i Masza\, czyli gdzie moja kasza?
@@ -4158,7 +3384,7 @@ URL:https://bajpomorski.pl/spektakle/niedzwiedz-i-masza-czyli-gdzie-moja-ka
 END:VEVENT
 BEGIN:VEVENT
 UID:e1pxjzod-20270131@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270131T140000
 DTEND;TZID=Europe/Warsaw:20270131T150000
 SUMMARY:Niedźwiedź i Masza\, czyli gdzie moja kasza?
@@ -4171,7 +3397,7 @@ URL:https://bajpomorski.pl/spektakle/niedzwiedz-i-masza-czyli-gdzie-moja-ka
 END:VEVENT
 BEGIN:VEVENT
 UID:e19zwxde-20270131@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20270131T170000
 DTEND;TZID=Europe/Warsaw:20270131T190000
 SUMMARY:Bareja wieczorową porą

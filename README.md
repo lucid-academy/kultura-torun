@@ -19,13 +19,14 @@ Dla urzędu i instytucji najlepiej zacząć od strony „O portalu”: <https://
 
 ## Dane
 
-Dane zebrano 27.11.2026 ze stron instytucji, ich systemów biletowych i publicznych kalendarzy
-(m.in. Teatr im. Wilama Horzycy, CKK Jordanki, Toruńska Orkiestra Symfoniczna, Teatr Baj Pomorski,
-Centrum Kultury Dwór Artusa, Toruńska Agenda Kulturalna, Książnica Kopernikańska, ACKiS Od Nowa,
-CSW „Znaki Czasu” — w tym repertuar Kina Centrum z publicznego API strony, Muzeum Okręgowe,
+Dane zebrano 27.11.2026 i zaktualizowano 9.12.2026 ze stron instytucji, ich systemów biletowych
+i publicznych kalendarzy (m.in. Teatr im. Wilama Horzycy, CKK Jordanki, Toruńska Orkiestra Symfoniczna,
+Teatr Baj Pomorski, Centrum Kultury Dwór Artusa, Toruńska Agenda Kulturalna, Książnica Kopernikańska,
+ACKiS Od Nowa, CSW „Znaki Czasu” — w tym repertuar Kina Centrum z publicznego API strony, Muzeum Okręgowe,
 Muzeum Etnograficzne, Galeria Sztuki Wozownia, Planetarium, Młyn Wiedzy, Żywe Muzeum Piernika).
-Okres: 27.11.2026 – 31.01.2027. Część instytucji nie opublikowała jeszcze programu na cały okres —
-portal to pokazuje, zamiast udawać, że dane są pełne.
+Okres: 9.12.2026 – 31.01.2027. Przy każdym źródle portal podaje dzień sprawdzenia; Żywe Muzeum Piernika,
+Młyn Wiedzy i cenniki części instytucji pochodzą z 26–27.11.2026. Część instytucji nie opublikowała
+jeszcze programu na cały okres — portal to pokazuje, zamiast udawać, że dane są pełne.
 
 Przy każdym wydarzeniu i miejscu jest link do źródła. Godziny, ceny i dostępność biletów mogą się
 zmienić — obowiązują informacje organizatora.

@@ -24,401 +24,8 @@ TZNAME:CEST
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e18kdp5f-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T173000
-DTEND;TZID=Europe/Warsaw:20261127T190000
-SUMMARY:Spotkanie z Bartkiem Kieżunem
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/27-listopad
- a-spotkanie-z-bartkiem-kiezunem-torunski-festiwal-ksiazki
-URL:https://ksiaznica.torun.pl/27-listopada-spotkanie-z-bartkiem-kiezunem-t
- orunski-festiwal-ksiazki
-END:VEVENT
-BEGIN:VEVENT
-UID:e8wpfyx-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T180000
-DTEND;TZID=Europe/Warsaw:20261127T193000
-SUMMARY:Na drogach duszy. Dźwiękowa podróż ze Stanisławem Przybyszewsk
- im — premiera słuchowiska
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/na-dro
- gach-duszy-dzwiekowa-podroz-ze-stanislawem-przybyszewskim/
-URL:https://csw.torun.pl/literatura/na-drogach-duszy-dzwiekowa-podroz-ze-st
- anislawem-przybyszewskim/
-END:VEVENT
-BEGIN:VEVENT
-UID:egc3oxc-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T190000
-DTEND;TZID=Europe/Warsaw:20261127T203000
-SUMMARY:Spotkanie z Tomaszem Jastrunem
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/27-listopad
- a-spotkanie-z-tomaszem-jastrunem-torunski-festiwal-ksiazki
-URL:https://ksiaznica.torun.pl/27-listopada-spotkanie-z-tomaszem-jastrunem-
- torunski-festiwal-ksiazki
-END:VEVENT
-BEGIN:VEVENT
-UID:e14ssgw3-20261127@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261127T190000
-DTEND;TZID=Europe/Warsaw:20261127T203000
-SUMMARY:Dom\, w którym mieszkasz najbardziej — spotkanie z Justyną Kró
- l-Filipiuk
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/27-listopad
- a-dom-w-ktorym-mieszkasz-najbardziej-spotkanie-z-justyna-krol-filipiuk
-URL:https://ksiaznica.torun.pl/27-listopada-dom-w-ktorym-mieszkasz-najbardz
- iej-spotkanie-z-justyna-krol-filipiuk
-END:VEVENT
-BEGIN:VEVENT
-UID:emvm3cx-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T140000
-DTEND;TZID=Europe/Warsaw:20261128T153000
-SUMMARY:Rola sportu i kultury fizycznej w codzienności mieszkańców — w
- ykład
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/28-listopad
- a-rola-sportu-i-kultury-fizycznej-w-codziennosci-mieszkancow
-URL:https://ksiaznica.torun.pl/28-listopada-rola-sportu-i-kultury-fizycznej
- -w-codziennosci-mieszkancow
-END:VEVENT
-BEGIN:VEVENT
-UID:euj6cq0-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T160000
-DTEND;TZID=Europe/Warsaw:20261128T173000
-SUMMARY:Toruński Festiwal Książki: spotkanie z Sylwią Zientek („Mela 
- Muter. Wierna sobie”)
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/toruns
- ki-festiwal-ksiazki-spotkania-w-csw/
-URL:https://csw.torun.pl/literatura/torunski-festiwal-ksiazki-spotkania-w-c
- sw/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1arjcgm-20261128@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261128T190000
-DTEND;TZID=Europe/Warsaw:20261128T203000
-SUMMARY:Spotkanie z Barbarą Wysoczańską
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/28-listopad
- a-spotkanie-z-barbara-wysoczanska-torunski-festiwal-ksiazki
-URL:https://ksiaznica.torun.pl/28-listopada-spotkanie-z-barbara-wysoczanska
- -torunski-festiwal-ksiazki
-END:VEVENT
-BEGIN:VEVENT
-UID:e1octrc1-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T150000
-DTEND;TZID=Europe/Warsaw:20261129T163000
-SUMMARY:Spotkanie z Mikołajem Grynbergiem
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/29-listopad
- a-spotkanie-z-mikolajem-grynbergiem-torunski-festiwal-ksiazki
-URL:https://ksiaznica.torun.pl/29-listopada-spotkanie-z-mikolajem-grynbergi
- em-torunski-festiwal-ksiazki
-END:VEVENT
-BEGIN:VEVENT
-UID:e6gjkd2-20261129@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261129T170000
-DTEND;TZID=Europe/Warsaw:20261129T183000
-SUMMARY:Spotkanie z Antoniną Tosiek
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/29-listopad
- a-spotkanie-z-antonina-tosiek-torunski-festiwal-ksiazki
-URL:https://ksiaznica.torun.pl/29-listopada-spotkanie-z-antonina-tosiek-tor
- unski-festiwal-ksiazki
-END:VEVENT
-BEGIN:VEVENT
-UID:e1dv8x6k-20261130@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261130T180000
-DTEND;TZID=Europe/Warsaw:20261130T190000
-SUMMARY:Cykliczne warsztaty wokalne
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:wstęp wolny. Źródło: https://www.tak.torun.pl/co-robimy/wyd
- arzenia-kulturalny-hub/warsztaty-wokalne-grupa-warsztatowa/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
- wokalne-grupa-warsztatowa/
-END:VEVENT
-BEGIN:VEVENT
-UID:eodqkz3-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T180000
-DTEND;TZID=Europe/Warsaw:20261201T200000
-SUMMARY:Warsztaty literackie dla dorosłych
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:wstęp wolny. Bilety: https://www.tak.torun.pl/hub/zakup/?bilet
- =82054 Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny
- -hub/warsztaty-literackie-dla-doroslych-2/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
- literackie-dla-doroslych-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:e14uh3oz-20261201@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261201T180000
-DTEND;TZID=Europe/Warsaw:20261201T193000
-SUMMARY:Felieton jako sztuka patrzenia na świat z dystansem — spotkanie 
- z Agatą Passent
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/1-grudnia-f
- elieton-jako-sztuka-patrzenia-na-swiat-z-dystansem-spotkanie-z-agata-passe
- nt
-URL:https://ksiaznica.torun.pl/1-grudnia-felieton-jako-sztuka-patrzenia-na-
- swiat-z-dystansem-spotkanie-z-agata-passent
-END:VEVENT
-BEGIN:VEVENT
-UID:erbbej2-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T160000
-DTEND;TZID=Europe/Warsaw:20261202T173000
-SUMMARY:Dzień Piernika — Środy z przyrodą w bibliotece
-LOCATION:Biblioteka Multimedialna Pod Bażantem\, ul. Fałata 35\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/2-grudnia-d
- zien-piernika-srody-z-przyroda-w-bibliotece
-URL:https://ksiaznica.torun.pl/2-grudnia-dzien-piernika-srody-z-przyroda-w-
- bibliotece
-END:VEVENT
-BEGIN:VEVENT
-UID:eilhz0w-20261202@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261202T180000
-DTEND;TZID=Europe/Warsaw:20261202T193000
-SUMMARY:Cierpliwe Genowefy\, bezwstydne Magdaleny — spotkanie z Anną Brz
- ezińską
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/2-grudnia-c
- ierpliwe-genowefy-bezwstydne-magdaleny-spotkanie-z-anna-brzezinska
-URL:https://ksiaznica.torun.pl/2-grudnia-cierpliwe-genowefy-bezwstydne-magd
- aleny-spotkanie-z-anna-brzezinska
-END:VEVENT
-BEGIN:VEVENT
-UID:e1f943fy-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T160000
-DTEND;TZID=Europe/Warsaw:20261203T190000
-SUMMARY:Kurs Brydża
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:wstęp wolny. Bilety: https://www.tak.torun.pl/hub/zakup/?bilet
- =99640 Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny
- -hub/kurs-brydza-hub/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/kurs-brydz
- a-hub/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev5moaa-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T170000
-DTEND;TZID=Europe/Warsaw:20261203T183000
-SUMMARY:Święta z makramą — Klub Kreatywnych Katarzynki
-LOCATION:Biblioteka Multimedialna Pod Bażantem\, ul. Fałata 35\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/3-grudnia-s
- wieta-z-makrama-klub-kreatywnych-katarzynki
-URL:https://ksiaznica.torun.pl/3-grudnia-swieta-z-makrama-klub-kreatywnych-
- katarzynki
-END:VEVENT
-BEGIN:VEVENT
-UID:e1l9fgb0-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T180000
-DTEND;TZID=Europe/Warsaw:20261203T193000
-SUMMARY:Otwarte spotkanie przedmikołajkowe — Toruński Klub Poetów
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/3-grudnia-o
- twarte-spotkanie-przedmikolajkowe-torunski-klub-poetow
-URL:https://ksiaznica.torun.pl/3-grudnia-otwarte-spotkanie-przedmikolajkowe
- -torunski-klub-poetow
-END:VEVENT
-BEGIN:VEVENT
-UID:eydqc2r-20261203@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261203T180000
-DTEND;TZID=Europe/Warsaw:20261203T193000
-SUMMARY:Czym uwodzi dizajn — spotkanie z Małgorzatą Czyńską
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://csw.torun.pl/literatura/czym-u
- wodzi-dizajn-spotkanie-z-malgorzata-czynska/
-URL:https://csw.torun.pl/literatura/czym-uwodzi-dizajn-spotkanie-z-malgorza
- ta-czynska/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1mp0tsa-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T110000
-DTEND;TZID=Europe/Warsaw:20261205T123000
-SUMMARY:Z domowej półki do muzealnej gabloty. Biografie rzeczy z PRL — 
- prelekcja
-LOCATION:Dom Mikołaja Kopernika\, ul. Kopernika 15/17\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://muzeum.torun.pl/aktualnosci/mi
- kolajki-dla-doroslych-w-domu-mikolaja-kopernika/
-URL:https://muzeum.torun.pl/aktualnosci/mikolajki-dla-doroslych-w-domu-miko
- laja-kopernika/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1thjyog-20261205@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261205T120000
-DTEND;TZID=Europe/Warsaw:20261205T180000
-SUMMARY:X-Mas Kram — świąteczne targi rękodzieła
-LOCATION:CSW „Znaki Czasu”\, Wały gen. Sikorskiego 13\, Toruń
-DESCRIPTION:wstęp wolny na targi. Źródło: https://csw.torun.pl/sztuka/x
- -mas-kram-2026-swiateczne-targi-rekodziela-w-csw/
-URL:https://csw.torun.pl/sztuka/x-mas-kram-2026-swiateczne-targi-rekodziela
- -w-csw/
-END:VEVENT
-BEGIN:VEVENT
-UID:e12c19yx-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T160000
-DTEND;TZID=Europe/Warsaw:20261206T173000
-SUMMARY:Marcepanowa miłość — spotkanie z Agnieszką Lis i projekcja fi
- lmu „Piernikowe serce”
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/6-grudnia-m
- arcepanowa-milosc-spotkanie-z-agnieszka-lis-i-projekcja-filmu-piernikowe-s
- erce
-URL:https://ksiaznica.torun.pl/6-grudnia-marcepanowa-milosc-spotkanie-z-agn
- ieszka-lis-i-projekcja-filmu-piernikowe-serce
-END:VEVENT
-BEGIN:VEVENT
-UID:e1rjd8ff-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T160000
-DTEND;TZID=Europe/Warsaw:20261206T170000
-SUMMARY:Autoportret — otwarcie wystawy pokonkursowej
-LOCATION:Galeria Sztuki Wozownia\, ul. Rabiańska 20 (wejście od ul. Ducha
-  Św. 6)\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://wozownia.pl/wystawa-pokonkurso
- wa-autoportret/
-URL:https://wozownia.pl/wystawa-pokonkursowa-autoportret/
-END:VEVENT
-BEGIN:VEVENT
-UID:ez11nde-20261206@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261206T170000
-DTEND;TZID=Europe/Warsaw:20261206T190000
-SUMMARY:Eva Lanche — koncert na otwarcie wystawy „Autoportret”
-LOCATION:Galeria Sztuki Wozownia\, ul. Rabiańska 20 (wejście od ul. Ducha
-  Św. 6)\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://wozownia.pl/wystawa-pokonkurso
- wa-autoportret/
-URL:https://wozownia.pl/wystawa-pokonkursowa-autoportret/
-END:VEVENT
-BEGIN:VEVENT
-UID:ex3lyio-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T163000
-DTEND;TZID=Europe/Warsaw:20261207T183000
-SUMMARY:Filmowe poniedziałki
-LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/filmowe-
- poniedzialki-grudzien-2026-seans-1/
-URL:https://artus.torun.pl/events/filmowe-poniedzialki-grudzien-2026-seans-
- 1/
-END:VEVENT
-BEGIN:VEVENT
-UID:e12ehwd1-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T173000
-DTEND;TZID=Europe/Warsaw:20261207T190000
-SUMMARY:Wielki Grecki Przekręt\, czyli dlaczego nie warto udawać Greka 
- — Spotkania z kulturą
-LOCATION:Mediateka Raszei\, ul. Raszei 1\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/7-grudnia-w
- ielki-grecki-przekret-czyli-dlaczego-nie-warto-udawac-greka-spotkania-z-ku
- ltura-w
-URL:https://ksiaznica.torun.pl/7-grudnia-wielki-grecki-przekret-czyli-dlacz
- ego-nie-warto-udawac-greka-spotkania-z-kultura-w
-END:VEVENT
-BEGIN:VEVENT
-UID:e1w9v8kd-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T180000
-DTEND;TZID=Europe/Warsaw:20261207T190000
-SUMMARY:Cykliczne warsztaty wokalne
-LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
- ń
-DESCRIPTION:wstęp wolny. Źródło: https://www.tak.torun.pl/co-robimy/wyd
- arzenia-kulturalny-hub/warsztaty-wokalne-grupa-warsztatowa/
-URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
- wokalne-grupa-warsztatowa/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1yix7ip-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T180000
-DTEND;TZID=Europe/Warsaw:20261207T193000
-SUMMARY:Wszystkie dzieci śpią w jeziorze — spotkanie z Agnieszką Dulę
- bą-Kaszą
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/7-grudnia-w
- szystkie-dzieci-spia-w-jeziorze-spotkanie-z-agnieszka-duleba-kasza
-URL:https://ksiaznica.torun.pl/7-grudnia-wszystkie-dzieci-spia-w-jeziorze-s
- potkanie-z-agnieszka-duleba-kasza
-END:VEVENT
-BEGIN:VEVENT
-UID:e1dg3kn4-20261207@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261207T180000
-DTEND;TZID=Europe/Warsaw:20261207T193000
-SUMMARY:Travel Story Night #8 — Genggelang\, kulturowe dziedzictwo Lombok
- u
-LOCATION:Od Nowa (ACKiS UMK)\, ul. Gagarina 37a\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://odnowa.umk.pl/wydarzenie/trave
- l-story-night-8/
-URL:https://odnowa.umk.pl/wydarzenie/travel-story-night-8/
-END:VEVENT
-BEGIN:VEVENT
-UID:e796f1t-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T170000
-DTEND;TZID=Europe/Warsaw:20261208T183000
-SUMMARY:Mój kolorowy świat — Zimowe kwiaty (dla młodzieży i dorosłyc
- h)
-LOCATION:Biblioteka Multimedialna Pod Bażantem\, ul. Fałata 35\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/8-grudnia-m
- oj-kolorowy-swiat-zimowe-kwiaty
-URL:https://ksiaznica.torun.pl/8-grudnia-moj-kolorowy-swiat-zimowe-kwiaty
-END:VEVENT
-BEGIN:VEVENT
-UID:eoyv4vh-20261208@kultura-torun-demo
-DTSTAMP:20261127T120000Z
-DTSTART;TZID=Europe/Warsaw:20261208T180000
-DTEND;TZID=Europe/Warsaw:20261208T193000
-SUMMARY:Zegarmistrz Hans Düringer i jego dzieło życia — zegar astronom
- iczny w Gdańsku
-LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
- ego 8\, Toruń
-DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/8-grudnia-z
- egarmistrz-hans-duringer-i-jego-dzielo-zycia-zegar-astronomiczny-w-gdansku
-URL:https://ksiaznica.torun.pl/8-grudnia-zegarmistrz-hans-duringer-i-jego-d
- zielo-zycia-zegar-astronomiczny-w-gdansku
-END:VEVENT
-BEGIN:VEVENT
 UID:e1tisz0l-20261209@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261209T160000
 DTEND;TZID=Europe/Warsaw:20261209T173000
 SUMMARY:Dzień Choinki — Środy z przyrodą w bibliotece
@@ -429,8 +36,21 @@ URL:https://ksiaznica.torun.pl/9-grudnia-dzien-choinki-srody-z-przyroda-w-b
  ibliotece
 END:VEVENT
 BEGIN:VEVENT
+UID:eczuxpr-20261209@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261209T180000
+DTEND;TZID=Europe/Warsaw:20261209T193000
+SUMMARY:„Zośka i Rudy” — spotkanie z Kornelią Sobczak
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/9-grudnia-z
+ oska-i-rudy-spotkanie-z-kornelia-sobczak
+URL:https://ksiaznica.torun.pl/9-grudnia-zoska-i-rudy-spotkanie-z-kornelia-
+ sobczak
+END:VEVENT
+BEGIN:VEVENT
 UID:ecen3ha-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T160000
 DTEND;TZID=Europe/Warsaw:20261210T190000
 SUMMARY:Kurs Brydża
@@ -444,7 +64,7 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/kurs-brydz
 END:VEVENT
 BEGIN:VEVENT
 UID:ek8khwi-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T170000
 DTEND;TZID=Europe/Warsaw:20261210T183000
 SUMMARY:Święta z makramą — Klub Kreatywnych Katarzynki
@@ -456,7 +76,7 @@ URL:https://ksiaznica.torun.pl/10-grudnia-swieta-z-makrama-klub-kreatywnych
 END:VEVENT
 BEGIN:VEVENT
 UID:e1rtsb30-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T170000
 DTEND;TZID=Europe/Warsaw:20261210T183000
 SUMMARY:Kryzys w Jowiszu\, czyli gdzie na zakupy i czego jeszcze nie wiecie
@@ -470,7 +90,7 @@ URL:https://ksiaznica.torun.pl/10-grudnia-kryzys-w-jowiszu-czyli-gdzie-na-z
 END:VEVENT
 BEGIN:VEVENT
 UID:efyb1tm-20261210@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261210T183000
 DTEND;TZID=Europe/Warsaw:20261210T200000
 SUMMARY:Czwartek z filozofią — Kierkegaard: mój geniusz jest moją modl
@@ -483,7 +103,7 @@ URL:https://artus.torun.pl/events/kierkegaard-moj-geniusz-jest-moja-modlitw
 END:VEVENT
 BEGIN:VEVENT
 UID:e1tzvgxn-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T173000
 DTEND;TZID=Europe/Warsaw:20261211T190000
 SUMMARY:Chodź na słówko — wieczór zawierania znajomości
@@ -494,7 +114,7 @@ URL:https://artus.torun.pl/events/chodz-na-slowko-grudzien/
 END:VEVENT
 BEGIN:VEVENT
 UID:ex28mos-20261211@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261211T180000
 DTEND;TZID=Europe/Warsaw:20261211T193000
 SUMMARY:8-18. Performance Zofii Konickiej
@@ -505,8 +125,22 @@ DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/11-grudnia-
 URL:https://ksiaznica.torun.pl/11-grudnia-8-18-performance-zofii-konickiej
 END:VEVENT
 BEGIN:VEVENT
+UID:e1kpji9w-20261212@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261212T181800
+DTEND;TZID=Europe/Warsaw:20261212T200000
+SUMMARY:Dźwięk poza schematami — koncert: Kris Kuldkepp solo\, Jerzy Ma
+ zzoll\, Mar Krz.
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:wstęp wolny. Źródło: https://www.tak.torun.pl/co-robimy/wyd
+ arzenia-kulturalny-hub/koncert-warsztaty-kris-kuldkepp/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/koncert-wa
+ rsztaty-kris-kuldkepp/
+END:VEVENT
+BEGIN:VEVENT
 UID:e16f45xw-20261213@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261213T100000
 DTEND;TZID=Europe/Warsaw:20261213T110000
 SUMMARY:Spacer tematyczny: Toruń i Solidarność w stanie wojennym
@@ -517,8 +151,23 @@ URL:https://csw.torun.pl/literatura/spacer-tematyczny-torun-i-solidarnosc-w
  -stanie-wojennym-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:ehz8f4d-20261213@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261213T111100
+DTEND;TZID=Europe/Warsaw:20261213T130000
+SUMMARY:Dźwięk poza schematami — warsztaty muzyki improwizowanej z Kris
+  Kuldkepp
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:wstęp wolny. Bilety: https://www.tak.torun.pl/hub/zakup/?bilet
+ =104776 Źródło: https://www.tak.torun.pl/co-robimy/wydarzenia-kulturaln
+ y-hub/koncert-warsztaty-kris-kuldkepp/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/koncert-wa
+ rsztaty-kris-kuldkepp/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev0txlc-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T163000
 DTEND;TZID=Europe/Warsaw:20261214T183000
 SUMMARY:Filmowe poniedziałki
@@ -530,7 +179,7 @@ URL:https://artus.torun.pl/events/filmowe-poniedzialki-grudzien-2026-seans-
 END:VEVENT
 BEGIN:VEVENT
 UID:eo7k0j-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T170000
 DTEND;TZID=Europe/Warsaw:20261214T183000
 SUMMARY:Dyskusyjny Klub Komiksu
@@ -541,7 +190,7 @@ URL:https://ksiaznica.torun.pl/14-grudnia-dyskusyjny-klub-komiksu
 END:VEVENT
 BEGIN:VEVENT
 UID:e1hbq8el-20261214@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261214T180000
 DTEND;TZID=Europe/Warsaw:20261214T190000
 SUMMARY:Cykliczne warsztaty wokalne
@@ -553,8 +202,22 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
  wokalne-grupa-warsztatowa/
 END:VEVENT
 BEGIN:VEVENT
+UID:e1ef0jtb-20261214@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261214T180000
+DTEND;TZID=Europe/Warsaw:20261214T193000
+SUMMARY:Wieczór Toruński: Lotte Jacobi. Z toruńskiego atelier na świato
+ we salony
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/14-grudnia-
+ wieczor-torunski-lotte-jacobi-z-torunskiego-atelier-na-swiatowe-salony
+URL:https://ksiaznica.torun.pl/14-grudnia-wieczor-torunski-lotte-jacobi-z-t
+ orunskiego-atelier-na-swiatowe-salony
+END:VEVENT
+BEGIN:VEVENT
 UID:ez1a8nz-20261215@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261215T170000
 DTEND;TZID=Europe/Warsaw:20261215T183000
 SUMMARY:Dyskusyjny Klub Książki dla Dorosłych
@@ -565,8 +228,22 @@ URL:https://ksiaznica.torun.pl/15-grudnia-dyskusyjny-klub-ksiazki-dla-doros
  lych
 END:VEVENT
 BEGIN:VEVENT
+UID:eecso54-20261215@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261215T180000
+DTEND;TZID=Europe/Warsaw:20261215T193000
+SUMMARY:Premiera książki: Toruński Łuk Cezara i centralny plac nowoczes
+ nego miasta
+LOCATION:Książnica Kopernikańska — Biblioteka Główna\, ul. Słowacki
+ ego 8\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://ksiaznica.torun.pl/15-grudnia-
+ premiera-ksiazki-torunski-luk-cezara-i-centralny-plac-nowoczesnego-miasta
+URL:https://ksiaznica.torun.pl/15-grudnia-premiera-ksiazki-torunski-luk-cez
+ ara-i-centralny-plac-nowoczesnego-miasta
+END:VEVENT
+BEGIN:VEVENT
 UID:e1nmbu3n-20261216@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261216T160000
 DTEND;TZID=Europe/Warsaw:20261216T173000
 SUMMARY:Dzień Herbaty — Środy z przyrodą w bibliotece
@@ -578,7 +255,7 @@ URL:https://ksiaznica.torun.pl/16-grudnia-dzien-herbaty-srody-z-przyroda-w-
 END:VEVENT
 BEGIN:VEVENT
 UID:e1jz26ej-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T160000
 DTEND;TZID=Europe/Warsaw:20261217T190000
 SUMMARY:Kurs Brydża
@@ -592,7 +269,7 @@ URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/kurs-brydz
 END:VEVENT
 BEGIN:VEVENT
 UID:e1y9p7jj-20261217@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261217T170000
 DTEND;TZID=Europe/Warsaw:20261217T183000
 SUMMARY:Święta z makramą — Klub Kreatywnych Katarzynki
@@ -604,7 +281,7 @@ URL:https://ksiaznica.torun.pl/17-grudnia-swieta-z-makrama-klub-kreatywnych
 END:VEVENT
 BEGIN:VEVENT
 UID:eyx2slx-20261221@kultura-torun-demo
-DTSTAMP:20261127T120000Z
+DTSTAMP:20261209T120000Z
 DTSTART;TZID=Europe/Warsaw:20261221T180000
 DTEND;TZID=Europe/Warsaw:20261221T190000
 SUMMARY:Cykliczne warsztaty wokalne
@@ -614,5 +291,54 @@ DESCRIPTION:wstęp wolny. Źródło: https://www.tak.torun.pl/co-robimy/wyd
  arzenia-kulturalny-hub/warsztaty-wokalne-grupa-warsztatowa/
 URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
  wokalne-grupa-warsztatowa/
+END:VEVENT
+BEGIN:VEVENT
+UID:e14hi7pk-20261222@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20261222T180000
+DTEND;TZID=Europe/Warsaw:20261222T200000
+SUMMARY:Klub konserwatorski — warsztaty odnawiania pamiątek (wyprzedane)
+LOCATION:Kulturalny hub Bydgoskiego Przedmieścia\, ul. Bydgoska 50\, Toru
+ ń
+DESCRIPTION:wstęp wolny. Źródło: https://www.tak.torun.pl/co-robimy/wyd
+ arzenia-kulturalny-hub/warsztaty-klub-konserwatorski-grudzien/
+URL:https://www.tak.torun.pl/co-robimy/wydarzenia-kulturalny-hub/warsztaty-
+ klub-konserwatorski-grudzien/
+END:VEVENT
+BEGIN:VEVENT
+UID:e10hjopw-20270111@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270111T163000
+DTEND;TZID=Europe/Warsaw:20270111T180500
+SUMMARY:Filmowe poniedziałki
+LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/filmowe-
+ poniedzialki-styczen-2027-seans-1/
+URL:https://artus.torun.pl/events/filmowe-poniedzialki-styczen-2027-seans-1
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:eyqdjrh-20270118@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270118T163000
+DTEND;TZID=Europe/Warsaw:20270118T183000
+SUMMARY:Filmowe poniedziałki
+LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/filmowe-
+ poniedzialki-styczen-2027-seans-2/
+URL:https://artus.torun.pl/events/filmowe-poniedzialki-styczen-2027-seans-2
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:e1d5ui2t-20270125@kultura-torun-demo
+DTSTAMP:20261209T120000Z
+DTSTART;TZID=Europe/Warsaw:20270125T163000
+DTEND;TZID=Europe/Warsaw:20270125T183000
+SUMMARY:Filmowe poniedziałki
+LOCATION:Dwór Artusa\, Rynek Staromiejski 6\, Toruń
+DESCRIPTION:wstęp wolny. Źródło: https://artus.torun.pl/events/filmowe-
+ poniedzialki-styczen-2027-seans-3/
+URL:https://artus.torun.pl/events/filmowe-poniedzialki-styczen-2027-seans-3
+ /
 END:VEVENT
 END:VCALENDAR
